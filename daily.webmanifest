@@ -1,11 +1,11 @@
 {
-  "name": "TOEIC 900 Pro",
-  "short_name": "TOEIC 900",
+  "name": "English Go!",
+  "short_name": "English Go!",
   "start_url": "./daily.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f1f5f9",
-  "theme_color": "#007799",
+  "background_color": "#f5f7fc",
+  "theme_color": "#0F6FFF",
   "icons": [
     {
       "src": "icon-192.png",
