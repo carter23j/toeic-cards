@@ -1,0 +1,95 @@
+[
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-09",
+    "title": "A changing Atlantic Ocean and Europe's climate",
+    "zh": "大西洋洋流變化與歐洲氣候",
+    "source": "Laura Paddison / CNN Newsource, KVIA",
+    "url": "https://kvia.com/cnn-other/2026/12/09/ocean-current-collapse-wont-plunge-parts-of-the-planet-into-a-deep-freeze-new-study-suggests-at-least-not-yet/",
+    "sentences": [
+      [
+        "A new study examines how changes in Atlantic ocean circulation could affect European temperatures.",
+        "一項新研究探討大西洋環流變化可能如何影響歐洲氣溫。",
+        "how 引導 examine 的受詞子句；could 表示可能性。"
+      ],
+      [
+        "Ocean currents transport heat across the planet.",
+        "洋流在全球運送熱量。",
+        "transport 在此為動詞，指運輸或傳送。"
+      ],
+      [
+        "The researchers suggest that global warming may outweigh the cooling effect in many areas during this century.",
+        "研究人員指出，本世紀許多地區的全球暖化效應可能超過降溫效應。",
+        "suggest that 引導名詞子句；outweigh 表示影響超過。"
+      ],
+      [
+        "However, some coastal regions remain vulnerable to substantial changes.",
+        "然而，部分沿海地區仍容易受到重大變化影響。",
+        "remain + 形容詞表示維持某種狀態；vulnerable to 為固定搭配。"
+      ],
+      [
+        "The findings do not eliminate the long-term risks of a weaker circulation system.",
+        "研究結果並未排除環流減弱所帶來的長期風險。",
+        "do not eliminate 表示並未消除；of 連接風險的來源。"
+      ]
+    ],
+    "words": [
+      [
+        "circulation",
+        "ˌsɝkjəˈleʃən",
+        "n.",
+        "環流、循環",
+        "Ocean circulation helps distribute heat."
+      ],
+      [
+        "current",
+        "ˈkɝənt",
+        "n.",
+        "洋流、水流",
+        "The current carries warm water."
+      ],
+      [
+        "transport",
+        "trænsˈpɔrt",
+        "v.",
+        "運送、傳送",
+        "Pipes transport water."
+      ],
+      [
+        "outweigh",
+        "ˌaʊtˈwe",
+        "v.",
+        "超過、勝過",
+        "The benefits outweigh the costs."
+      ],
+      [
+        "vulnerable",
+        "ˈvʌlnərəbəl",
+        "adj.",
+        "易受影響的",
+        "Coastal areas are vulnerable to storms."
+      ],
+      [
+        "substantial",
+        "səbˈstænʃəl",
+        "adj.",
+        "重大的、可觀的",
+        "The project requires substantial investment."
+      ],
+      [
+        "eliminate",
+        "ɪˈlɪməˌnet",
+        "v.",
+        "消除、排除",
+        "We cannot eliminate every risk."
+      ],
+      [
+        "findings",
+        "ˈfaɪndɪŋz",
+        "n.",
+        "研究結果",
+        "The findings support further research."
+      ]
+    ]
+  }
+]
