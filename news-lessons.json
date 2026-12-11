@@ -90,6 +90,868 @@
         "研究結果",
         "The findings support further research."
       ]
+    ],
+    "category": "氣候環境"
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-09",
+    "title": "Iran closes public offices to conserve energy",
+    "zh": "伊朗因能源短缺暫停公共部門辦公",
+    "source": "Sophie Tanno / CNN Newsource, ABC17",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
+    "category": "國際能源",
+    "sourceIndex": "https://abc17news.com/news/national-world/cnn-world/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "Iran announced a public holiday to reduce energy consumption.",
+        "伊朗宣布公共假日，以減少能源消耗。",
+        "to reduce 表目的。"
+      ],
+      [
+        "The country was dealing with gas shortages during cold weather.",
+        "該國在寒冷天氣中面臨天然氣短缺。",
+        "deal with 表處理或面對。"
+      ],
+      [
+        "The measure was also intended to limit the spread of influenza.",
+        "這項措施也旨在限制流感傳播。",
+        "be intended to + 原形動詞。"
+      ],
+      [
+        "When demand rises, a limited supply can put pressure on public services.",
+        "當需求增加，有限供應可能使公共服務承受壓力。",
+        "when 引導時間子句；此句為延伸背景。"
+      ],
+      [
+        "Energy conservation is especially important during periods of high demand.",
+        "在高需求期間，節約能源尤其重要。",
+        "during + 名詞；此句為延伸背景。"
+      ]
+    ],
+    "words": [
+      [
+        "conserve",
+        "kənˈsɝv",
+        "v.",
+        "節約",
+        "We conserve energy by reducing waste."
+      ],
+      [
+        "shortage",
+        "ˈʃɔrtɪdʒ",
+        "n.",
+        "短缺",
+        "The region faces a water shortage."
+      ],
+      [
+        "consumption",
+        "kənˈsʌmpʃən",
+        "n.",
+        "消耗",
+        "Energy consumption increased."
+      ],
+      [
+        "measure",
+        "ˈmɛʒɚ",
+        "n.",
+        "措施",
+        "The new measure reduces waste."
+      ],
+      [
+        "influenza",
+        "ˌɪnfluˈɛnzə",
+        "n.",
+        "流感",
+        "Influenza spreads easily."
+      ],
+      [
+        "supply",
+        "səˈplaɪ",
+        "n.",
+        "供應",
+        "The water supply is limited."
+      ],
+      [
+        "demand",
+        "dɪˈmænd",
+        "n.",
+        "需求",
+        "Demand rises in winter."
+      ],
+      [
+        "public service",
+        "ˈpʌblɪk ˈsɝvɪs",
+        "n.",
+        "公共服務",
+        "Public services support communities."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-10",
+    "title": "Lower gasoline prices ease US consumer costs",
+    "zh": "汽油價格下降緩解美國消費物價",
+    "source": "Alicia Wallace / CNN Newsource, KVIA",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/10/consumer-prices-fell-in-november-for-first-time-in-five-months-as-gas-prices-tumbled/",
+    "category": "財經",
+    "sourceIndex": "https://kvia.com/news/business-technology/cnn-business-consumer/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "US consumer prices declined by 0.1 percent in November compared with October.",
+        "美國11月消費物價較10月下降0.1%。",
+        "decline by 表下降幅度；compared with 表比較。"
+      ],
+      [
+        "Cheaper gasoline contributed to the monthly decrease.",
+        "較便宜的汽油促成當月物價下降。",
+        "contribute to + 名詞。"
+      ],
+      [
+        "It was the first monthly decline since June.",
+        "這是自6月以來首次月度下降。",
+        "since + 過去時間點。"
+      ],
+      [
+        "A monthly decrease does not necessarily mean that inflation has ended.",
+        "單月下降不一定代表通膨已結束。",
+        "not necessarily 表未必；延伸說明。"
+      ],
+      [
+        "Households can compare changes in prices with changes in their income.",
+        "家庭可比較物價和收入的變化。",
+        "compare A with B；延伸學習。"
+      ]
+    ],
+    "words": [
+      [
+        "consumer",
+        "kənˈsumɚ",
+        "n.",
+        "消費者",
+        "Consumers compare prices."
+      ],
+      [
+        "decline",
+        "dɪˈklaɪn",
+        "v.",
+        "下降",
+        "Sales declined last month."
+      ],
+      [
+        "gasoline",
+        "ˈɡæsəˌlin",
+        "n.",
+        "汽油",
+        "Gasoline prices changed."
+      ],
+      [
+        "contribute",
+        "kənˈtrɪbjut",
+        "v.",
+        "促成",
+        "Several factors contribute to growth."
+      ],
+      [
+        "monthly",
+        "ˈmʌnθli",
+        "adj.",
+        "每月的",
+        "We review monthly expenses."
+      ],
+      [
+        "inflation",
+        "ɪnˈfleʃən",
+        "n.",
+        "通貨膨脹",
+        "Inflation affects purchasing power."
+      ],
+      [
+        "household",
+        "ˈhaʊsˌhold",
+        "n.",
+        "家庭",
+        "Each household has a budget."
+      ],
+      [
+        "income",
+        "ˈɪnˌkʌm",
+        "n.",
+        "收入",
+        "Income varies by occupation."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-10",
+    "title": "AI assistants move into smart glasses",
+    "zh": "AI 助理走進智慧眼鏡",
+    "source": "Lisa Eadicicco / CNN Newsource, KVIA",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/10/googles-ai-glasses-are-here-to-challenge-meta-are-they-worth-it/",
+    "category": "AI科技",
+    "sourceIndex": "https://kvia.com/news/business-technology/cnn-business-consumer/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "A CNN reviewer tried Google's glasses with the Gemini AI assistant.",
+        "CNN 評測記者試用了搭載 Gemini AI 助理的 Google 眼鏡。",
+        "with 表配備。"
+      ],
+      [
+        "The reviewer used spoken questions to get help with cooking and transport.",
+        "記者透過口頭提問取得烹飪及交通方面的協助。",
+        "use A to do B 表使用A做B。"
+      ],
+      [
+        "The product enters a market where Meta also offers smart glasses.",
+        "這項產品進入 Meta 也推出智慧眼鏡的市場。",
+        "where 引導關係副詞子句。"
+      ],
+      [
+        "Wearable devices can make information easier to access.",
+        "穿戴裝置能讓取得資訊更容易。",
+        "make + 受詞 + 形容詞；延伸背景。"
+      ],
+      [
+        "Users should consider convenience as well as privacy when choosing a device.",
+        "使用者選擇裝置時應考量便利性與隱私。",
+        "as well as 表以及；延伸學習。"
+      ]
+    ],
+    "words": [
+      [
+        "reviewer",
+        "rɪˈvjuɚ",
+        "n.",
+        "評測者",
+        "The reviewer tested the device."
+      ],
+      [
+        "assistant",
+        "əˈsɪstənt",
+        "n.",
+        "助理",
+        "An assistant answers questions."
+      ],
+      [
+        "spoken",
+        "ˈspokən",
+        "adj.",
+        "口語的",
+        "Practice spoken English."
+      ],
+      [
+        "wearable",
+        "ˈwɛrəbəl",
+        "adj.",
+        "可穿戴的",
+        "A smartwatch is a wearable device."
+      ],
+      [
+        "access",
+        "ˈæksɛs",
+        "v.",
+        "取得",
+        "Employees can access the system."
+      ],
+      [
+        "convenience",
+        "kənˈvinjəns",
+        "n.",
+        "便利性",
+        "Convenience matters to customers."
+      ],
+      [
+        "privacy",
+        "ˈpraɪvəsi",
+        "n.",
+        "隱私",
+        "Protect your privacy."
+      ],
+      [
+        "device",
+        "dɪˈvaɪs",
+        "n.",
+        "裝置",
+        "This device connects wirelessly."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-08",
+    "title": "Hanoi skyscraper project announced",
+    "zh": "河內公布摩天大樓開發計畫",
+    "source": "Rhea Mogul / CNN Newsource, ABC17",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/08/vietnam-unveils-plans-for-trump-tower-amid-high-stakes-trade-negotiations-with-us/",
+    "category": "工程建築",
+    "sourceIndex": "https://abc17news.com/news/national-world/cnn-world/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "Vietnam announced plans for an 86-story tower in Hanoi.",
+        "越南公布在河內興建86層高樓的計畫。",
+        "86-story 作複合形容詞，story 用單數。"
+      ],
+      [
+        "The proposed project is valued at 918 million US dollars.",
+        "這項擬議計畫價值9.18億美元。",
+        "be valued at 表估值。"
+      ],
+      [
+        "If completed, the building would become the tallest in the capital.",
+        "如果完工，這棟建築將成為首都最高樓。",
+        "if completed 為省略式條件子句。"
+      ],
+      [
+        "The announcement came amid trade discussions between Vietnam and the United States.",
+        "這項公告出現在越南與美國的貿易討論期間。",
+        "amid + 名詞，表示在某情勢中。"
+      ],
+      [
+        "Large developments require careful coordination of design and construction.",
+        "大型開發案需要妥善協調設計及施工。",
+        "require + 名詞；工程英文延伸。"
+      ]
+    ],
+    "words": [
+      [
+        "tower",
+        "ˈtaʊɚ",
+        "n.",
+        "高塔、高樓",
+        "The tower has many floors."
+      ],
+      [
+        "proposed",
+        "prəˈpozd",
+        "adj.",
+        "擬議的",
+        "The proposed design needs approval."
+      ],
+      [
+        "development",
+        "dɪˈvɛləpmənt",
+        "n.",
+        "開發案",
+        "The development includes offices."
+      ],
+      [
+        "capital",
+        "ˈkæpətəl",
+        "n.",
+        "首都",
+        "Hanoi is Vietnam's capital."
+      ],
+      [
+        "construction",
+        "kənˈstrʌkʃən",
+        "n.",
+        "施工",
+        "Construction began in spring."
+      ],
+      [
+        "coordination",
+        "koˌɔrdəˈneʃən",
+        "n.",
+        "協調",
+        "Coordination prevents delays."
+      ],
+      [
+        "trade",
+        "tred",
+        "n.",
+        "貿易",
+        "Trade connects economies."
+      ],
+      [
+        "complete",
+        "kəmˈplit",
+        "v.",
+        "完成",
+        "The team will complete the work."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-07",
+    "title": "The search for flight MH370 resumes",
+    "zh": "MH370 航班搜尋行動重啟",
+    "source": "Satish Cheney / CNN Newsource, ABC17",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/07/flight-mh370-vanished-12-years-ago-the-search-has-just-resumed/",
+    "category": "航空",
+    "sourceIndex": "https://abc17news.com/news/national-world/cnn-world/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "Authorities said the search for Malaysia Airlines flight MH370 had resumed.",
+        "當局表示馬航MH370航班的搜尋已重新展開。",
+        "had resumed 為過去完成式。"
+      ],
+      [
+        "The aircraft disappeared twelve years before the report.",
+        "這架飛機於報導發布前12年失蹤。",
+        "before + 時間參照。"
+      ],
+      [
+        "It was traveling from Kuala Lumpur to Beijing when it vanished.",
+        "飛機失蹤時正從吉隆坡飛往北京。",
+        "過去進行式搭配 when。"
+      ],
+      [
+        "The renewed effort seeks to locate the wreckage.",
+        "重新展開的行動旨在尋找飛機殘骸。",
+        "seek to + 原形動詞。"
+      ],
+      [
+        "Finding evidence underwater can be a difficult task.",
+        "在水下尋找證據可能是困難的任務。",
+        "動名詞作主詞；延伸背景。"
+      ]
+    ],
+    "words": [
+      [
+        "authority",
+        "əˈθɔrəti",
+        "n.",
+        "當局",
+        "Local authorities issued a notice."
+      ],
+      [
+        "resume",
+        "rɪˈzum",
+        "v.",
+        "重新開始",
+        "Work will resume tomorrow."
+      ],
+      [
+        "aircraft",
+        "ˈɛrˌkræft",
+        "n.",
+        "航空器",
+        "The aircraft landed safely."
+      ],
+      [
+        "vanish",
+        "ˈvænɪʃ",
+        "v.",
+        "消失",
+        "The signal vanished."
+      ],
+      [
+        "locate",
+        "ˈloket",
+        "v.",
+        "找出位置",
+        "The team located the equipment."
+      ],
+      [
+        "wreckage",
+        "ˈrɛkɪdʒ",
+        "n.",
+        "殘骸",
+        "Investigators examined the wreckage."
+      ],
+      [
+        "evidence",
+        "ˈɛvədəns",
+        "n.",
+        "證據",
+        "The evidence supports the finding."
+      ],
+      [
+        "underwater",
+        "ˌʌndɚˈwɔtɚ",
+        "adv.",
+        "在水下",
+        "The camera operates underwater."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-12-08",
+    "title": "Cashmere becomes more affordable",
+    "zh": "羊絨服飾走向平價市場",
+    "source": "Jordan Valinsky / CNN Newsource, KVIA",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/08/how-cashmere-went-from-department-store-luxury-to-a-45-big-box-staple/",
+    "category": "生活消費",
+    "sourceIndex": "https://kvia.com/news/business-technology/cnn-business-consumer/",
+    "sourceAccess": "分類頁摘要；文章頁未能完整讀取",
+    "sentences": [
+      [
+        "Cashmere clothing is becoming available at lower prices in large retail stores.",
+        "大型零售商店開始提供更平價的羊絨服飾。",
+        "become available 表變得可以取得。"
+      ],
+      [
+        "CNN reported on a cashmere item priced at 45 dollars.",
+        "CNN 報導了一件定價45美元的羊絨商品。",
+        "priced at 為過去分詞修飾 item。"
+      ],
+      [
+        "The material has traditionally been associated with luxury goods.",
+        "這種材質傳統上與奢侈品有關。",
+        "現在完成式被動語態。"
+      ],
+      [
+        "Shoppers are looking for bargains during the holiday season.",
+        "購物者在假期購物季尋找優惠商品。",
+        "look for 表尋找。"
+      ],
+      [
+        "Price and material quality are two factors consumers can compare.",
+        "價格與材質品質是消費者可比較的兩個因素。",
+        "省略關係代名詞 that；延伸學習。"
+      ]
+    ],
+    "words": [
+      [
+        "cashmere",
+        "ˈkæʒmɪr",
+        "n.",
+        "羊絨",
+        "Cashmere feels soft."
+      ],
+      [
+        "affordable",
+        "əˈfɔrdəbəl",
+        "adj.",
+        "價格可負擔的",
+        "The shop offers affordable clothes."
+      ],
+      [
+        "retail",
+        "ˈriˌtel",
+        "adj.",
+        "零售的",
+        "Retail stores sell directly to consumers."
+      ],
+      [
+        "luxury",
+        "ˈlʌkʃəri",
+        "n.",
+        "奢華",
+        "Luxury products often cost more."
+      ],
+      [
+        "material",
+        "məˈtɪriəl",
+        "n.",
+        "材質",
+        "Check the material before buying."
+      ],
+      [
+        "bargain",
+        "ˈbɑrɡɪn",
+        "n.",
+        "便宜貨",
+        "She found a bargain."
+      ],
+      [
+        "traditionally",
+        "trəˈdɪʃənəli",
+        "adv.",
+        "傳統上",
+        "It is traditionally made by hand."
+      ],
+      [
+        "quality",
+        "ˈkwɑləti",
+        "n.",
+        "品質",
+        "Quality matters to shoppers."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-11-25",
+    "title": "Hera examines the effects of an asteroid impact test",
+    "zh": "赫拉探測器研究小行星撞擊測試成果",
+    "source": "Katie Hunt / CNN Newsource, KVIA",
+    "url": "https://kvia.com/cnn-other/2026/11/25/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test/",
+    "category": "太空科學",
+    "sourceAccess": "完整報導可讀取",
+    "sentences": [
+      [
+        "The European Space Agency released images of the asteroid Dimorphos taken by Hera.",
+        "歐洲太空總署發布赫拉拍攝的迪莫弗斯小行星影像。",
+        "taken by 為過去分詞修飾 images。"
+      ],
+      [
+        "The images show a large crater from NASA's 2022 experiment.",
+        "影像顯示NASA於2022年實驗留下的大型撞擊坑。",
+        "from 表來源。"
+      ],
+      [
+        "Scientists also observed rocks surrounding the asteroid system.",
+        "科學家也觀察到環繞小行星系統的岩石。",
+        "surrounding 為現在分詞。"
+      ],
+      [
+        "The earlier impact shortened the asteroid's orbital period by 33 minutes.",
+        "先前撞擊使小行星的公轉週期縮短33分鐘。",
+        "shorten by 表縮短幅度。"
+      ],
+      [
+        "The new observations may help improve future planetary defense methods.",
+        "新觀測結果可能有助改善未來行星防禦方法。",
+        "help + 原形動詞。"
+      ]
+    ],
+    "words": [
+      [
+        "asteroid",
+        "ˈæstəˌrɔɪd",
+        "n.",
+        "小行星",
+        "An asteroid orbits the sun."
+      ],
+      [
+        "crater",
+        "ˈkretɚ",
+        "n.",
+        "撞擊坑",
+        "The image shows a crater."
+      ],
+      [
+        "impact",
+        "ˈɪmˌpækt",
+        "n.",
+        "撞擊、影響",
+        "Scientists studied the impact."
+      ],
+      [
+        "orbital",
+        "ˈɔrbɪtəl",
+        "adj.",
+        "軌道的",
+        "The orbital period changed."
+      ],
+      [
+        "observation",
+        "ˌɑbzɚˈveʃən",
+        "n.",
+        "觀測",
+        "The observation provided new data."
+      ],
+      [
+        "spacecraft",
+        "ˈspesˌkræft",
+        "n.",
+        "太空船",
+        "The spacecraft collects data."
+      ],
+      [
+        "defense",
+        "dɪˈfɛns",
+        "n.",
+        "防禦",
+        "Planetary defense requires research."
+      ],
+      [
+        "surround",
+        "səˈraʊnd",
+        "v.",
+        "環繞",
+        "Mountains surround the valley."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-11-10",
+    "title": "Galileo's story takes the Broadway stage",
+    "zh": "伽利略的故事登上百老匯",
+    "source": "Jackie Wattles / CNN Newsource, KVIA",
+    "url": "https://kvia.com/cnn-other/2026/11/10/galileo-spent-his-life-proving-earth-wasnt-center-stage-now-his-story-is-heading-to-broadway/",
+    "category": "藝術文化",
+    "sourceAccess": "完整報導可讀取",
+    "sentences": [
+      [
+        "A Broadway musical presents the life of the scientist Galileo Galilei.",
+        "一齣百老匯音樂劇呈現科學家伽利略的一生。",
+        "present 在此指呈現。"
+      ],
+      [
+        "The production uses rock music to tell a historical story.",
+        "這齣劇使用搖滾樂講述歷史故事。",
+        "use A to do B。"
+      ],
+      [
+        "Galileo challenged established ideas about the universe.",
+        "伽利略挑戰當時對宇宙的既定觀念。",
+        "established 為形容詞。"
+      ],
+      [
+        "His scientific work contributed to a major shift in human understanding.",
+        "他的科學研究促成人類認知的重大轉變。",
+        "contribute to + 名詞。"
+      ],
+      [
+        "Theater can introduce historical figures to new audiences.",
+        "劇場能向新觀眾介紹歷史人物。",
+        "introduce A to B；延伸學習。"
+      ]
+    ],
+    "words": [
+      [
+        "musical",
+        "ˈmjuzɪkəl",
+        "n.",
+        "音樂劇",
+        "We watched a musical."
+      ],
+      [
+        "production",
+        "prəˈdʌkʃən",
+        "n.",
+        "戲劇製作",
+        "The production features live music."
+      ],
+      [
+        "historical",
+        "hɪˈstɔrɪkəl",
+        "adj.",
+        "歷史的",
+        "The film tells a historical story."
+      ],
+      [
+        "challenge",
+        "ˈtʃælɪndʒ",
+        "v.",
+        "挑戰",
+        "Researchers challenge assumptions."
+      ],
+      [
+        "established",
+        "ɪˈstæblɪʃt",
+        "adj.",
+        "既定的",
+        "The discovery challenged established ideas."
+      ],
+      [
+        "universe",
+        "ˈjunəˌvɝs",
+        "n.",
+        "宇宙",
+        "Scientists study the universe."
+      ],
+      [
+        "shift",
+        "ʃɪft",
+        "n.",
+        "轉變",
+        "The discovery marked a shift."
+      ],
+      [
+        "audience",
+        "ˈɔdiəns",
+        "n.",
+        "觀眾",
+        "The audience enjoyed the show."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "published": "2026-11-18",
+    "title": "A new refuge for Pacific walruses",
+    "zh": "太平洋海象的新保護棲地",
+    "source": "Laura Paddison / CNN Newsource, KVIA",
+    "url": "https://kvia.com/cnn-other/2026/11/18/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/",
+    "category": "動物保育",
+    "sourceAccess": "完整報導可讀取",
+    "sentences": [
+      [
+        "Large groups of Pacific walruses gather on land near Point Lay in Alaska.",
+        "大量太平洋海象聚集在阿拉斯加Point Lay附近的陸地。",
+        "gather on land 表在陸地聚集。"
+      ],
+      [
+        "Declining sea ice has changed the animals' resting habitat.",
+        "海冰減少已改變動物的休息棲地。",
+        "現在完成式表示持續影響。"
+      ],
+      [
+        "A conservation organization announced a plan to protect nearly 50,000 acres.",
+        "一個保育組織宣布保護近五萬英畝土地的計畫。",
+        "a plan to + 原形動詞。"
+      ],
+      [
+        "The agreement involves cooperation with a local Indigenous landowner.",
+        "這項協議涉及與當地原住民土地所有者合作。",
+        "involve + 名詞。"
+      ],
+      [
+        "Reducing disturbances may make the refuge safer for the animals.",
+        "減少干擾可能讓庇護地對動物更安全。",
+        "動名詞作主詞；make + 受詞 + 形容詞。"
+      ]
+    ],
+    "words": [
+      [
+        "walrus",
+        "ˈwɔlrəs",
+        "n.",
+        "海象",
+        "A walrus rests on the shore."
+      ],
+      [
+        "habitat",
+        "ˈhæbəˌtæt",
+        "n.",
+        "棲地",
+        "Wildlife needs suitable habitat."
+      ],
+      [
+        "conservation",
+        "ˌkɑnsɚˈveʃən",
+        "n.",
+        "保育",
+        "Conservation protects wildlife."
+      ],
+      [
+        "refuge",
+        "ˈrɛfjudʒ",
+        "n.",
+        "庇護地",
+        "The island provides a refuge."
+      ],
+      [
+        "agreement",
+        "əˈɡrimənt",
+        "n.",
+        "協議",
+        "Both sides signed an agreement."
+      ],
+      [
+        "cooperation",
+        "koˌɑpəˈreʃən",
+        "n.",
+        "合作",
+        "Cooperation improves outcomes."
+      ],
+      [
+        "disturbance",
+        "dɪˈstɝbəns",
+        "n.",
+        "干擾",
+        "Noise can cause disturbance."
+      ],
+      [
+        "declining",
+        "dɪˈklaɪnɪŋ",
+        "adj.",
+        "減少中的",
+        "Declining rainfall affects crops."
+      ]
     ]
   }
 ]
