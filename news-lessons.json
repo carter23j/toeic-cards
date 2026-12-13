@@ -716,6 +716,68 @@
     ]
   },
   {
+    "publisher": "mlb",
+    "published": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "The lasting impact of a major baseball trade",
+    "zh": "棒球重大交易的長遠影響",
+    "sentences": [
+      [
+        "MLB revisited the trade that brought Miguel Cabrera to Detroit.",
+        "MLB回顧了將米格爾卡布雷拉帶到底特律的交易。",
+        "that 引導修飾 trade 的關係子句。"
+      ],
+      [
+        "The article examines the long-term consequences of the deal.",
+        "文章探討這筆交易的長期影響。",
+        "of the deal 修飾 consequences。"
+      ],
+      [
+        "A trade can change the direction of a franchise.",
+        "交易可能改變球團的發展方向。",
+        "can + 原形動詞表示可能性。"
+      ],
+      [
+        "Its impact may extend beyond a single season.",
+        "其影響可能超越單一球季。",
+        "may + 原形動詞表示可能。"
+      ],
+      [
+        "Fans can compare the immediate benefits with the later results.",
+        "球迷可以比較當下的利益與後續成果。",
+        "compare A with B 比較兩者。"
+      ]
+    ],
+    "words": [
+      [
+        "trade",
+        "tred",
+        "n.",
+        "交易",
+        "The trade changed the roster."
+      ],
+      [
+        "consequence",
+        "ˈkɑnsəˌkwɛns",
+        "n.",
+        "後果",
+        "Consider the consequences."
+      ],
+      [
+        "franchise",
+        "ˈfræntʃaɪz",
+        "n.",
+        "職業球團",
+        "The franchise has a long history."
+      ]
+    ],
+    "category": "MLB",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
+    "sourceNote": "依官方公開報導改寫；後段為一般背景與原創學習延伸，非逐字原文。",
+    "batch": "2026-12-13-extra"
+  },
+  {
     "date": "2026-12-13",
     "published": "2026-12-11",
     "title": "US Senate approves temporary government funding",
@@ -6545,6 +6607,130 @@
         "The draft projection changed after Sunday."
       ]
     ]
+  },
+  {
+    "publisher": "mlb",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "Baseball's free-agent market",
+    "zh": "棒球自由球員市場",
+    "sentences": [
+      [
+        "MLB published a list of thirty notable free agents.",
+        "MLB公布了三十位值得關注的自由球員名單。",
+        "a list of + 名詞表示一份名單。"
+      ],
+      [
+        "The report looks ahead to the 2027 season.",
+        "報導展望2027年球季。",
+        "look ahead to 表示展望。"
+      ],
+      [
+        "The end of the World Series shifts attention to the offseason.",
+        "世界大賽結束後，焦點轉向休賽季。",
+        "shift attention to 表示轉移焦點。"
+      ],
+      [
+        "Free agents may seek opportunities with different teams.",
+        "自由球員可能尋求加入不同球隊的機會。",
+        "seek + 名詞表示尋求。"
+      ],
+      [
+        "A ranking is an assessment rather than a guarantee of future performance.",
+        "排名是一種評估，而非未來表現的保證。",
+        "rather than 表示而非。"
+      ]
+    ],
+    "words": [
+      [
+        "free agent",
+        "fri ˈedʒənt",
+        "n.",
+        "自由球員",
+        "The free agent considered several offers."
+      ],
+      [
+        "offseason",
+        "ˈɔfˌsizən",
+        "n.",
+        "休賽季",
+        "Players train during the offseason."
+      ],
+      [
+        "assessment",
+        "əˈsɛsmənt",
+        "n.",
+        "評估",
+        "We completed the assessment."
+      ]
+    ],
+    "category": "MLB",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/ranking-the-free-agents-for-2026-27-offseason",
+    "sourceNote": "依官方公開報導改寫；後段為一般背景與原創學習延伸，非逐字原文。",
+    "batch": "2026-12-13-extra"
+  },
+  {
+    "publisher": "mlb",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "Player transactions during the lockout",
+    "zh": "封館期間的球員交易",
+    "sentences": [
+      [
+        "MLB reported that the collective bargaining agreement expired on December 1.",
+        "MLB報導勞資協議於12月1日到期。",
+        "that 引導受詞子句。"
+      ],
+      [
+        "The league subsequently began a lockout.",
+        "聯盟隨後開始封館。",
+        "subsequently 為時間副詞。"
+      ],
+      [
+        "Major League player transactions are restricted during the lockout.",
+        "封館期間大聯盟球員交易受到限制。",
+        "are restricted 為被動語態。"
+      ],
+      [
+        "Minor League transactions remain permitted.",
+        "小聯盟交易仍然獲准進行。",
+        "remain + 過去分詞表示維持狀態。"
+      ],
+      [
+        "The distinction matters when fans follow roster changes.",
+        "球迷追蹤名單變動時，這項區別相當重要。",
+        "when 引導時間副詞子句。"
+      ]
+    ],
+    "words": [
+      [
+        "expire",
+        "ɪkˈspaɪr",
+        "v.",
+        "到期",
+        "The contract expires tomorrow."
+      ],
+      [
+        "lockout",
+        "ˈlɑkˌaʊt",
+        "n.",
+        "資方封館",
+        "The lockout interrupted negotiations."
+      ],
+      [
+        "transaction",
+        "trænˈzækʃən",
+        "n.",
+        "交易",
+        "The transaction was approved."
+      ]
+    ],
+    "category": "MLB",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
+    "sourceNote": "依官方公開報導改寫；後段為一般背景與原創學習延伸，非逐字原文。",
+    "batch": "2026-12-13-extra"
   },
   {
     "date": "2026-12-11",
