@@ -5888,5 +5888,410 @@
         "Two new releases entered the chart."
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "Boston wins its first NBA Cup behind a late surge",
+    "zh": "塞爾提克末節發力，拿下隊史首座 NBA 盃",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Boston won its first NBA Cup by beating San Antonio 94–84.",
+        "波士頓以 94 比 84 擊敗聖安東尼奧，奪下隊史首座 NBA 盃。",
+        "by + V-ing 說明達成結果的方式。"
+      ],
+      [
+        "Paul George scored 22 points, with 15 of them coming in the fourth quarter.",
+        "保羅・喬治拿下 22 分，其中 15 分在第四節得到。",
+        "with + 名詞 + V-ing 補充說明比分的分布。"
+      ],
+      [
+        "Jayson Tatum collected 18 rebounds and was named tournament MVP.",
+        "傑森・塔圖姆抓下 18 個籃板，並獲選為賽事最有價值球員。",
+        "was named + 頭銜，表示獲選為某個角色。"
+      ],
+      [
+        "Boston grabbed 17 offensive rebounds to San Antonio's five.",
+        "波士頓抓下 17 個進攻籃板，聖安東尼奧則有 5 個。",
+        "A to B 可用來對照兩隊數據。"
+      ],
+      [
+        "The Spurs committed 11 turnovers, whereas the Celtics committed five.",
+        "馬刺出現 11 次失誤，塞爾提克則有 5 次。",
+        "whereas 引導對照子句。"
+      ]
+    ],
+    "words": [
+      [
+        "surge",
+        "sɝdʒ",
+        "n.",
+        "一波猛攻；急升",
+        "A late surge changed the game."
+      ],
+      [
+        "quarter",
+        "ˈkwɔrtɚ",
+        "n.",
+        "比賽的一節",
+        "They led after the first quarter."
+      ],
+      [
+        "collect",
+        "kəˈlɛkt",
+        "v.",
+        "取得；累積",
+        "The center collected ten rebounds."
+      ],
+      [
+        "offensive rebound",
+        "əˈfɛnsɪv ˈribaʊnd",
+        "n.",
+        "進攻籃板",
+        "An offensive rebound gave the team another shot."
+      ],
+      [
+        "turnover",
+        "ˈtɝnˌoʊvɚ",
+        "n.",
+        "失誤導致球權轉換",
+        "The turnover led to a fast break."
+      ],
+      [
+        "whereas",
+        "wɛrˈæz",
+        "conj.",
+        "而；然而",
+        "The visitors played quickly, whereas the hosts slowed the game."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-11",
+    "title": "Minnesota fills a coaching vacancy and adds three players",
+    "zh": "明尼蘇達雙城補上教練空缺，簽下三名球員",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/twins-offseason-notes-coaching-staff-minor-league-signings",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "The Twins hired Matt Lawson as an assistant hitting coach.",
+        "雙城隊聘請麥特・勞森擔任助理打擊教練。",
+        "hire + 人 + as + 職稱，表示聘請某人擔任某職。"
+      ],
+      [
+        "Lawson replaces Trevor Amicone, who left to coach hitting for the Athletics.",
+        "勞森接替崔佛・阿米康；後者離隊，轉任運動家隊打擊教練。",
+        "逗號後的 who 子句補充說明阿米康的去向。"
+      ],
+      [
+        "Before moving to Minnesota, Lawson spent five seasons with the Rangers' Triple-A affiliate in Round Rock.",
+        "在轉往明尼蘇達前，勞森曾在遊騎兵位於圓石城的 3A 球隊任職五個賽季。",
+        "before + V-ing 表「做……之前」，兩個動作的主詞都是 Lawson。"
+      ],
+      [
+        "The club also signed three players with major-league experience to minor-league contracts.",
+        "球團也以小聯盟合約簽下三名有大聯盟經驗的球員。",
+        "sign + 人 + to a contract 是「與某人簽下合約」。"
+      ],
+      [
+        "The group includes two pitchers, Blake Walston and Ricky Vanasco, and outfielder Drew Waters.",
+        "這三人包括兩位投手布雷克・沃斯頓、瑞奇・瓦納斯科，以及外野手德魯・沃特斯。",
+        "逗號間的人名是同位語，說明 two pitchers 指誰。"
+      ]
+    ],
+    "words": [
+      [
+        "vacancy",
+        "ˈvekənsi",
+        "n.",
+        "職缺；空缺",
+        "The club filled a coaching vacancy."
+      ],
+      [
+        "assistant",
+        "əˈsɪstənt",
+        "adj.",
+        "助理的",
+        "She became an assistant coach."
+      ],
+      [
+        "affiliate",
+        "əˈfɪliət",
+        "n.",
+        "附屬球隊；關係機構",
+        "The prospect played for a Triple-A affiliate."
+      ],
+      [
+        "replace",
+        "rɪˈples",
+        "v.",
+        "接替；取代",
+        "A new coach will replace him."
+      ],
+      [
+        "contract",
+        "ˈkɑntrækt",
+        "n.",
+        "合約",
+        "He signed a minor-league contract."
+      ],
+      [
+        "outfielder",
+        "ˈaʊtˌfildɚ",
+        "n.",
+        "外野手",
+        "The outfielder caught the fly ball."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "Jacksonville expects J.K. Dobbins to make his team debut",
+    "zh": "傑克森維爾美洲虎預計讓 J.K. 多賓斯迎來球隊首秀",
+    "source": "NFL.com",
+    "url": "https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Jacksonville expects running back J.K. Dobbins to make his first appearance for the team on Monday.",
+        "傑克森維爾美洲虎預計，跑衛 J.K. 多賓斯將於週一首度代表球隊出賽。",
+        "expect + 人 + to V 表「預期某人會做某事」。"
+      ],
+      [
+        "Head coach Liam Coen said the debut would come against Pittsburgh.",
+        "總教練連恩・柯恩表示，多賓斯的首戰對手將是匹茲堡。",
+        "would 是間接引語中從過去時間點看未來的用法。"
+      ],
+      [
+        "Dobbins had signed with the Jaguars on December 7.",
+        "多賓斯已於 12 月 7 日與美洲虎簽約。",
+        "had signed 表示簽約早於教練發言。"
+      ],
+      [
+        "He joined Jacksonville after Denver released him.",
+        "丹佛釋出他後，他加入了傑克森維爾。",
+        "after 引導時間子句，說明兩個事件的順序。"
+      ],
+      [
+        "The roundup also reported that Baltimore had signed David Olajiga from its practice squad.",
+        "這份聯盟快訊也報導，巴爾的摩從練習名單簽下大衛・奧拉吉加。",
+        "report that 後面接報導內容；from 表示球員原本所在的名單。"
+      ]
+    ],
+    "words": [
+      [
+        "running back",
+        "ˈrʌnɪŋ bæk",
+        "n.",
+        "跑衛",
+        "The running back took a handoff."
+      ],
+      [
+        "appearance",
+        "əˈpɪrəns",
+        "n.",
+        "出場；亮相",
+        "He made his first appearance on Monday."
+      ],
+      [
+        "debut",
+        "deɪˈbju",
+        "n.",
+        "初次出賽；首秀",
+        "Her league debut drew a big crowd."
+      ],
+      [
+        "release",
+        "rɪˈlis",
+        "v.",
+        "釋出球員",
+        "The club decided to release a veteran."
+      ],
+      [
+        "roundup",
+        "ˈraʊndˌʌp",
+        "n.",
+        "消息彙整；快訊",
+        "The weekly roundup covers roster news."
+      ],
+      [
+        "practice squad",
+        "ˈpræktɪs skwɑd",
+        "n.",
+        "練習名單",
+        "The club signed him to its practice squad."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "A24's The Debut posts a strong per-theater average",
+    "zh": "A24《The Debut》開片單日平均每家戲院票房亮眼",
+    "source": "The Numbers",
+    "url": "https://www.the-numbers.com/news/261920830-Saturday-update-Zero-A-D-on-course-to-end-Sunrise-on-the-Reapings-run-at-the-top",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "A24's The Debut opened in only five theaters on Friday.",
+        "A24 發行的《The Debut》週五僅在五家戲院上映。",
+        "only 放在數量前，強調規模有限。"
+      ],
+      [
+        "The Numbers reported that the film earned 227,562 dollars that day.",
+        "票房資料網站 The Numbers 報導，該片當天收入 227,562 美元。",
+        "report that 接完整子句；that day 指前句的週五。"
+      ],
+      [
+        "That worked out to about 45,512 dollars per theater.",
+        "換算後，平均每家戲院約 45,512 美元。",
+        "work out to 表「換算得出」。"
+      ],
+      [
+        "A per-theater average divides the total by the number of venues.",
+        "平均每家戲院票房，是用總收入除以放映戲院數。",
+        "divide A by B 指「用 A 除以 B」。"
+      ],
+      [
+        "A high average in limited release does not necessarily mean the film has the highest total gross.",
+        "限量上映時的平均票房很高，不一定表示總票房最高。",
+        "not necessarily 表「不一定」，不是「一定不」。"
+      ]
+    ],
+    "words": [
+      [
+        "limited release",
+        "ˈlɪmətɪd rɪˈlis",
+        "n.",
+        "小規模上映",
+        "The film began with a limited release."
+      ],
+      [
+        "earn",
+        "ɝn",
+        "v.",
+        "賺得；取得收入",
+        "The movie earned more on Saturday."
+      ],
+      [
+        "work out to",
+        "wɝk aʊt tə",
+        "phr. v.",
+        "換算為；算起來等於",
+        "The cost worked out to ten dollars a person."
+      ],
+      [
+        "average",
+        "ˈævərɪdʒ",
+        "n.",
+        "平均值",
+        "The average rose on the second day."
+      ],
+      [
+        "venue",
+        "ˈvɛnju",
+        "n.",
+        "場地；放映地點",
+        "The festival uses several venues."
+      ],
+      [
+        "gross",
+        "ɡroʊs",
+        "n.",
+        "票房總額；總收入",
+        "The weekend gross was above expectations."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-11",
+    "title": "New live albums bring concert tours back to listeners",
+    "zh": "新現場專輯讓樂迷重溫巡演",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/new-music-friday-songs-singles-albums-11-december-2026/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Official Charts highlighted several live albums in its December 11 release guide.",
+        "Official Charts 在 12 月 11 日的新作指南中介紹了數張現場專輯。",
+        "highlight 在此表示「特別介紹或強調」。"
+      ],
+      [
+        "Ariana Grande's tour album arrived alongside the premiere of her concert film.",
+        "亞莉安娜・格蘭德的巡演專輯與演唱會電影同期推出。",
+        "alongside 在此表示兩件事同期發生。"
+      ],
+      [
+        "Noah Kahan's live album drew on recordings from his North American stadium tour.",
+        "諾亞・卡漢的現場專輯取材自他在北美體育場巡演的錄音。",
+        "draw on 表「取材自」；過去式是 drew on。"
+      ],
+      [
+        "Twenty One Pilots included performances recorded in Ohio and London.",
+        "二十一名飛員收錄了在俄亥俄州與倫敦錄製的演出。",
+        "recorded in 是過去分詞片語，修飾 performances。"
+      ],
+      [
+        "The guide also listed anniversary editions, including Billy Joel's Turnstiles.",
+        "指南也列出多張週年紀念版，包括比利・喬的《Turnstiles》。",
+        "including 引出例子，不代表完整清單。"
+      ]
+    ],
+    "words": [
+      [
+        "highlight",
+        "ˈhaɪˌlaɪt",
+        "v.",
+        "特別介紹；強調",
+        "The guide highlights three new releases."
+      ],
+      [
+        "premiere",
+        "prɪˈmɪr",
+        "n.",
+        "首映；首播",
+        "The cast attended the film's premiere."
+      ],
+      [
+        "alongside",
+        "əˈlɔŋˌsaɪd",
+        "prep.",
+        "與……一起；與……同期",
+        "The single came out alongside the video."
+      ],
+      [
+        "draw on",
+        "drɔ ɑn",
+        "phr. v.",
+        "取材自；借助",
+        "The album draws on recordings from the tour."
+      ],
+      [
+        "stadium",
+        "ˈstediəm",
+        "n.",
+        "體育場",
+        "The singer played at a large stadium."
+      ],
+      [
+        "anniversary edition",
+        "ˌænəˈvɝsəri ɪˈdɪʃən",
+        "n.",
+        "週年紀念版",
+        "The anniversary edition includes extra tracks."
+      ]
+    ]
   }
 ]
