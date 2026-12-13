@@ -1,0 +1,60 @@
+name: English Go live browser checks
+on:
+  workflow_dispatch:
+  page_build:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        device: ['Desktop Chrome', 'Pixel 7', 'iPhone 13']
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Test deployed site
+        env:
+          DEVICE: ${{ matrix.device }}
+        run: |
+          node --input-type=module <<'JS'
+          import { chromium, webkit, devices } from 'playwright';
+          import assert from 'node:assert/strict';
+          const device=process.env.DEVICE;
+          const browser=await (device==='iPhone 13'?webkit:chromium).launch();
+          const context=await browser.newContext(devices[device]);
+          const page=await context.newPage();
+          const base='https://carter23j.github.io/toeic-cards/';
+          const visible=async id=>page.locator('#'+id).isVisible();
+          let ready=false;
+          for(let i=0;i<12;i++){
+            const r=await page.goto(base+'phrases.html?check='+Date.now(),{waitUntil:'domcontentloaded'});
+            if(r?.ok() && await visible('openDialog')){ready=true;break;}
+            await new Promise(r=>setTimeout(r,5000));
+          }
+          assert(ready,'Live menu not available');
+          await page.click('#openDialog');
+          assert(await visible('dialogPanel'));
+          assert(!(await visible('singlePanel')));
+          assert(await page.locator('#dlgSelect option').count()>=18);
+          await page.click('#modeBack');
+          await page.click('#openSingle');
+          assert(await visible('singlePanel'));
+          assert(!(await visible('dialogPanel')));
+          assert((await page.locator('#en').innerText()).length>0);
+          await page.click('#modeBack');
+          assert(await visible('modeMenu'));
+          await page.goto(base+'daily.html',{waitUntil:'domcontentloaded'});
+          const sw=await page.evaluate(async()=>{if(!navigator.serviceWorker)return false;const reg=await Promise.race([navigator.serviceWorker.ready,new Promise(r=>setTimeout(()=>r(null),90000))]);if(!reg)return false;await reg.update();return !!reg.active;});
+          assert(sw,'Service worker not active');
+          await page.reload({waitUntil:'domcontentloaded'});
+          await page.goto(base+'phrases.html',{waitUntil:'domcontentloaded'});
+          assert(await visible('openDialog'));
+          console.log(device+' PASS live navigation, separate panels, service worker activation and update check');
+          await browser.close();
+          JS
