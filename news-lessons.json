@@ -2,6 +2,206 @@
   {
     "date": "2026-12-13",
     "published": "2026-12-12",
+    "title": "Airline customers face a data breach",
+    "zh": "航空旅客面臨資料外洩",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "category": "財經科技",
+    "source": "CNN Newsource / KVIA（公開報導摘要）",
+    "publisher": "cnn",
+    "sentences": [
+      [
+        "Several European airlines reported cybersecurity breaches.",
+        "數家歐洲航空公司通報資安事件。",
+        "辨識主詞與主要動詞，注意時態及動詞後的受詞。"
+      ],
+      [
+        "Personal information belonging to hundreds of thousands of customers was exposed.",
+        "數十萬名客戶的個人資訊遭到外洩。",
+        "辨識句中的動詞片語及修飾語。"
+      ],
+      [
+        "The incidents highlight the importance of protecting passenger data.",
+        "這些事件凸顯保護旅客資料的重要性。",
+        "辨識主句的主詞、動詞與受詞或補語。"
+      ]
+    ],
+    "words": [
+      [
+        "breach",
+        "britʃ",
+        "n.",
+        "外洩；違反",
+        "A data breach can undermine customer trust."
+      ],
+      [
+        "expose",
+        "ɪkˈspoz",
+        "v.",
+        "使暴露",
+        "The error exposed sensitive information."
+      ],
+      [
+        "passenger",
+        "ˈpæsəndʒɚ",
+        "n.",
+        "旅客",
+        "Passengers received a warning."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "Livestream shopping targets younger consumers",
+    "zh": "直播購物瞄準年輕消費者",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/12/can-livestreams-sell-gen-z-on-vintage-chanel-and-diamonds-tiktok-says-yes/",
+    "category": "財經科技",
+    "source": "CNN Newsource / KVIA（公開報導摘要）",
+    "publisher": "cnn",
+    "sentences": [
+      [
+        "Retailers are using live videos to reach younger shoppers.",
+        "零售商利用直播影片接觸年輕消費者。",
+        "辨識主詞與主要動詞，注意時態及動詞後的受詞。"
+      ],
+      [
+        "Viewers can ask questions and purchase items through the platform.",
+        "觀眾可以透過平台提問及購買商品。",
+        "辨識句中的動詞片語及修飾語。"
+      ],
+      [
+        "The approach combines entertainment with online retail.",
+        "這種方式結合娛樂與網路零售。",
+        "辨識主句的主詞、動詞與受詞或補語。"
+      ]
+    ],
+    "words": [
+      [
+        "retailer",
+        "ˈriˌtelɚ",
+        "n.",
+        "零售商",
+        "The retailer launched a website."
+      ],
+      [
+        "purchase",
+        "ˈpɝtʃəs",
+        "v.",
+        "購買",
+        "Customers can purchase items online."
+      ],
+      [
+        "combine",
+        "kəmˈbaɪn",
+        "v.",
+        "結合",
+        "The service combines two features."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "Communities organize vigils for Jacky Liang",
+    "zh": "各地社群為梁姓受害者舉辦追思活動",
+    "url": "https://kvia.com/cnn-national/2026/12/12/rallies-and-vigils-to-be-held-coast-to-coast-to-demand-justice-in-fatal-nyc-subway-beating-of-jacky-liang/",
+    "category": "國際社會",
+    "source": "CNN Newsource / KVIA（公開報導摘要）",
+    "publisher": "cnn",
+    "sentences": [
+      [
+        "Community groups announced gatherings in memory of Jacky Liang.",
+        "社群團體宣布舉辦追思Jacky Liang的集會。",
+        "辨識主詞與主要動詞，注意時態及動詞後的受詞。"
+      ],
+      [
+        "Events were planned in more than 80 cities.",
+        "逾80座城市規劃了相關活動。",
+        "辨識句中的動詞片語及修飾語。"
+      ],
+      [
+        "Organizers called attention to the safety of Asian American communities.",
+        "主辦者呼籲關注亞裔美國人社群的安全。",
+        "辨識主句的主詞、動詞與受詞或補語。"
+      ]
+    ],
+    "words": [
+      [
+        "vigil",
+        "ˈvɪdʒəl",
+        "n.",
+        "守夜追思活動",
+        "Residents held a vigil."
+      ],
+      [
+        "organizer",
+        "ˈɔrɡəˌnaɪzɚ",
+        "n.",
+        "主辦者",
+        "The organizers announced the event."
+      ],
+      [
+        "community",
+        "kəˈmjunətɪ",
+        "n.",
+        "社群",
+        "The community gathered together."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
+    "title": "Vance outlines his economic views before G20",
+    "zh": "范斯在G20前闡述經濟觀點",
+    "url": "https://kvia.com/politics/cnn-us-politics/2026/12/12/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit/",
+    "category": "國際財經",
+    "source": "CNN Newsource / KVIA（公開報導摘要）",
+    "publisher": "cnn",
+    "sentences": [
+      [
+        "JD Vance addressed business leaders before the G20 summit.",
+        "范斯在G20峰會前向商界領袖發表演說。",
+        "辨識主詞與主要動詞，注意時態及動詞後的受詞。"
+      ],
+      [
+        "He argued that economic policy should focus more on American workers.",
+        "他主張經濟政策應更重視美國勞工。",
+        "辨識句中的動詞片語及修飾語。"
+      ],
+      [
+        "He also presented artificial intelligence as a potential source of prosperity.",
+        "他也將人工智慧視為可能帶來繁榮的途徑。",
+        "辨識主句的主詞、動詞與受詞或補語。"
+      ]
+    ],
+    "words": [
+      [
+        "summit",
+        "ˈsʌmɪt",
+        "n.",
+        "峰會",
+        "Leaders attended the summit."
+      ],
+      [
+        "prosperity",
+        "prɑˈspɛrətɪ",
+        "n.",
+        "繁榮",
+        "Trade may contribute to prosperity."
+      ],
+      [
+        "potential",
+        "pəˈtɛnʃəl",
+        "adj.",
+        "潛在的",
+        "The technology has potential benefits."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-12",
     "title": "NBA expansion moves closer to a vote",
     "zh": "NBA擴編逐步接近表決",
     "source": "NBA.com",
@@ -459,6 +659,56 @@
         "n.",
         "票房總額；總收入",
         "The weekend gross was above expectations."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-11",
+    "title": "Netflix secures future World Cup broadcasting rights",
+    "zh": "Netflix取得未來世界盃轉播權",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/11/netflix-beats-out-fox-to-us-world-cup-tv-rights-in-2030-and-2034/",
+    "category": "體育財經",
+    "source": "CNN Newsource / KVIA（公開報導摘要）",
+    "publisher": "cnn",
+    "sentences": [
+      [
+        "Netflix has reportedly secured US broadcast rights for two future World Cups.",
+        "據報Netflix已取得未來兩屆世界盃的美國轉播權。",
+        "辨識主詞與主要動詞，注意時態及動詞後的受詞。"
+      ],
+      [
+        "Fox competed for the same rights.",
+        "福斯也參與相同轉播權的競爭。",
+        "辨識句中的動詞片語及修飾語。"
+      ],
+      [
+        "The reported agreement signals a shift in sports broadcasting.",
+        "據報這項協議象徵體育轉播市場的轉變。",
+        "辨識主句的主詞、動詞與受詞或補語。"
+      ]
+    ],
+    "words": [
+      [
+        "secure",
+        "sɪˈkjʊr",
+        "v.",
+        "取得",
+        "The company secured a contract."
+      ],
+      [
+        "broadcast",
+        "ˈbrɔdˌkæst",
+        "n.",
+        "轉播",
+        "The broadcast attracted viewers."
+      ],
+      [
+        "shift",
+        "ʃɪft",
+        "n.",
+        "轉變",
+        "The industry faces a major shift."
       ]
     ]
   },
