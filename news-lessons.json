@@ -1,6 +1,59 @@
 [
   {
     "date": "2026-12-13",
+    "published": "2026-12-13",
+    "title": "Miami prepares for the G20 summit",
+    "zh": "邁阿密準備迎接G20峰會",
+    "source": "CNN Newsource / KVIA（公開搜尋摘要，非全文）",
+    "publisher": "cnn",
+    "category": "國際時事",
+    "url": "https://kvia.com/politics/cnn-us-politics/2026/12/13/trump-prepares-to-play-g20-host-as-multiple-shadows-loom-over-the-summit/",
+    "sentences": [
+      [
+        "World leaders are expected to gather in Miami for the G20 summit.",
+        "各國領袖預計在邁阿密出席G20峰會。",
+        "be expected to + 原形動詞：預計做某事。"
+      ],
+      [
+        "President Trump will host the international meeting.",
+        "川普總統將主持這場國際會議。",
+        "will + 原形動詞：表達未來事件。"
+      ]
+    ],
+    "words": [
+      [
+        "summit",
+        "ˈsʌmɪt",
+        "n.",
+        "峰會",
+        "The summit begins next week."
+      ],
+      [
+        "host",
+        "host",
+        "v.",
+        "主辦",
+        "Our city will host a conference."
+      ],
+      [
+        "gather",
+        "ˈɡæðɚ",
+        "v.",
+        "聚集",
+        "Engineers gathered for a meeting."
+      ],
+      [
+        "international",
+        "ˌɪntɚˈnæʃənəl",
+        "adj.",
+        "國際的",
+        "We attended an international exhibition."
+      ]
+    ],
+    "sourceNote": "僅根據公開搜尋摘要改寫，原文頁面無法直接讀取；例句為原創練習。"
+  },
+  {
+    "date": "2026-12-13",
     "published": "2026-12-12",
     "title": "Airline customers face a data breach",
     "zh": "航空旅客面臨資料外洩",
@@ -661,6 +714,59 @@
         "The weekend gross was above expectations."
       ]
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "published": "2026-12-11",
+    "title": "US Senate approves temporary government funding",
+    "zh": "美國參議院通過臨時政府撥款",
+    "source": "CNN Newsource / KVIA（公開搜尋摘要，非全文）",
+    "publisher": "cnn",
+    "category": "國際財經",
+    "url": "https://kvia.com/news/top-stories/2026/12/11/senate-votes-to-avert-government-shutdown-ahead-of-midnight-deadline/",
+    "sentences": [
+      [
+        "The US Senate approved funding to keep the government operating into March.",
+        "美國參議院通過撥款，使政府運作延續至三月。",
+        "to + 原形動詞：表示目的；keep + 受詞 + V-ing 表示使某事持續。"
+      ],
+      [
+        "The vote took place before the funding deadline.",
+        "表決在撥款期限前舉行。",
+        "take place 表示舉行或發生；before 引導時間。"
+      ]
+    ],
+    "words": [
+      [
+        "funding",
+        "ˈfʌndɪŋ",
+        "n.",
+        "資金；撥款",
+        "The project requires additional funding."
+      ],
+      [
+        "deadline",
+        "ˈdɛdˌlaɪn",
+        "n.",
+        "截止期限",
+        "We must meet the deadline."
+      ],
+      [
+        "approve",
+        "əˈpruv",
+        "v.",
+        "核准",
+        "The manager approved the proposal."
+      ],
+      [
+        "temporary",
+        "ˈtɛmpəˌrɛrɪ",
+        "adj.",
+        "臨時的",
+        "We installed a temporary power supply."
+      ]
+    ],
+    "sourceNote": "僅根據公開搜尋摘要改寫，原文頁面無法直接讀取；例句為原創練習。"
   },
   {
     "date": "2026-12-13",
