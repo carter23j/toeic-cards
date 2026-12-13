@@ -53,6 +53,81 @@
     "sourceNote": "僅根據公開搜尋摘要改寫，原文頁面無法直接讀取；例句為原創練習。"
   },
   {
+    "date": "2026-12-12",
+    "published": "2026-12-12",
+    "title": "Cybersecurity concerns grow as AI advances",
+    "zh": "AI發展加劇資安疑慮",
+    "source": "CNN Newsource / KVIA",
+    "publisher": "cnn",
+    "category": "科技",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/12/cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started/",
+    "sentences": [
+      [
+        "Recent cyber incidents have interrupted public services and business operations.",
+        "近期資安事件已干擾公共服務及企業營運。",
+        "現在完成式 have + 過去分詞。"
+      ],
+      [
+        "Some factories in South Korea were forced to stop operating.",
+        "南韓部分工廠被迫停止運作。",
+        "be forced to + 原形動詞：被迫做某事。"
+      ],
+      [
+        "Port operations in South Africa were also affected.",
+        "南非港口作業也受到影響。",
+        "were + 過去分詞：過去式被動語態。"
+      ],
+      [
+        "Experts warn that AI could make digital attacks easier to carry out.",
+        "專家警告，AI可能使數位攻擊更容易執行。",
+        "warn that + 子句；make + 受詞 + 形容詞。"
+      ],
+      [
+        "It is not yet clear whether AI played a role in every incident.",
+        "目前尚不清楚AI是否涉及每起事件。",
+        "whether 引導間接疑問句。"
+      ]
+    ],
+    "words": [
+      [
+        "disruption",
+        "dɪsˈrʌpʃən",
+        "n.",
+        "中斷",
+        "The outage caused a disruption."
+      ],
+      [
+        "operation",
+        "ˌɑpəˈreʃən",
+        "n.",
+        "營運；作業",
+        "Normal operations resumed."
+      ],
+      [
+        "incident",
+        "ˈɪnsədənt",
+        "n.",
+        "事件",
+        "Please report the incident."
+      ],
+      [
+        "cybersecurity",
+        "ˌsaɪbɚsɪˈkjʊrəti",
+        "n.",
+        "資訊安全",
+        "Cybersecurity is important for every business."
+      ],
+      [
+        "affect",
+        "əˈfɛkt",
+        "v.",
+        "影響",
+        "The delay affected our schedule."
+      ]
+    ],
+    "sourceNote": "依 CNN Newsource 授權轉載頁面公開可讀段落原創改寫；例句為延伸練習。"
+  },
+  {
     "date": "2026-12-13",
     "published": "2026-12-12",
     "title": "Airline customers face a data breach",
