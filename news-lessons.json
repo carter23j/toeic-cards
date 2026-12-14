@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-14",
+    "published": "2026-12-13",
+    "title": "Miami closes out a tight game against New York",
+    "zh": "熱火守住領先，擊敗尼克",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/heat/news/coups-takeaways-clutch-win-knicks-strong-start-strong-finish-antetokounmpo-adebayo-brunson-anunoby",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "The Miami Heat held off the New York Knicks for a 104–98 win.",
+        "邁阿密熱火抵擋紐約尼克的反撲，以 104 比 98 獲勝。",
+        "hold off + 對手：擋住對方的反撲；for a win 表示結果。"
+      ],
+      [
+        "New York narrowed the gap in the fourth quarter.",
+        "紐約在第四節縮小了分差。",
+        "narrow 作動詞表示「縮小」；in the fourth quarter 說明時間。"
+      ],
+      [
+        "Giannis Antetokounmpo hit a three-pointer after a late Miami timeout.",
+        "比賽末段熱火喊了暫停，隨後字母哥投進一記三分球。",
+        "after + 名詞片語表示「在……之後」。"
+      ],
+      [
+        "Miami’s reserves outscored New York’s reserves 40–20.",
+        "熱火替補球員在得分上以 40 比 20 勝過尼克替補球員。",
+        "outscore + 對手 + 比分：得分超過對手，後接具體比分。"
+      ],
+      [
+        "With the victory, Miami improved to 8–3 in clutch games.",
+        "拿下這場勝利後，熱火在末段比分接近的比賽中戰績提升到 8 勝 3 敗。",
+        "improve to + 戰績：戰績提升到某個數字。"
+      ]
+    ],
+    "words": [
+      [
+        "hold off",
+        "/hoʊld ɔf/",
+        "phr. v.",
+        "抵擋；遏制",
+        "The home team held off a late rally."
+      ],
+      [
+        "narrow",
+        "/ˈnæroʊ/",
+        "v.",
+        "縮小",
+        "The visitors narrowed the gap to two points."
+      ],
+      [
+        "quarter",
+        "/ˈkwɔrtɚ/",
+        "n.",
+        "一節比賽",
+        "She scored eight points in the final quarter."
+      ],
+      [
+        "timeout",
+        "/ˈtaɪmaʊt/",
+        "n.",
+        "暫停",
+        "The coach called a timeout."
+      ],
+      [
+        "reserve",
+        "/rɪˈzɝv/",
+        "n.",
+        "替補球員",
+        "Two reserves entered the game at once."
+      ],
+      [
+        "outscore",
+        "/ˌaʊtˈskɔr/",
+        "v.",
+        "得分超過",
+        "They outscored their opponents in the second half."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "published": "2026-12-12",
+    "title": "Chris Short’s 15 innings without a run",
+    "zh": "回顧費城人投手 Chris Short 的 15 局無失分",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB looked back at a game Chris Short pitched for Philadelphia in 1965.",
+        "MLB 回顧了 Chris Short 在 1965 年替費城人隊投的一場比賽。",
+        "a game (that) Chris Short pitched：關係代名詞作受詞時可省略。"
+      ],
+      [
+        "The left-hander kept the Mets off the scoreboard for 15 innings.",
+        "這位左投手在 15 局投球中讓大都會隊一分未得。",
+        "keep + 受詞 + off the scoreboard：不讓對方得分。"
+      ],
+      [
+        "His 18 strikeouts set a Phillies record.",
+        "他投出 18 次三振，創下費城人隊紀錄。",
+        "set a record 是「創下紀錄」；set 的過去式仍是 set。"
+      ],
+      [
+        "Mets starter Rob Gardner also went 15 innings without allowing a run.",
+        "大都會先發投手 Rob Gardner 也投了 15 局，沒有失分。",
+        "without + V-ing：沒有做某事；without allowing a run 表示沒有失分。"
+      ],
+      [
+        "Neither team scored before the game stopped after the 18th inning.",
+        "比賽在第 18 局打完後停止，兩隊都沒有得分。",
+        "neither + 單數名詞表示「兩者都不」。"
+      ]
+    ],
+    "words": [
+      [
+        "left-hander",
+        "/ˈlɛft ˌhændɚ/",
+        "n.",
+        "左撇子；左投手",
+        "The left-hander took the mound in the seventh."
+      ],
+      [
+        "scoreboard",
+        "/ˈskɔrˌbɔrd/",
+        "n.",
+        "記分板",
+        "The scoreboard showed a tie."
+      ],
+      [
+        "inning",
+        "/ˈɪnɪŋ/",
+        "n.",
+        "局",
+        "Neither side scored in the ninth inning."
+      ],
+      [
+        "strikeout",
+        "/ˈstraɪkˌaʊt/",
+        "n.",
+        "三振出局",
+        "The pitcher got a strikeout with two runners on base."
+      ],
+      [
+        "starter",
+        "/ˈstɑrtɚ/",
+        "n.",
+        "先發球員；先發投手",
+        "The starter pitched well under pressure."
+      ],
+      [
+        "allow",
+        "/əˈlaʊ/",
+        "v.",
+        "讓對手取得（安打或分數）",
+        "The pitcher allowed only one run."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "published": "2026-12-13",
+    "title": "Tampa Bay scores late to beat Baltimore by one",
+    "zh": "海盜隊最後一波攻勢超前，以 1 分擊敗烏鴉隊",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Tampa Bay came back to beat Baltimore 33–32 in Week 14.",
+        "坦帕灣海盜隊在第 14 週逆轉，以 33 比 32 擊敗巴爾的摩烏鴉隊。",
+        "come back to beat + 對手：落後後反超並取勝。"
+      ],
+      [
+        "The Buccaneers had trailed by nine points early in the game.",
+        "海盜隊在比賽初期曾落後 9 分。",
+        "had trailed 用過去完成式，表示這次落後發生在前句所述勝利之前。"
+      ],
+      [
+        "Al-Quadin Muhammad intercepted a pass shortly before the final two minutes.",
+        "比賽即將進入最後兩分鐘時，Al-Quadin Muhammad 抄截了一次傳球。",
+        "shortly before + 時間點：就在某個時間點之前不久。"
+      ],
+      [
+        "Baker Mayfield then led a 56-yard drive that took 13 plays.",
+        "接著 Baker Mayfield 指揮球隊用 13 次進攻推進了 56 碼。",
+        "that took 13 plays 修飾 a 56-yard drive；yard 作複合形容詞時不加 s。"
+      ],
+      [
+        "Cade Otton caught a touchdown pass from Mayfield as time expired.",
+        "時間終了時，Cade Otton 接到 Mayfield 的傳球達陣。",
+        "as + 子句表示兩件事幾乎同時發生。"
+      ]
+    ],
+    "words": [
+      [
+        "trail",
+        "/treɪl/",
+        "v.",
+        "落後",
+        "The team trailed by seven at halftime."
+      ],
+      [
+        "intercept",
+        "/ˌɪntɚˈsɛpt/",
+        "v.",
+        "抄截",
+        "The defender intercepted the pass near midfield."
+      ],
+      [
+        "drive",
+        "/draɪv/",
+        "n.",
+        "一波連續攻勢",
+        "The final drive started at their own 25-yard line."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃˌdaʊn/",
+        "n.",
+        "達陣",
+        "A touchdown put the team ahead."
+      ],
+      [
+        "expire",
+        "/ɪkˈspaɪr/",
+        "v.",
+        "（時間）到期；終了",
+        "The clock expired before the next play."
+      ],
+      [
+        "comeback",
+        "/ˈkʌmˌbæk/",
+        "n.",
+        "逆轉；反撲",
+        "The fans cheered the comeback."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "published": "2026-12-10",
+    "title": "Two major films return to North American theaters",
+    "zh": "兩部大片重返北美戲院",
+    "source": "The Numbers",
+    "url": "https://www.the-numbers.com/news/261900830-Theater-counts-Sunrise-on-the-Reaping-takes-back-the-top-spot-as-the-widest-release",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "The Numbers reported that two earlier hits would return to theaters in December.",
+        "The Numbers 報導，兩部先前上映的熱門電影將在 12 月重返戲院。",
+        "reported that 後接報導內容；would 表示從過去報導時間看將來。"
+      ],
+      [
+        "The Odyssey was set to play at 1,607 locations.",
+        "《奧德賽》預計在 1,607 個地點放映。",
+        "be set to + 原形動詞：已安排、預計做某事。"
+      ],
+      [
+        "Project Hail Mary was scheduled to return to 1,573 theaters.",
+        "《挽救計畫》預定在 1,573 家戲院重新上映。",
+        "be scheduled to + 原形動詞：已排定做某事。"
+      ],
+      [
+        "Both films had already played in theaters earlier in the year.",
+        "這兩部電影當年稍早都已在戲院上映過。",
+        "had already played 是過去完成式，強調先前上映早於本次重映。"
+      ],
+      [
+        "Their theater counts were lower than those of the weekend’s broadest releases.",
+        "兩部片的放映地點數量都比該週末發行最廣的幾部片少。",
+        "those of 代替重複的 theater counts of，讓比較對象一致。"
+      ]
+    ],
+    "words": [
+      [
+        "theater",
+        "/ˈθiətɚ/",
+        "n.",
+        "戲院；劇院",
+        "The theater added another screening."
+      ],
+      [
+        "rerelease",
+        "/ˌriːrɪˈliːs/",
+        "n.",
+        "重新發行；重映",
+        "The rerelease attracted longtime fans."
+      ],
+      [
+        "screening",
+        "/ˈskriːnɪŋ/",
+        "n.",
+        "放映場次",
+        "We bought tickets for the afternoon screening."
+      ],
+      [
+        "location",
+        "/loʊˈkeɪʃən/",
+        "n.",
+        "地點；據點",
+        "The chain opened a new location."
+      ],
+      [
+        "schedule",
+        "/ˈskɛdʒuːl/",
+        "v.",
+        "排定；安排",
+        "They scheduled two shows for Saturday."
+      ],
+      [
+        "release",
+        "/rɪˈliːs/",
+        "n.",
+        "發行；發行作品",
+        "The studio moved the release to spring."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "published": "2026-12-11",
+    "title": "Wham! returns to the top of the UK singles chart",
+    "zh": "Wham! 的聖誕歌曲重返英國單曲榜冠軍",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-elton-john-cmat-new-peak-2026/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Wham!’s Last Christmas moved from second place to first on the UK singles chart.",
+        "Wham! 的〈Last Christmas〉在英國單曲榜從第 2 名升到第 1 名。",
+        "from A to B 表示從原本的名次移到新的名次。"
+      ],
+      [
+        "Official Charts counted 10.6 million UK streams for the song that week.",
+        "英國官方榜單統計，這首歌該週在英國有 1,060 萬次串流播放。",
+        "that week 指文中當週；count + 數量表示統計到的數目。"
+      ],
+      [
+        "The 1984 single had now spent 13 separate weeks at number one.",
+        "這首 1984 年發行的單曲至此已累計 13 週位居榜首，各週並非連續。",
+        "spend + 一段時間 + at + 名次：在某個名次停留多久。"
+      ],
+      [
+        "Ashe’s previous number one fell one place to second.",
+        "上週位居第 1 的 Ashe 單曲下滑一名，來到第 2。",
+        "fall one place 表示下滑一名；to second 標出新的排名。"
+      ],
+      [
+        "A new version of Step Into Christmas helped the song reach a new high at number four.",
+        "新版本助〈Step Into Christmas〉升上第 4 名，創下這首歌的最佳名次。",
+        "help + 受詞 + 原形動詞：協助某人或某物達成某事。"
+      ]
+    ],
+    "words": [
+      [
+        "single",
+        "/ˈsɪŋɡəl/",
+        "n.",
+        "單曲",
+        "The band released a new single in June."
+      ],
+      [
+        "chart",
+        "/tʃɑrt/",
+        "n.",
+        "排行榜",
+        "The song entered the chart at number six."
+      ],
+      [
+        "stream",
+        "/striːm/",
+        "n.",
+        "一次串流播放",
+        "The song reached a million streams."
+      ],
+      [
+        "separate",
+        "/ˈsɛpərət/",
+        "adj.",
+        "分開的；不連續的",
+        "They released the two tracks on separate days."
+      ],
+      [
+        "previous",
+        "/ˈpriːviəs/",
+        "adj.",
+        "先前的",
+        "The album beat the band’s previous record."
+      ],
+      [
+        "version",
+        "/ˈvɝʒən/",
+        "n.",
+        "版本",
+        "The acoustic version is shorter."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-13",
     "published": "2026-12-13",
     "title": "Miami prepares for the G20 summit",
