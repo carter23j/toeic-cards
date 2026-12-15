@@ -82,87 +82,6 @@
   },
   {
     "date": "2026-12-15",
-    "published": "2026-12-12",
-    "title": "Four hitters with at least two homers in each of three straight games",
-    "zh": "連三場至少雙響砲：大聯盟史上僅四人做到",
-    "source": "MLB.com",
-    "url": "https://www.mlb.com/news/players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
-    "category": "MLB",
-    "publisher": "mlb",
-    "sentences": [
-      [
-        "Only four players in MLB history have hit at least two home runs in each of three straight games.",
-        "大聯盟史上只有四位球員曾連續三場比賽，每場至少擊出兩支全壘打。",
-        "have hit 是現在完成式，用來統計截至目前發生過的事；each of 強調每一場。"
-      ],
-      [
-        "Gus Zernial was the first to do it, in 1951.",
-        "Gus Zernial 在 1951 年成為第一位做到的球員。",
-        "the first to + 原形動詞表示第一位完成某件事的人。"
-      ],
-      [
-        "Frank Thomas hit six homers over three games for the Mets in August 1962.",
-        "Frank Thomas 在 1962 年 8 月替大都會出賽，三場比賽合計擊出六支全壘打。",
-        "over three games 表示在三場比賽的期間累計。"
-      ],
-      [
-        "Lee May matched the feat in May 1969 while playing for Cincinnati.",
-        "Lee May 效力辛辛那提時，在 1969 年 5 月也達成這項紀錄。",
-        "while playing 是 while he was playing 的簡化寫法。"
-      ],
-      [
-        "Jeff DaVanon collected 10 hits during his three-game run in June 2003.",
-        "Jeff DaVanon 在 2003 年 6 月的那三場比賽裡共敲出 10 支安打。",
-        "during + 名詞片語表示在某一段時間內。"
-      ]
-    ],
-    "words": [
-      [
-        "hitter",
-        "/ˈhɪtɚ/",
-        "n.",
-        "打者",
-        "The hitter drove the ball to left field."
-      ],
-      [
-        "homer",
-        "/ˈhoʊmɚ/",
-        "n.",
-        "全壘打",
-        "She hit a solo homer."
-      ],
-      [
-        "straight",
-        "/streɪt/",
-        "adj.",
-        "連續的",
-        "They won four straight games."
-      ],
-      [
-        "feat",
-        "/fiːt/",
-        "n.",
-        "了不起的成就",
-        "Few players have repeated that feat."
-      ],
-      [
-        "match",
-        "/mætʃ/",
-        "v.",
-        "追平；達到相同水準",
-        "He matched the club record."
-      ],
-      [
-        "collect",
-        "/kəˈlɛkt/",
-        "v.",
-        "累積；取得",
-        "The team collected nine hits."
-      ]
-    ]
-  },
-  {
-    "date": "2026-12-15",
     "published": "2026-12-14",
     "title": "Green Bay faces a long absence for Tucker Kraft",
     "zh": "包裝工近端鋒 Tucker Kraft 恐長期缺陣",
@@ -618,6 +537,87 @@
       ]
     ],
     "sourceNote": "僅根據公開搜尋摘要改寫，原文頁面無法直接讀取；例句為原創練習。"
+  },
+  {
+    "date": "2026-12-15",
+    "published": "2026-12-12",
+    "title": "Four hitters with at least two homers in each of three straight games",
+    "zh": "連三場至少雙響砲：大聯盟史上僅四人做到",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "Only four players in MLB history have hit at least two home runs in each of three straight games.",
+        "大聯盟史上只有四位球員曾連續三場比賽，每場至少擊出兩支全壘打。",
+        "have hit 是現在完成式，用來統計截至目前發生過的事；each of 強調每一場。"
+      ],
+      [
+        "Gus Zernial was the first to do it, in 1951.",
+        "Gus Zernial 在 1951 年成為第一位做到的球員。",
+        "the first to + 原形動詞表示第一位完成某件事的人。"
+      ],
+      [
+        "Frank Thomas hit six homers over three games for the Mets in August 1962.",
+        "Frank Thomas 在 1962 年 8 月替大都會出賽，三場比賽合計擊出六支全壘打。",
+        "over three games 表示在三場比賽的期間累計。"
+      ],
+      [
+        "Lee May matched the feat in May 1969 while playing for Cincinnati.",
+        "Lee May 效力辛辛那提時，在 1969 年 5 月也達成這項紀錄。",
+        "while playing 是 while he was playing 的簡化寫法。"
+      ],
+      [
+        "Jeff DaVanon collected 10 hits during his three-game run in June 2003.",
+        "Jeff DaVanon 在 2003 年 6 月的那三場比賽裡共敲出 10 支安打。",
+        "during + 名詞片語表示在某一段時間內。"
+      ]
+    ],
+    "words": [
+      [
+        "hitter",
+        "/ˈhɪtɚ/",
+        "n.",
+        "打者",
+        "The hitter drove the ball to left field."
+      ],
+      [
+        "homer",
+        "/ˈhoʊmɚ/",
+        "n.",
+        "全壘打",
+        "She hit a solo homer."
+      ],
+      [
+        "straight",
+        "/streɪt/",
+        "adj.",
+        "連續的",
+        "They won four straight games."
+      ],
+      [
+        "feat",
+        "/fiːt/",
+        "n.",
+        "了不起的成就",
+        "Few players have repeated that feat."
+      ],
+      [
+        "match",
+        "/mætʃ/",
+        "v.",
+        "追平；達到相同水準",
+        "He matched the club record."
+      ],
+      [
+        "collect",
+        "/kəˈlɛkt/",
+        "v.",
+        "累積；取得",
+        "The team collected nine hits."
+      ]
+    ]
   },
   {
     "date": "2026-12-14",
