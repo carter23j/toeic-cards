@@ -163,87 +163,6 @@
   },
   {
     "date": "2026-12-16",
-    "published": "2026-12-14",
-    "title": "Jacksonville stays unbeaten at home with a win over Pittsburgh",
-    "zh": "美洲虎擊敗鋼人，維持主場不敗",
-    "source": "NFL.com",
-    "url": "https://amp.nfl.com/news/steelers-jaguars-on-monday-night-football-what-we-learned-from-jacksonville-s-27-9-win-over-pittsburgh",
-    "category": "NFL",
-    "publisher": "nfl",
-    "sentences": [
-      [
-        "Jacksonville defeated Pittsburgh 27–9 on Monday night.",
-        "傑克森維爾美洲虎在週一晚間以 27 比 9 擊敗匹茲堡鋼人。",
-        "defeat + 對手表示「擊敗」；星期幾的早、中、晚前用 on。"
-      ],
-      [
-        "The win gave the Jaguars a 5–0 record at EverBank Stadium this season.",
-        "這場勝利讓美洲虎本季在 EverBank 球場的戰績來到 5 勝 0 敗。",
-        "give + 球隊 + 戰績：用來說明一場結果如何改變戰績。"
-      ],
-      [
-        "Trevor Lawrence completed 17 of his 26 passes for 174 yards.",
-        "Trevor Lawrence 傳球 26 次成功 17 次，推進 174 碼。",
-        "17 of his 26 passes 表示 26 次傳球裡的 17 次。"
-      ],
-      [
-        "His five-yard touchdown pass to Jakobi Meyers helped put the game out of reach.",
-        "他傳給 Jakobi Meyers 的 5 碼達陣球，讓對手更難追上比分。",
-        "five-yard 作複合形容詞時，yard 不加 s；out of reach 指難以追上。"
-      ],
-      [
-        "Pittsburgh’s nine points all came from field goals.",
-        "匹茲堡的 9 分全都來自射門得分。",
-        "come from + 名詞表示「來自」；過去式是 came。"
-      ]
-    ],
-    "words": [
-      [
-        "defeat",
-        "/dɪˈfiːt/",
-        "v.",
-        "擊敗",
-        "They defeated their division rival."
-      ],
-      [
-        "record",
-        "/ˈrɛkɚd/",
-        "n.",
-        "戰績；紀錄",
-        "The team has a 5–0 home record."
-      ],
-      [
-        "complete",
-        "/kəmˈpliːt/",
-        "v.",
-        "成功完成（傳球）",
-        "He completed his first three passes."
-      ],
-      [
-        "touchdown",
-        "/ˈtʌtʃˌdaʊn/",
-        "n.",
-        "達陣",
-        "The receiver scored a touchdown."
-      ],
-      [
-        "out of reach",
-        "/aʊt əv riːtʃ/",
-        "phr.",
-        "難以追上；無法觸及",
-        "The final score put the game out of reach."
-      ],
-      [
-        "field goal",
-        "/ˈfiːld ˌɡoʊl/",
-        "n.",
-        "射門得分",
-        "A late field goal gave them the lead."
-      ]
-    ]
-  },
-  {
-    "date": "2026-12-16",
     "published": "2026-12-15",
     "title": "The Academy narrows the field in 12 Oscar categories",
     "zh": "奧斯卡公布 12 個獎項的初選名單",
@@ -401,6 +320,87 @@
         "n.",
         "成長；增長",
         "The song saw strong growth in streams."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "published": "2026-12-14",
+    "title": "Jacksonville stays unbeaten at home with a win over Pittsburgh",
+    "zh": "美洲虎擊敗鋼人，維持主場不敗",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/steelers-jaguars-on-monday-night-football-what-we-learned-from-jacksonville-s-27-9-win-over-pittsburgh",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Jacksonville defeated Pittsburgh 27–9 on Monday night.",
+        "傑克森維爾美洲虎在週一晚間以 27 比 9 擊敗匹茲堡鋼人。",
+        "defeat + 對手表示「擊敗」；星期幾的早、中、晚前用 on。"
+      ],
+      [
+        "The win gave the Jaguars a 5–0 record at EverBank Stadium this season.",
+        "這場勝利讓美洲虎本季在 EverBank 球場的戰績來到 5 勝 0 敗。",
+        "give + 球隊 + 戰績：用來說明一場結果如何改變戰績。"
+      ],
+      [
+        "Trevor Lawrence completed 17 of his 26 passes for 174 yards.",
+        "Trevor Lawrence 傳球 26 次成功 17 次，推進 174 碼。",
+        "17 of his 26 passes 表示 26 次傳球裡的 17 次。"
+      ],
+      [
+        "His five-yard touchdown pass to Jakobi Meyers helped put the game out of reach.",
+        "他傳給 Jakobi Meyers 的 5 碼達陣球，讓對手更難追上比分。",
+        "five-yard 作複合形容詞時，yard 不加 s；out of reach 指難以追上。"
+      ],
+      [
+        "Pittsburgh’s nine points all came from field goals.",
+        "匹茲堡的 9 分全都來自射門得分。",
+        "come from + 名詞表示「來自」；過去式是 came。"
+      ]
+    ],
+    "words": [
+      [
+        "defeat",
+        "/dɪˈfiːt/",
+        "v.",
+        "擊敗",
+        "They defeated their division rival."
+      ],
+      [
+        "record",
+        "/ˈrɛkɚd/",
+        "n.",
+        "戰績；紀錄",
+        "The team has a 5–0 home record."
+      ],
+      [
+        "complete",
+        "/kəmˈpliːt/",
+        "v.",
+        "成功完成（傳球）",
+        "He completed his first three passes."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃˌdaʊn/",
+        "n.",
+        "達陣",
+        "The receiver scored a touchdown."
+      ],
+      [
+        "out of reach",
+        "/aʊt əv riːtʃ/",
+        "phr.",
+        "難以追上；無法觸及",
+        "The final score put the game out of reach."
+      ],
+      [
+        "field goal",
+        "/ˈfiːld ˌɡoʊl/",
+        "n.",
+        "射門得分",
+        "A late field goal gave them the lead."
       ]
     ]
   },
@@ -1106,81 +1106,6 @@
     ]
   },
   {
-    "date": "2026-12-12",
-    "published": "2026-12-12",
-    "title": "Cybersecurity concerns grow as AI advances",
-    "zh": "AI發展加劇資安疑慮",
-    "source": "CNN Newsource / KVIA",
-    "publisher": "cnn",
-    "category": "科技",
-    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/12/cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started/",
-    "sentences": [
-      [
-        "Recent cyber incidents have interrupted public services and business operations.",
-        "近期資安事件已干擾公共服務及企業營運。",
-        "現在完成式 have + 過去分詞。"
-      ],
-      [
-        "Some factories in South Korea were forced to stop operating.",
-        "南韓部分工廠被迫停止運作。",
-        "be forced to + 原形動詞：被迫做某事。"
-      ],
-      [
-        "Port operations in South Africa were also affected.",
-        "南非港口作業也受到影響。",
-        "were + 過去分詞：過去式被動語態。"
-      ],
-      [
-        "Experts warn that AI could make digital attacks easier to carry out.",
-        "專家警告，AI可能使數位攻擊更容易執行。",
-        "warn that + 子句；make + 受詞 + 形容詞。"
-      ],
-      [
-        "It is not yet clear whether AI played a role in every incident.",
-        "目前尚不清楚AI是否涉及每起事件。",
-        "whether 引導間接疑問句。"
-      ]
-    ],
-    "words": [
-      [
-        "disruption",
-        "dɪsˈrʌpʃən",
-        "n.",
-        "中斷",
-        "The outage caused a disruption."
-      ],
-      [
-        "operation",
-        "ˌɑpəˈreʃən",
-        "n.",
-        "營運；作業",
-        "Normal operations resumed."
-      ],
-      [
-        "incident",
-        "ˈɪnsədənt",
-        "n.",
-        "事件",
-        "Please report the incident."
-      ],
-      [
-        "cybersecurity",
-        "ˌsaɪbɚsɪˈkjʊrəti",
-        "n.",
-        "資訊安全",
-        "Cybersecurity is important for every business."
-      ],
-      [
-        "affect",
-        "əˈfɛkt",
-        "v.",
-        "影響",
-        "The delay affected our schedule."
-      ]
-    ],
-    "sourceNote": "依 CNN Newsource 授權轉載頁面公開可讀段落原創改寫；例句為延伸練習。"
-  },
-  {
     "date": "2026-12-13",
     "published": "2026-12-12",
     "title": "Airline customers face a data breach",
@@ -1844,6 +1769,81 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "published": "2026-12-12",
+    "title": "Cybersecurity concerns grow as AI advances",
+    "zh": "AI發展加劇資安疑慮",
+    "source": "CNN Newsource / KVIA",
+    "publisher": "cnn",
+    "category": "科技",
+    "url": "https://kvia.com/news/business-technology/cnn-business-consumer/2026/12/12/cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started/",
+    "sentences": [
+      [
+        "Recent cyber incidents have interrupted public services and business operations.",
+        "近期資安事件已干擾公共服務及企業營運。",
+        "現在完成式 have + 過去分詞。"
+      ],
+      [
+        "Some factories in South Korea were forced to stop operating.",
+        "南韓部分工廠被迫停止運作。",
+        "be forced to + 原形動詞：被迫做某事。"
+      ],
+      [
+        "Port operations in South Africa were also affected.",
+        "南非港口作業也受到影響。",
+        "were + 過去分詞：過去式被動語態。"
+      ],
+      [
+        "Experts warn that AI could make digital attacks easier to carry out.",
+        "專家警告，AI可能使數位攻擊更容易執行。",
+        "warn that + 子句；make + 受詞 + 形容詞。"
+      ],
+      [
+        "It is not yet clear whether AI played a role in every incident.",
+        "目前尚不清楚AI是否涉及每起事件。",
+        "whether 引導間接疑問句。"
+      ]
+    ],
+    "words": [
+      [
+        "disruption",
+        "dɪsˈrʌpʃən",
+        "n.",
+        "中斷",
+        "The outage caused a disruption."
+      ],
+      [
+        "operation",
+        "ˌɑpəˈreʃən",
+        "n.",
+        "營運；作業",
+        "Normal operations resumed."
+      ],
+      [
+        "incident",
+        "ˈɪnsədənt",
+        "n.",
+        "事件",
+        "Please report the incident."
+      ],
+      [
+        "cybersecurity",
+        "ˌsaɪbɚsɪˈkjʊrəti",
+        "n.",
+        "資訊安全",
+        "Cybersecurity is important for every business."
+      ],
+      [
+        "affect",
+        "əˈfɛkt",
+        "v.",
+        "影響",
+        "The delay affected our schedule."
+      ]
+    ],
+    "sourceNote": "依 CNN Newsource 授權轉載頁面公開可讀段落原創改寫；例句為延伸練習。"
+  },
+  {
     "date": "2026-12-14",
     "published": "2026-12-11",
     "title": "Wham! returns to the top of the UK singles chart",
@@ -1923,68 +1923,6 @@
         "The acoustic version is shorter."
       ]
     ]
-  },
-  {
-    "publisher": "mlb",
-    "published": "2026-12-11",
-    "date": "2026-12-11",
-    "title": "The lasting impact of a major baseball trade",
-    "zh": "棒球重大交易的長遠影響",
-    "sentences": [
-      [
-        "MLB revisited the trade that brought Miguel Cabrera to Detroit.",
-        "MLB回顧了將米格爾卡布雷拉帶到底特律的交易。",
-        "that 引導修飾 trade 的關係子句。"
-      ],
-      [
-        "The article examines the long-term consequences of the deal.",
-        "文章探討這筆交易的長期影響。",
-        "of the deal 修飾 consequences。"
-      ],
-      [
-        "A trade can change the direction of a franchise.",
-        "交易可能改變球團的發展方向。",
-        "can + 原形動詞表示可能性。"
-      ],
-      [
-        "Its impact may extend beyond a single season.",
-        "其影響可能超越單一球季。",
-        "may + 原形動詞表示可能。"
-      ],
-      [
-        "Fans can compare the immediate benefits with the later results.",
-        "球迷可以比較當下的利益與後續成果。",
-        "compare A with B 比較兩者。"
-      ]
-    ],
-    "words": [
-      [
-        "trade",
-        "tred",
-        "n.",
-        "交易",
-        "The trade changed the roster."
-      ],
-      [
-        "consequence",
-        "ˈkɑnsəˌkwɛns",
-        "n.",
-        "後果",
-        "Consider the consequences."
-      ],
-      [
-        "franchise",
-        "ˈfræntʃaɪz",
-        "n.",
-        "職業球團",
-        "The franchise has a long history."
-      ]
-    ],
-    "category": "MLB",
-    "source": "MLB.com",
-    "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
-    "sourceNote": "依官方公開報導改寫；後段為一般背景與原創學習延伸，非逐字原文。",
-    "batch": "2026-12-13-extra"
   },
   {
     "date": "2026-12-13",
@@ -2581,6 +2519,68 @@
         "Two new releases entered the chart."
       ]
     ]
+  },
+  {
+    "publisher": "mlb",
+    "published": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "The lasting impact of a major baseball trade",
+    "zh": "棒球重大交易的長遠影響",
+    "sentences": [
+      [
+        "MLB revisited the trade that brought Miguel Cabrera to Detroit.",
+        "MLB回顧了將米格爾卡布雷拉帶到底特律的交易。",
+        "that 引導修飾 trade 的關係子句。"
+      ],
+      [
+        "The article examines the long-term consequences of the deal.",
+        "文章探討這筆交易的長期影響。",
+        "of the deal 修飾 consequences。"
+      ],
+      [
+        "A trade can change the direction of a franchise.",
+        "交易可能改變球團的發展方向。",
+        "can + 原形動詞表示可能性。"
+      ],
+      [
+        "Its impact may extend beyond a single season.",
+        "其影響可能超越單一球季。",
+        "may + 原形動詞表示可能。"
+      ],
+      [
+        "Fans can compare the immediate benefits with the later results.",
+        "球迷可以比較當下的利益與後續成果。",
+        "compare A with B 比較兩者。"
+      ]
+    ],
+    "words": [
+      [
+        "trade",
+        "tred",
+        "n.",
+        "交易",
+        "The trade changed the roster."
+      ],
+      [
+        "consequence",
+        "ˈkɑnsəˌkwɛns",
+        "n.",
+        "後果",
+        "Consider the consequences."
+      ],
+      [
+        "franchise",
+        "ˈfræntʃaɪz",
+        "n.",
+        "職業球團",
+        "The franchise has a long history."
+      ]
+    ],
+    "category": "MLB",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
+    "sourceNote": "依官方公開報導改寫；後段為一般背景與原創學習延伸，非逐字原文。",
+    "batch": "2026-12-13-extra"
   },
   {
     "date": "2026-12-11",
