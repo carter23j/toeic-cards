@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-17",
+    "published": "2026-12-16",
+    "title": "Wembanyama powers the Spurs past Cleveland late",
+    "zh": "溫班亞馬末節發威，馬刺客場擊敗騎士",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-16-2026",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "San Antonio beat Cleveland 117–113 on the road.",
+        "聖安東尼奧馬刺在客場以 117 比 113 擊敗克里夫蘭騎士。",
+        "on the road 在運動報導中指「在客場」。"
+      ],
+      [
+        "The lead changed hands 20 times, and neither team led by more than eight points.",
+        "雙方互換領先 20 次，兩隊的領先幅度都沒有超過 8 分。",
+        "neither + 單數名詞表示「兩者都不」；lead by + 分數表示領先幅度。"
+      ],
+      [
+        "Victor Wembanyama finished with 39 points and 12 rebounds.",
+        "維克多・溫班亞馬全場繳出 39 分、12 籃板。",
+        "finish with + 數據表示「最終拿到……」。"
+      ],
+      [
+        "He accounted for 15 of the Spurs’ last 16 points.",
+        "馬刺最後的 16 分，有 15 分出自他手。",
+        "account for + 數字可指「占……」，不一定是解釋原因。"
+      ],
+      [
+        "With just over a minute remaining, his dunk gave San Antonio a five-point lead.",
+        "比賽只剩一分多鐘時，他的灌籃讓馬刺領先 5 分。",
+        "with + 名詞 + V-ing 交代背景；five-point 放在名詞前作形容詞，point 不加 s。"
+      ]
+    ],
+    "words": [
+      [
+        "rebound",
+        "/ˈriːbaʊnd/",
+        "n.",
+        "籃板球",
+        "The center grabbed ten rebounds."
+      ],
+      [
+        "dunk",
+        "/dʌŋk/",
+        "n.",
+        "灌籃",
+        "His dunk brought the crowd to its feet."
+      ],
+      [
+        "deficit",
+        "/ˈdɛfəsɪt/",
+        "n.",
+        "落後分差；赤字",
+        "The team erased a six-point deficit."
+      ],
+      [
+        "road win",
+        "/ˈroʊd wɪn/",
+        "n. phr.",
+        "客場勝利",
+        "The Suns ended the trip with a road win."
+      ],
+      [
+        "remaining",
+        "/rɪˈmeɪnɪŋ/",
+        "adj.",
+        "剩下的",
+        "With two minutes remaining, the coach called a timeout."
+      ],
+      [
+        "account for",
+        "/əˈkaʊnt fɔr/",
+        "phr. v.",
+        "占（比例或數量）",
+        "Online orders account for half our sales."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-15",
+    "title": "The Hall of Fame ballot has a surprising no-hitter connection",
+    "zh": "2027 年棒球名人堂候選人的無安打紀錄",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB.com found that players on the 2027 ballot had a role in 12 of the 39 no-hitters recorded from 2007 to 2016.",
+        "MLB 官網發現，2007 到 2016 年的 39 場無安打比賽，有 12 場有 2027 年名人堂候選人參與。",
+        "recorded from … to … 是過去分詞片語，修飾 no-hitters。"
+      ],
+      [
+        "Six of the seven starting pitchers on the ballot completed at least one no-hitter on their own.",
+        "選票上的 7 名先發投手中，有 6 人至少獨力完成過一場無安打比賽。",
+        "at least 是「至少」，on one’s own 是「獨力」。"
+      ],
+      [
+        "The group’s 12 no-hitters include three perfect games.",
+        "這 12 場無安打比賽中，有 3 場是完全比賽。",
+        "include 後接整體所包含的項目。"
+      ],
+      [
+        "Buster Posey was the catcher when Matt Cain pitched a perfect game in 2012.",
+        "馬特・凱恩在 2012 年投出完全比賽時，捕手是巴斯特・波西。",
+        "when 引導時間副詞子句，交代事情發生的時間。"
+      ],
+      [
+        "Posey later caught two more no-hitters, one by Tim Lincecum and one by Chris Heston.",
+        "波西後來又蹲捕兩場無安打比賽，投手分別是提姆・林瑟康和克里斯・赫斯頓。",
+        "one … and one … 分別指出前面提到的兩個項目。"
+      ]
+    ],
+    "words": [
+      [
+        "ballot",
+        "/ˈbælət/",
+        "n.",
+        "選票；候選名單",
+        "Two former players appear on this year’s ballot."
+      ],
+      [
+        "no-hitter",
+        "/ˌnoʊ ˈhɪtɚ/",
+        "n.",
+        "無安打比賽",
+        "The rookie threw a no-hitter."
+      ],
+      [
+        "starting pitcher",
+        "/ˈstɑrtɪŋ ˈpɪtʃɚ/",
+        "n. phr.",
+        "先發投手",
+        "The starting pitcher worked seven innings."
+      ],
+      [
+        "perfect game",
+        "/ˈpɝfɪkt ɡeɪm/",
+        "n. phr.",
+        "完全比賽（無打者上壘）",
+        "A diving catch preserved the perfect game."
+      ],
+      [
+        "catcher",
+        "/ˈkætʃɚ/",
+        "n.",
+        "捕手",
+        "The catcher signaled for a fastball."
+      ],
+      [
+        "on one’s own",
+        "/ɑn wʌnz oʊn/",
+        "phr.",
+        "獨自；獨力",
+        "She finished the task on her own."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-16",
+    "title": "Allen and Hubbard earn Week 14 offensive honors",
+    "zh": "艾倫與哈伯德獲選 NFL 第 14 週最佳進攻球員",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/bills-qb-josh-allen-panthers-rb-chuba-hubbard-highlight-players-of-the-week",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The NFL named Josh Allen and Chuba Hubbard its Week 14 offensive players of the week for the AFC and NFC, respectively.",
+        "NFL 分別選出喬許・艾倫和丘巴・哈伯德為第 14 週美聯與國聯的最佳進攻球員。",
+        "respectively 按照前文的順序對應兩組名詞。"
+      ],
+      [
+        "Buffalo was down 23–7 in the second quarter before coming back to beat Green Bay 40–37.",
+        "水牛城比爾在第二節曾以 7 比 23 落後，最後以 40 比 37 逆轉綠灣包裝工。",
+        "be down + 比數表示落後；before 後可接 V-ing。"
+      ],
+      [
+        "Allen threw four touchdown passes and ran for the winning score himself.",
+        "艾倫傳出 4 次達陣，還親自跑出致勝達陣。",
+        "himself 在這裡是強調用法，表示「他親自」。"
+      ],
+      [
+        "Hubbard rushed for 174 yards and scored three touchdowns on the ground against New Orleans.",
+        "哈伯德面對紐奧良聖徒跑出 174 碼，並完成 3 次跑陣達陣。",
+        "rush for + 碼數是美式足球報導常見搭配；on the ground 指靠跑陣。"
+      ],
+      [
+        "It was the fifth time this season that Hubbard had rushed for at least 120 yards in a game.",
+        "這是哈伯德本季第 5 次單場至少跑出 120 碼。",
+        "It was the fifth time that … 搭配過去完成式，描述截至當時已發生的次數。"
+      ]
+    ],
+    "words": [
+      [
+        "offensive",
+        "/əˈfɛnsɪv/",
+        "adj.",
+        "進攻的",
+        "The coach changed the offensive plan."
+      ],
+      [
+        "respectively",
+        "/rɪˈspɛktɪvli/",
+        "adv.",
+        "分別地（依序）",
+        "The two teams scored 24 and 17 points, respectively."
+      ],
+      [
+        "come back",
+        "/kʌm ˈbæk/",
+        "phr. v.",
+        "扳回劣勢；逆轉",
+        "The team came back after trailing by ten."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃdaʊn/",
+        "n.",
+        "達陣",
+        "The receiver scored a touchdown in the final quarter."
+      ],
+      [
+        "rush",
+        "/rʌʃ/",
+        "v.",
+        "持球推進；跑陣",
+        "The running back rushed for 90 yards."
+      ],
+      [
+        "quarter",
+        "/ˈkwɔrtɚ/",
+        "n.",
+        "一節；四分之一",
+        "They scored twice in the second quarter."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-15",
+    "title": "Marvel viewing climbs ahead of Avengers: Doomsday",
+    "zh": "《復仇者聯盟：末日之戰》上映前，漫威電影串流升溫",
+    "source": "The Walt Disney Company",
+    "url": "https://thewaltdisneycompany.com/news/marvel-films-streaming/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Disney says U.S. audiences have streamed over a billion hours of Marvel Cinematic Universe films since January 2025, citing Nielsen data.",
+        "迪士尼引述尼爾森數據指出，自 2025 年 1 月起，美國觀眾串流觀看漫威電影宇宙作品的時數超過 10 億小時。",
+        "since 搭配現在完成式，表示從過去某一時間點累積到報導時；citing 說明引用的來源。"
+      ],
+      [
+        "From January through October 2026, viewers spent 12 percent more time streaming those films than in the same period a year earlier.",
+        "2026 年 1 到 10 月，觀眾串流觀看這些電影的時間比去年同期多 12%。",
+        "spend time V-ing 表示花時間做某事；more … than … 用來比較。"
+      ],
+      [
+        "October alone accounted for 2.2 billion minutes of viewing.",
+        "光是 10 月，觀看時間就達 22 億分鐘。",
+        "alone 放在 October 後，強調「單單這一個月」。"
+      ],
+      [
+        "The four existing Avengers films drew an average of 4.3 million viewers a month in 2026, Disney reported.",
+        "迪士尼報告指出，2026 年已推出的四部《復仇者聯盟》電影平均每月吸引 430 萬觀眾。",
+        "an average of + 數字表示平均值；a month 表示每月。"
+      ],
+      [
+        "Among viewers aged 12 to 17, streaming minutes rose 41 percent from the previous year.",
+        "在 12 至 17 歲觀眾中，串流觀看分鐘數較前一年增加 41%。",
+        "among 表示「在某群體當中」；aged 12 to 17 修飾 viewers。"
+      ]
+    ],
+    "words": [
+      [
+        "stream",
+        "/striːm/",
+        "v.",
+        "串流播放或觀看",
+        "We streamed the movie at home."
+      ],
+      [
+        "audience",
+        "/ˈɔdiəns/",
+        "n.",
+        "觀眾；受眾",
+        "The film reached a wide audience."
+      ],
+      [
+        "cite",
+        "/saɪt/",
+        "v.",
+        "引用",
+        "The report cites data from an independent survey."
+      ],
+      [
+        "viewing",
+        "/ˈvjuːɪŋ/",
+        "n.",
+        "觀看",
+        "The platform tracks minutes of viewing."
+      ],
+      [
+        "draw",
+        "/drɔ/",
+        "v.",
+        "吸引",
+        "The premiere drew thousands of fans."
+      ],
+      [
+        "average",
+        "/ˈævərɪdʒ/",
+        "n.",
+        "平均值",
+        "They sold an average of 50 tickets a day."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-14",
+    "title": "Elton John and CMAT lead the UK midweek chart",
+    "zh": "艾爾頓・強與 CMAT 登上英國單曲週中榜首",
+    "source": "Official Charts Company",
+    "url": "https://www.officialcharts.com/charts/singles-chart-update/20261214/7501u/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Elton John and CMAT moved from fourth to first in the U.K.’s December 14 midweek singles update.",
+        "艾爾頓・強和 CMAT 在 12 月 14 日的英國單曲週中榜上從第 4 名升到第 1 名。",
+        "from … to … 說明名次從哪裡變到哪裡。"
+      ],
+      [
+        "Their version of “Step Into Christmas” ranked one place ahead of Wham!’s “Last Christmas.”",
+        "他們版本的〈Step Into Christmas〉比 Wham! 的〈Last Christmas〉高一名。",
+        "one place ahead of + 對象表示「領先……一名」。"
+      ],
+      [
+        "Mariah Carey’s Christmas single remained at number three.",
+        "瑪麗亞・凱莉的聖誕單曲維持在第 3 名。",
+        "remain at + 名次表示排名維持不變。"
+      ],
+      [
+        "Bobby Helms’s “Jingle Bell Rock” climbed six spots to number seven.",
+        "巴比・赫姆斯的〈Jingle Bell Rock〉上升 6 名，來到第 7 名。",
+        "climb + 數字 + spots 表示上升幾名；to 引出最後名次。"
+      ],
+      [
+        "The update uses streams, downloads and physical sales tracked from Friday through Sunday, so it is not the final weekly ranking.",
+        "這份更新採計週五到週日的串流、下載和實體銷售，因此不是當週最終排名。",
+        "tracked … 是過去分詞片語；so 引導結果，表示「所以」。"
+      ]
+    ],
+    "words": [
+      [
+        "midweek",
+        "/ˌmɪdˈwiːk/",
+        "adj.",
+        "一週中段的；週中的",
+        "The midweek figures may change by Friday."
+      ],
+      [
+        "rank",
+        "/ræŋk/",
+        "v.",
+        "名列；排名",
+        "The song ranked second last week."
+      ],
+      [
+        "version",
+        "/ˈvɝʒən/",
+        "n.",
+        "版本",
+        "I prefer the acoustic version of the song."
+      ],
+      [
+        "remain",
+        "/rɪˈmeɪn/",
+        "v.",
+        "維持；仍然是",
+        "The track remained at number three."
+      ],
+      [
+        "spot",
+        "/spɑt/",
+        "n.",
+        "名次；位置",
+        "The album jumped five spots on the chart."
+      ],
+      [
+        "physical sales",
+        "/ˈfɪzɪkəl seɪlz/",
+        "n. phr.",
+        "實體產品銷量",
+        "Vinyl records contributed to physical sales."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-16",
     "published": "2026-12-15",
     "title": "Randle wins it for Brooklyn at the buzzer",
