@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-18",
+    "published": "2026-12-17",
+    "title": "Dončić starts fast as the Lakers edge Minnesota",
+    "zh": "唐西奇首節轟 31 分，湖人險勝灰狼",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-17-2026",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "The Lakers won 121–118 in Minnesota after holding off a late rally.",
+        "湖人在明尼蘇達頂住灰狼末段反撲，以 121 比 118 險勝。",
+        "after + V-ing 交代先發生的事；hold off 在這裡指抵擋對方反撲。"
+      ],
+      [
+        "Luka Dončić scored 31 points in the opening quarter after missing two games.",
+        "盧卡・唐西奇缺席兩場後復出，首節就拿下 31 分。",
+        "opening quarter 指比賽第一節；miss a game 意思是「缺席一場比賽」。"
+      ],
+      [
+        "Seven of his eight three-pointers came in that first period.",
+        "他全場投進 8 記三分球，其中 7 記在第一節投進。",
+        "seven of his eight 是部分與整體的數量搭配；come 在這裡指「出現在某個時段」。"
+      ],
+      [
+        "Austin Reaves added 35 points and collected 10 rebounds.",
+        "奧斯汀・里夫斯另外拿下 35 分、抓下 10 個籃板。",
+        "add + 得分表示為球隊貢獻分數；collect rebounds 表示抓下籃板球。"
+      ],
+      [
+        "Walker Kessler blocked a three-point attempt that could have tied the game.",
+        "沃克・凱斯勒封阻了原本可能追平比分的三分球。",
+        "could have + 過去分詞表示原本有可能發生、實際並未發生的事。"
+      ]
+    ],
+    "words": [
+      [
+        "hold off",
+        "/hoʊld ɔf/",
+        "phr. v.",
+        "抵擋；阻止追上",
+        "The hosts held off a late rally."
+      ],
+      [
+        "opening",
+        "/ˈoʊpənɪŋ/",
+        "adj.",
+        "開場的；最初的",
+        "She scored in the opening minute."
+      ],
+      [
+        "rally",
+        "/ˈræli/",
+        "n.",
+        "反撲；急起直追",
+        "Their second-half rally fell just short."
+      ],
+      [
+        "three-pointer",
+        "/ˌθriˈpɔɪntɚ/",
+        "n.",
+        "三分球",
+        "He made a three-pointer from the corner."
+      ],
+      [
+        "attempt",
+        "/əˈtɛmpt/",
+        "n.",
+        "嘗試；一次出手",
+        "Her final attempt bounced off the rim."
+      ],
+      [
+        "tie",
+        "/taɪ/",
+        "v.",
+        "追平比分",
+        "A free throw would tie the game."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "published": "2026-12-17",
+    "title": "NFL Week 15 injury notes: Burrow limited, Rousseau questionable",
+    "zh": "NFL 第 15 週傷情報告：柏羅限量練習，盧梭出賽未定",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Cincinnati quarterback Joe Burrow took part in only some of Thursday’s practice because of a rib injury.",
+        "辛辛那提四分衛喬・柏羅因肋骨受傷，只參加了週四的部分練習。",
+        "take part in 表示「參與」；because of 後面接名詞或名詞片語。"
+      ],
+      [
+        "The Bills listed Greg Rousseau as questionable for Saturday’s matchup with Chicago.",
+        "水牛城比爾將葛瑞格・盧梭列為週六對芝加哥一戰的出賽未定球員。",
+        "list A as B 表示「將 A 列為 B」；questionable 在傷情報告中不等於缺席。"
+      ],
+      [
+        "Buffalo ruled out tight end Keleki Latu after he missed practice with a thumb injury.",
+        "比爾隊近端鋒凱萊基・拉圖因拇指受傷缺席練習，球隊確定他無法出賽。",
+        "rule out + 人在此指排除出賽可能；with + 傷勢說明缺席原因。"
+      ],
+      [
+        "Chicago’s D’Andre Swift was able to complete Thursday’s practice despite a knee issue.",
+        "芝加哥的丹德烈・史威夫特雖然膝蓋有狀況，仍完成週四全部練習。",
+        "despite + 名詞表示「儘管……」；be able to 後接原形動詞。"
+      ],
+      [
+        "Jacksonville quarterback Trevor Lawrence missed practice for a second day in a row.",
+        "傑克森維爾四分衛崔佛・勞倫斯連續第二天缺席練習。",
+        "in a row 表示「連續」，可接在 day、game 等時間或事件名詞之後。"
+      ]
+    ],
+    "words": [
+      [
+        "quarterback",
+        "/ˈkwɔrtɚˌbæk/",
+        "n.",
+        "四分衛",
+        "The quarterback took the snap."
+      ],
+      [
+        "rib",
+        "/rɪb/",
+        "n.",
+        "肋骨",
+        "He sat out with a bruised rib."
+      ],
+      [
+        "questionable",
+        "/ˈkwɛstʃənəbəl/",
+        "adj.",
+        "有疑問的；出賽未定的",
+        "The team listed him as questionable."
+      ],
+      [
+        "rule out",
+        "/rul ˈaʊt/",
+        "phr. v.",
+        "排除；確定無法出賽",
+        "The coach ruled out two injured players."
+      ],
+      [
+        "matchup",
+        "/ˈmætʃʌp/",
+        "n.",
+        "對戰；交手",
+        "The two teams have a Saturday matchup."
+      ],
+      [
+        "in a row",
+        "/ɪn ə ˈroʊ/",
+        "phr.",
+        "一連；連續",
+        "The club won three games in a row."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "published": "2026-12-17",
+    "title": "Grammy Week will honor Jimmy Jam and Terry Lewis",
+    "zh": "葛萊美週將向吉米・傑姆與泰瑞・路易斯致敬",
+    "source": "Recording Academy",
+    "url": "https://www.grammy.com/news/jimmy-jam-terry-lewis-recording-academy-producers-engineers-wing-2027-grammys-week/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "The Recording Academy announced on December 17 that Jimmy Jam and Terry Lewis will receive a Grammy Week honor.",
+        "美國錄音學院 12 月 17 日宣布，吉米・傑姆與泰瑞・路易斯將在葛萊美週獲得表彰。",
+        "announce that + 子句交代公告內容；will 說明未來安排。"
+      ],
+      [
+        "The two musicians work together as songwriters and producers.",
+        "這兩位音樂人以詞曲創作與製作搭檔的身分合作。",
+        "work as 表示「以……身分工作」；as 後接職稱或角色。"
+      ],
+      [
+        "They have won five Grammy Awards as a duo.",
+        "他們以雙人組身分共拿過五座葛萊美獎。",
+        "have won 是現在完成式，可表示截至目前累積的成就。"
+      ],
+      [
+        "The academy’s Producers & Engineers Wing plans to recognize them at its annual event on February 3, 2027.",
+        "錄音學院的製作人與錄音工程師部門，預計在 2027 年 2 月 3 日的年度活動中表彰兩人。",
+        "plan to + 原形動詞表示「計畫做……」；具體日期前用 on。"
+      ],
+      [
+        "The tribute takes place four days before the Grammy Awards ceremony.",
+        "這場致敬活動安排在葛萊美頒獎典禮的四天前。",
+        "已排定的活動可用現在簡單式；four days before 標出兩個日期的間隔。"
+      ]
+    ],
+    "words": [
+      [
+        "honor",
+        "/ˈɑnɚ/",
+        "n.",
+        "榮譽；表彰",
+        "The producer received a career honor."
+      ],
+      [
+        "duo",
+        "/ˈduoʊ/",
+        "n.",
+        "雙人組",
+        "The duo recorded its first album in Ohio."
+      ],
+      [
+        "songwriter",
+        "/ˈsɔŋˌraɪtɚ/",
+        "n.",
+        "詞曲創作者",
+        "The songwriter performed her new single."
+      ],
+      [
+        "annual",
+        "/ˈænjuəl/",
+        "adj.",
+        "一年一度的",
+        "They met at the annual music conference."
+      ],
+      [
+        "tribute",
+        "/ˈtrɪbjut/",
+        "n.",
+        "致敬；致敬活動",
+        "The concert was a tribute to local musicians."
+      ],
+      [
+        "ceremony",
+        "/ˈsɛrəˌmoʊni/",
+        "n.",
+        "典禮",
+        "The ceremony begins at seven."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "published": "2026-12-16",
+    "title": "Connor Onion explains why he joined the White Sox booth",
+    "zh": "康納・歐尼恩談接下白襪隊電視轉播工作",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/whitesox/news/connor-onion-on-joining-white-sox-broadcast",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "Connor Onion is taking over television play-by-play for the Chicago White Sox.",
+        "康納・歐尼恩將接手芝加哥白襪隊電視轉播的賽事播報。",
+        "take over + 工作或職務表示「接手」；現在進行式可表示已安排好的變動。"
+      ],
+      [
+        "The 31-year-old has called MLB games, college football and college basketball for FOX.",
+        "這位 31 歲的播報員曾替 FOX 轉播大聯盟棒球、大學美式足球和大學籃球。",
+        "31-year-old 可當名詞使用；call a game 指即時播報比賽。"
+      ],
+      [
+        "The job appealed to him because it meant calling baseball games for his hometown team.",
+        "這份工作吸引他，因為他能為家鄉球隊播報棒球比賽。",
+        "appeal to + 人表示「吸引某人」；mean + V-ing 表示「意味著做某事」。"
+      ],
+      [
+        "He told the White Sox early on that he wanted to keep working on national broadcasts as well.",
+        "他很早就跟白襪隊說，他也希望保留全國轉播的工作。",
+        "keep + V-ing 表示「繼續做……」；as well 放在句尾表示「也」。"
+      ],
+      [
+        "Before entering broadcasting, he played quarterback and later safety in high school.",
+        "進入轉播業前，他在高中先打四分衛，後來改打安全衛。",
+        "before + V-ing 可表示在某個人生階段之前；later 標示後續變化。"
+      ]
+    ],
+    "words": [
+      [
+        "take over",
+        "/teɪk ˈoʊvɚ/",
+        "phr. v.",
+        "接手",
+        "She will take over the afternoon show."
+      ],
+      [
+        "play-by-play",
+        "/ˌpleɪ baɪ ˈpleɪ/",
+        "n.",
+        "賽事即時播報",
+        "He handles play-by-play for home games."
+      ],
+      [
+        "booth",
+        "/buθ/",
+        "n.",
+        "轉播室；播報席",
+        "Two announcers were in the booth."
+      ],
+      [
+        "appeal to",
+        "/əˈpil tu/",
+        "phr. v.",
+        "吸引；對……有吸引力",
+        "The flexible schedule appealed to her."
+      ],
+      [
+        "hometown",
+        "/ˈhoʊmtaʊn/",
+        "n.",
+        "家鄉",
+        "He returned to his hometown after college."
+      ],
+      [
+        "broadcast",
+        "/ˈbrɔdˌkæst/",
+        "n.",
+        "電視或廣播轉播",
+        "The national broadcast starts at noon."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "published": "2026-12-10",
+    "title": "Werwulf premieres in Los Angeles ahead of a Christmas release",
+    "zh": "《Werwulf》在洛杉磯首映，預定耶誕節上映",
+    "source": "Focus Features",
+    "url": "https://www.focusfeatures.com/article/werwulf-s-world-premiere-on-the-black-carpet-in-los-angeles",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Robert Eggers’s horror film Werwulf had its world premiere in Los Angeles.",
+        "羅伯特・艾格斯執導的恐怖片《Werwulf》在洛杉磯舉行全球首映。",
+        "have its world premiere 是「舉行全球首映」；had 是 have 的過去式。"
+      ],
+      [
+        "Focus Features reported on December 10 that the premiere had taken place the night before.",
+        "焦點影業 12 月 10 日報導，首映已在前一晚舉行。",
+        "had taken place 是過去完成式，交代在報導前已發生的事。"
+      ],
+      [
+        "Members of the cast and crew arrived on a black carpet to celebrate the film.",
+        "演員與劇組成員踏上黑色地毯，為電影首映慶祝。",
+        "cast 指演員陣容，crew 指製作團隊；to celebrate 說明目的。"
+      ],
+      [
+        "The studio shared a gallery of photographs from the event.",
+        "片商公開了一系列活動照片。",
+        "a gallery of photographs 指可一起瀏覽的一組照片；from 表示來源。"
+      ],
+      [
+        "The film is scheduled to open in theaters on Christmas Day.",
+        "這部片預定在耶誕節於戲院上映。",
+        "be scheduled to + 動詞表示「預定……」；open 可指電影開始上映。"
+      ]
+    ],
+    "words": [
+      [
+        "premiere",
+        "/prɪˈmɪr/",
+        "n.",
+        "首映",
+        "The director attended the premiere."
+      ],
+      [
+        "horror",
+        "/ˈhɔrɚ/",
+        "n.",
+        "恐怖；恐怖類型",
+        "They watched a horror film last night."
+      ],
+      [
+        "cast",
+        "/kæst/",
+        "n.",
+        "全體演員；演員陣容",
+        "The cast posed for a photograph."
+      ],
+      [
+        "crew",
+        "/kru/",
+        "n.",
+        "劇組；工作團隊",
+        "The crew spent a week filming in town."
+      ],
+      [
+        "gallery",
+        "/ˈɡæləri/",
+        "n.",
+        "藝廊；照片集",
+        "The website has a gallery of festival photos."
+      ],
+      [
+        "be scheduled to",
+        "/bi ˈskɛdʒuld tu/",
+        "phr.",
+        "預定要……",
+        "The movie is scheduled to open next Friday."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-17",
     "published": "2026-12-16",
     "title": "Wembanyama powers the Spurs past Cleveland late",
