@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-20",
+    "published": "2026-12-19",
+    "title": "Boston beats Utah and takes the Eastern Conference lead",
+    "zh": "塞爾提克擊敗爵士，登上東區榜首",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-19-2026",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Boston beat Utah 144–129 for its eighth consecutive win.",
+        "波士頓塞爾提克以 144 比 129 擊敗猶他爵士，取得八連勝。",
+        "for its eighth consecutive win 補充這場勝利是連勝中的第幾場。"
+      ],
+      [
+        "The Celtics moved one game ahead of Philadelphia in the Eastern Conference standings.",
+        "塞爾提克在東區排名領先費城七六人一場勝差。",
+        "ahead of 表示「領先」；one game 表示領先的幅度。"
+      ],
+      [
+        "Jayson Tatum finished with 35 points, 11 assists, and six rebounds.",
+        "傑森・塔圖姆全場拿下 35 分、11 次助攻與 6 個籃板。",
+        "finish with 常用來引出球員全場的數據。"
+      ],
+      [
+        "Boston made 28 of its 57 three-point attempts, a season high for any team.",
+        "波士頓三分球 57 投 28 中，創下本季各隊單場最高命中數。",
+        "28 of its 57 表示「57 次當中的 28 次」；逗號後的 a season high 說明這項數據的意義。"
+      ],
+      [
+        "Tatum hit seven of those three-pointers himself.",
+        "那 28 記三分球中，塔圖姆一人就投進了 7 記。",
+        "himself 強調是他本人投進的；those 指前一句提到的三分球。"
+      ]
+    ],
+    "words": [
+      [
+        "consecutive",
+        "/kənˈsɛkjətɪv/",
+        "adj.",
+        "連續的",
+        "They played on three consecutive nights."
+      ],
+      [
+        "standings",
+        "/ˈstændɪŋz/",
+        "n.",
+        "戰績排名",
+        "The win moved them up in the standings."
+      ],
+      [
+        "ahead",
+        "/əˈhɛd/",
+        "adv.",
+        "領先",
+        "The visitors were ahead by five at halftime."
+      ],
+      [
+        "assist",
+        "/əˈsɪst/",
+        "n.",
+        "助攻",
+        "She recorded her tenth assist in the fourth quarter."
+      ],
+      [
+        "rebound",
+        "/ˈriˌbaʊnd/",
+        "n.",
+        "籃板球",
+        "He grabbed the rebound after the missed free throw."
+      ],
+      [
+        "attempt",
+        "/əˈtɛmpt/",
+        "n.",
+        "嘗試；一次出手",
+        "Her first shot attempt hit the rim."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "published": "2026-12-18",
+    "title": "The day a Baltimore hitter became the winning pitcher",
+    "zh": "從指定打擊到勝投：金鶯戴維斯的 17 局大戰",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/chris-davis-pitches-in-relief-vs-red-sox",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB looked back at a 2012 game that Baltimore won in 17 innings at Fenway Park.",
+        "MLB 回顧一場 2012 年的比賽：巴爾的摩金鶯在芬威球場打了 17 局才獲勝。",
+        "look back at 表示「回顧」；that 引導關係子句，說明是哪一場比賽。"
+      ],
+      [
+        "Both teams had already used eight pitchers when the game reached the middle of the 16th inning.",
+        "比賽打完 16 局上半時，兩隊都已經用掉了 8 名投手。",
+        "had already used 是過去完成式，表示在 16 局上半結束前就已用掉。"
+      ],
+      [
+        "Chris Davis, who started as the designated hitter, took over on the mound for Baltimore.",
+        "克里斯・戴維斯原本是先發指定打擊，後來替巴爾的摩登板投球。",
+        "逗號包住的 who 子句補充戴維斯原本擔任的角色。"
+      ],
+      [
+        "Adam Jones broke a 6–6 tie with a three-run home run in the 17th.",
+        "亞當・瓊斯在第 17 局轟出三分全壘打，打破 6 比 6 的僵局。",
+        "break a tie 表示「打破平手」；three-run 在名詞前作形容詞，所以 run 不加 s。"
+      ],
+      [
+        "Davis kept Boston from scoring in both innings he pitched and earned the win.",
+        "戴維斯投了兩局都沒讓波士頓得分，最後拿下勝投。",
+        "keep A from + V-ing 表示「阻止 A 做某事」；earn the win 在棒球中指拿下勝投。"
+      ]
+    ],
+    "words": [
+      [
+        "inning",
+        "/ˈɪnɪŋ/",
+        "n.",
+        "局；一局",
+        "The game ended in the tenth inning."
+      ],
+      [
+        "pitcher",
+        "/ˈpɪtʃɚ/",
+        "n.",
+        "投手",
+        "The pitcher threw a fastball down the middle."
+      ],
+      [
+        "designated hitter",
+        "/ˈdɛzɪɡˌneɪtɪd ˈhɪtɚ/",
+        "n.",
+        "指定打擊",
+        "The designated hitter drove in two runs."
+      ],
+      [
+        "mound",
+        "/maʊnd/",
+        "n.",
+        "投手丘；土丘",
+        "The manager walked out to the mound."
+      ],
+      [
+        "tie",
+        "/taɪ/",
+        "n.",
+        "平手",
+        "A late home run broke the tie."
+      ],
+      [
+        "earn",
+        "/ɝn/",
+        "v.",
+        "贏得；取得",
+        "The rookie earned his first major league win."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "published": "2026-12-19",
+    "title": "Mahomes is off the injury list for Monday’s game",
+    "zh": "馬霍姆斯未列出賽限制，準備迎戰愛國者",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19?remove_header=",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Kansas City did not give Patrick Mahomes an injury designation for Monday’s game against New England.",
+        "堪薩斯城酋長的傷病報告顯示，派翠克・馬霍姆斯週一對新英格蘭愛國者一戰沒有傷病出賽限制。",
+        "give A a designation 表示「給 A 一個正式分類」；against 接比賽對手。"
+      ],
+      [
+        "The injury report listed knee and hamstring issues but showed that Mahomes practiced in full.",
+        "傷病報告列出馬霍姆斯的膝蓋與腿後肌傷勢，但也顯示他全程參與練習。",
+        "that 引導 showed 的受詞子句；in full 表示「完整地、全程地」。"
+      ],
+      [
+        "His teammate Jaylon Moore was limited in practice with an ankle injury.",
+        "他的隊友傑隆・摩爾因腳踝傷勢，只能有限度參與練習。",
+        "be limited in practice 表示「練習參與程度受限」。"
+      ],
+      [
+        "Bryson Eason missed Saturday’s practice because he was ill.",
+        "布萊森・伊森因生病而缺席週六練習。",
+        "miss practice 表示「缺席練習」；because 後接有主詞與動詞的原因子句。"
+      ],
+      [
+        "Cleveland’s Denzel Boston cleared the concussion protocol but was still questionable for Sunday because of a thigh injury.",
+        "克里夫蘭布朗的丹佐・波士頓已通過腦震盪評估程序，但因大腿傷勢，週日仍不確定能否上場。",
+        "clear 在這裡指「通過」；because of 後面接名詞。"
+      ]
+    ],
+    "words": [
+      [
+        "designation",
+        "/ˌdɛzɪɡˈneɪʃən/",
+        "n.",
+        "正式標示或分類",
+        "The team changed his injury designation on Friday."
+      ],
+      [
+        "hamstring",
+        "/ˈhæmˌstrɪŋ/",
+        "n.",
+        "腿後肌",
+        "The runner injured her hamstring during the race."
+      ],
+      [
+        "in full",
+        "/ɪn fʊl/",
+        "phr.",
+        "完整地；全程地",
+        "She took part in the session in full."
+      ],
+      [
+        "limited",
+        "/ˈlɪmətɪd/",
+        "adj.",
+        "受限制的",
+        "He was limited to light drills on Tuesday."
+      ],
+      [
+        "protocol",
+        "/ˈproʊtəˌkɑl/",
+        "n.",
+        "規範；程序",
+        "The coach followed the testing protocol."
+      ],
+      [
+        "questionable",
+        "/ˈkwɛstʃənəbəl/",
+        "adj.",
+        "不確定的；出賽存疑的",
+        "The linebacker is questionable for Sunday."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "published": "2026-12-18",
+    "title": "Avengers: Doomsday is the 39th Marvel Cinematic Universe film",
+    "zh": "《復仇者聯盟：末日之戰》是漫威電影宇宙第 39 部作品",
+    "source": "The Walt Disney Company",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-marvel-numbers/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Disney marked the December 18 theatrical opening of Avengers: Doomsday with a look back at Marvel’s film series.",
+        "迪士尼在《復仇者聯盟：末日之戰》12 月 18 日院線上映之際，回顧漫威的電影系列。",
+        "mark 在這裡是「紀念、因應某個時刻」；with 引出做法。"
+      ],
+      [
+        "Doomsday is the 39th film in the Marvel Cinematic Universe, which started with Iron Man in 2008.",
+        "《末日之戰》是漫威電影宇宙第 39 部電影；這個系列始於 2008 年的《鋼鐵人》。",
+        "逗號後的 which 子句補充整個電影宇宙的起點。"
+      ],
+      [
+        "According to Disney, the first 38 films grossed more than $35 billion worldwide.",
+        "據迪士尼統計，前 38 部電影的全球票房合計超過 350 億美元。",
+        "according to 交代資訊來源；gross 作動詞，指取得多少總票房。"
+      ],
+      [
+        "The four earlier Avengers movies alone brought in more than $7.9 billion around the world.",
+        "單是先前四部《復仇者聯盟》電影，全球票房就超過 79 億美元。",
+        "alone 放在主詞後表示「單是……」；bring in 在這裡指「帶來收入」。"
+      ],
+      [
+        "Disney said the final trailer received 563 million views in its first 24 hours.",
+        "迪士尼表示，最終版預告影片在發布後 24 小時內獲得 5.63 億次觀看。",
+        "receive + 次數可用於報導觀看量；in its first 24 hours 指發布後的第一個 24 小時內。"
+      ]
+    ],
+    "words": [
+      [
+        "theatrical",
+        "/θiˈætrɪkəl/",
+        "adj.",
+        "院線的；劇場的",
+        "The film had a limited theatrical release."
+      ],
+      [
+        "series",
+        "/ˈsɪriz/",
+        "n.",
+        "系列",
+        "This is the third film in the series."
+      ],
+      [
+        "gross",
+        "/ɡroʊs/",
+        "v.",
+        "票房或總收入達到",
+        "The movie grossed ten million dollars in its first week."
+      ],
+      [
+        "worldwide",
+        "/ˌwɝldˈwaɪd/",
+        "adv.",
+        "在全球各地",
+        "The film was released worldwide."
+      ],
+      [
+        "bring in",
+        "/brɪŋ ɪn/",
+        "phr. v.",
+        "帶來收入",
+        "The screening brought in enough money to cover costs."
+      ],
+      [
+        "trailer",
+        "/ˈtreɪlɚ/",
+        "n.",
+        "預告片",
+        "The director shared a new trailer on Friday."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "published": "2026-12-18",
+    "title": "An Illinois teacher wins the 2027 Music Educator Award",
+    "zh": "伊利諾州教師榮獲 2027 音樂教育家獎",
+    "source": "Recording Academy",
+    "url": "https://www.grammy.com/news/music-educator-award-honoree-recording-academy-grammy-museum-2027-grammys-week/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "The Recording Academy and Grammy Museum chose Justin Antos for the 2027 Music Educator Award.",
+        "美國錄音學院與葛萊美博物館選出賈斯汀・安托斯為 2027 年音樂教育家獎得主。",
+        "choose A for B 表示「選擇 A 作為 B 的人選」。"
+      ],
+      [
+        "Antos has led bands and orchestras at Dwight D. Eisenhower High School in Illinois since 2009.",
+        "安托斯自 2009 年起就在伊利諾州的德懷特・D・艾森豪高中指導樂團及管弦樂團。",
+        "現在完成式搭配 since + 起點，表示從當時持續至今。"
+      ],
+      [
+        "The school started with one band of just over 40 students and now offers several kinds of ensembles.",
+        "學校原先只有一個略多於 40 人的樂團，現在有多種不同的合奏團體。",
+        "start with 表示「從……開始」；just over 表示「略多於」。"
+      ],
+      [
+        "Antos will receive $10,000, and the school’s music program will get a grant of the same amount.",
+        "安托斯將獲得 1 萬美元，校方的音樂課程也將收到同額補助。",
+        "of the same amount 用來說明兩筆款項的金額相同。"
+      ],
+      [
+        "He will be honored at a ceremony on February 6.",
+        "他將於 2 月 6 日在頒獎典禮上獲表揚。",
+        "will be honored 是未來式的被動語態；at 接活動，on 接日期。"
+      ]
+    ],
+    "words": [
+      [
+        "educator",
+        "/ˈɛdʒəˌkeɪtɚ/",
+        "n.",
+        "教育工作者",
+        "The educator developed a new music course."
+      ],
+      [
+        "orchestra",
+        "/ˈɔrkəstrə/",
+        "n.",
+        "管弦樂團",
+        "The school orchestra rehearses on Thursdays."
+      ],
+      [
+        "ensemble",
+        "/ɑnˈsɑmbəl/",
+        "n.",
+        "合奏團體",
+        "She plays the guitar in a jazz ensemble."
+      ],
+      [
+        "grant",
+        "/ɡrænt/",
+        "n.",
+        "補助金",
+        "The grant paid for new instruments."
+      ],
+      [
+        "amount",
+        "/əˈmaʊnt/",
+        "n.",
+        "金額；數量",
+        "Both schools received the same amount."
+      ],
+      [
+        "ceremony",
+        "/ˈsɛrəˌmoʊni/",
+        "n.",
+        "典禮",
+        "Several students performed at the ceremony."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-19",
     "published": "2026-12-18",
     "title": "Philadelphia wins despite Flagg’s first triple-double",
