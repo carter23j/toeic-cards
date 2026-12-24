@@ -1,5 +1,815 @@
 [
   {
+    "date": "2026-12-24",
+    "published": "2026-12-22",
+    "title": "Las Vegas will become the NBA’s 31st franchise",
+    "zh": "拉斯維加斯將成為 NBA 第 31 支球隊",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "The NBA announced an expansion team for Las Vegas on December 22.",
+        "NBA 在 12 月 22 日宣布將在拉斯維加斯增設球隊。",
+        "announce + 名詞 表示宣布某事；for Las Vegas 說明新球隊所在城市。"
+      ],
+      [
+        "All members of the league’s Board of Governors voted in favor of the decision.",
+        "聯盟理事會全體成員投票支持這項決議。",
+        "vote in favor of 表示投票贊成；反義可用 vote against。"
+      ],
+      [
+        "The ownership group is led by Nancy and Bill Laurie.",
+        "該球隊所有權集團由南希・勞里與比爾・勞里領導。",
+        "is led by 是被動語態，強調被領導的團體。"
+      ],
+      [
+        "The new franchise is expected to begin competing in the 2029–30 season.",
+        "新球隊預計於 2029–30 球季開始參賽。",
+        "be expected to + V 表示某事預期將發生。"
+      ],
+      [
+        "The owners also plan to construct a new arena in the city.",
+        "球隊老闆也計畫在當地興建一座新球館。",
+        "plan to + V 表示計畫做某事；construct 是較正式的「興建」。"
+      ]
+    ],
+    "words": [
+      [
+        "expansion",
+        "/ɪkˈspænʃən/",
+        "n.",
+        "擴張；球隊擴編",
+        "The league approved an expansion plan."
+      ],
+      [
+        "franchise",
+        "/ˈfrænˌtʃaɪz/",
+        "n.",
+        "職業運動球團；特許經營權",
+        "The city welcomed its first professional franchise."
+      ],
+      [
+        "governor",
+        "/ˈɡʌvɚnɚ/",
+        "n.",
+        "理事；州長",
+        "The board of governors met on Monday."
+      ],
+      [
+        "in favor of",
+        "/ɪn ˈfeɪvɚ əv/",
+        "phr.",
+        "支持；贊成",
+        "Everyone voted in favor of the proposal."
+      ],
+      [
+        "ownership",
+        "/ˈoʊnɚˌʃɪp/",
+        "n.",
+        "所有權",
+        "The ownership group announced a new investment."
+      ],
+      [
+        "arena",
+        "/əˈrinə/",
+        "n.",
+        "體育館；競技場",
+        "The arena can seat thousands of fans."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "published": "2026-12-22",
+    "title": "Bill Mueller’s rare game with two grand slams",
+    "zh": "比爾・穆勒單場左右開弓轟出兩支滿貫砲",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/redsox/news/bill-mueller-grand-slams-both-sides-of-the-plate-red-sox",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "On July 29, 2003, Boston’s Bill Mueller accomplished something no other major league hitter has done in one game.",
+        "2003 年 7 月 29 日，波士頓紅襪的比爾・穆勒單場完成了至今無其他大聯盟打者達成的成就。",
+        "no other + 單數名詞表示「沒有其他……」；現在完成式連結過去與現在。"
+      ],
+      [
+        "He hit one grand slam as a right-handed batter and another as a left-handed batter.",
+        "他以右打身分擊出一支滿貫全壘打，接著以左打身分再擊出一支。",
+        "one … and another … 指兩個不同的項目；as 表示身分或角色。"
+      ],
+      [
+        "Mueller also hit a solo home run earlier in the game.",
+        "穆勒在同場比賽稍早還擊出一支陽春全壘打。",
+        "earlier in + 事件 指事件進行中的較早時段。"
+      ],
+      [
+        "His three home runs produced nine RBIs altogether in Boston’s 14–7 victory.",
+        "在波士頓以 14 比 7 獲勝的比賽中，他三支全壘打共打回 9 分打點。",
+        "altogether 表示合計；RBI 是 run batted in 的縮寫，意為打點。"
+      ],
+      [
+        "He ended the 2003 season with a .326 batting average and a batting title.",
+        "他在 2003 年球季結束時打擊率為 .326，並獲得打擊王頭銜。",
+        "end … with + 成績表示以某項成績結束某段期間。"
+      ]
+    ],
+    "words": [
+      [
+        "accomplish",
+        "/əˈkɑmplɪʃ/",
+        "v.",
+        "完成；達成",
+        "The team accomplished its goal."
+      ],
+      [
+        "grand slam",
+        "/ˈɡrænd slæm/",
+        "n.",
+        "滿貫全壘打",
+        "The grand slam scored four runs."
+      ],
+      [
+        "batter",
+        "/ˈbætɚ/",
+        "n.",
+        "打者",
+        "The batter stepped up to the plate."
+      ],
+      [
+        "solo",
+        "/ˈsoʊloʊ/",
+        "adj.",
+        "單獨的；陽春的",
+        "He hit a solo home run."
+      ],
+      [
+        "altogether",
+        "/ˌɔltəˈɡɛðɚ/",
+        "adv.",
+        "總共；合計",
+        "They scored eight runs altogether."
+      ],
+      [
+        "batting average",
+        "/ˈbætɪŋ ˈævərɪdʒ/",
+        "n.",
+        "打擊率",
+        "Her batting average improved this season."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "published": "2026-12-23",
+    "title": "Chase Young and Jason Myers earn NFC weekly honors",
+    "zh": "蔡斯・楊與傑森・邁爾斯獲 NFC 單週最佳球員",
+    "source": "NFL.com",
+    "url": "https://media.nfl.com/football-information/2026/awards/week-15---nfc-players-of-the-week",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The NFL announced its Week 15 NFC player awards on December 23.",
+        "NFL 在 12 月 23 日公布第 15 週國家美式足球聯會（NFC）單週最佳球員。",
+        "announce its awards 表示公布獎項；on 搭配特定日期。"
+      ],
+      [
+        "New Orleans defender Chase Young received the defensive award for the first time in his career.",
+        "紐奧良聖徒防守球員蔡斯・楊首次獲得生涯單週最佳防守球員。",
+        "for the first time in his career 表示「職業生涯首次」。"
+      ],
+      [
+        "Young recovered two fumbles and intercepted a pass in the Saints’ 32–20 win over Tampa Bay.",
+        "聖徒隊以 32 比 20 擊敗坦帕灣海盜隊的比賽中，楊兩次搶回掉球並攔截一次傳球。",
+        "win over + 對手 表示對該對手的勝利；recover a fumble 是搶回掉落的球。"
+      ],
+      [
+        "Seattle kicker Jason Myers made all four of his field goal attempts against Philadelphia.",
+        "西雅圖海鷹踢球員傑森・邁爾斯在對費城的比賽中，四次射門嘗試全部成功。",
+        "all four of his + 複數名詞 強調四次全部成功。"
+      ],
+      [
+        "It was Myers’ fourth career weekly special teams award and his third as a Seahawk.",
+        "這是邁爾斯生涯第四次獲單週最佳特勤組球員獎，也是代表海鷹隊的第三次。",
+        "as + 身分表示以該身分；his third 省略重複的 award。"
+      ]
+    ],
+    "words": [
+      [
+        "defender",
+        "/dɪˈfɛndɚ/",
+        "n.",
+        "防守球員",
+        "A defender stopped the runner."
+      ],
+      [
+        "recover",
+        "/rɪˈkʌvɚ/",
+        "v.",
+        "恢復；搶回",
+        "The linebacker recovered the loose ball."
+      ],
+      [
+        "fumble",
+        "/ˈfʌmbəl/",
+        "n.",
+        "掉球；漏接",
+        "The team recovered a fumble."
+      ],
+      [
+        "intercept",
+        "/ˌɪntɚˈsɛpt/",
+        "v.",
+        "攔截",
+        "The cornerback intercepted the pass."
+      ],
+      [
+        "kicker",
+        "/ˈkɪkɚ/",
+        "n.",
+        "踢球員",
+        "The kicker made the final field goal."
+      ],
+      [
+        "special teams",
+        "/ˈspɛʃəl timz/",
+        "n.",
+        "特勤組（負責踢球及接球回攻）",
+        "Special teams helped decide the game."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "published": "2026-12-22",
+    "title": "Avengers: Doomsday passes one billion dollars worldwide",
+    "zh": "《復仇者聯盟：末日》全球票房突破十億美元",
+    "source": "The Walt Disney Company",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Disney reported that Avengers: Doomsday crossed the billion-dollar mark in six days.",
+        "迪士尼宣布，《復仇者聯盟：末日》在六天內突破十億美元票房。",
+        "report that + 子句表示報導或宣布；cross the … mark 表示跨越某一數值門檻。"
+      ],
+      [
+        "It became the sixth movie released in 2026 to achieve that level of global ticket sales.",
+        "它成為 2026 年上映電影中，第六部達成如此全球票房成績的作品。",
+        "the sixth movie to + V 是序數加不定詞結構；released in 2026 修飾 movie。"
+      ],
+      [
+        "At the time of Disney’s announcement, the film ranked fourth among the year’s releases by gross revenue.",
+        "迪士尼發布消息當時，該片按票房收入計算名列年度上映電影第四名。",
+        "at the time of + 名詞指某事發生之時；rank fourth 表示排名第四。"
+      ],
+      [
+        "It was the 40th Disney studio film to reach the billion-dollar threshold worldwide.",
+        "它是迪士尼旗下片廠第 40 部全球票房突破十億美元的電影。",
+        "threshold 是門檻；to reach the threshold 補充第 40 部的條件。"
+      ],
+      [
+        "Marvel Studios accounted for 13 of Disney’s 40 films that had achieved the milestone.",
+        "迪士尼這 40 部達標電影當中，漫威影業占了 13 部。",
+        "account for + 比例或數量 表示占多少；had achieved 是過去完成式。"
+      ]
+    ],
+    "words": [
+      [
+        "cross",
+        "/krɔs/",
+        "v.",
+        "跨越；突破",
+        "The film crossed the revenue target."
+      ],
+      [
+        "billion",
+        "/ˈbɪljən/",
+        "n.",
+        "十億",
+        "The project cost a billion dollars."
+      ],
+      [
+        "worldwide",
+        "/ˈwɝldˌwaɪd/",
+        "adv.",
+        "全球地",
+        "The movie opened worldwide."
+      ],
+      [
+        "gross revenue",
+        "/ɡroʊs ˈrɛvənu/",
+        "n.",
+        "總收入；票房收入",
+        "Gross revenue increased last quarter."
+      ],
+      [
+        "threshold",
+        "/ˈθrɛʃˌhoʊld/",
+        "n.",
+        "臨界值；門檻",
+        "The company reached a new sales threshold."
+      ],
+      [
+        "account for",
+        "/əˈkaʊnt fɔr/",
+        "phr. v.",
+        "占某比例；解釋",
+        "Exports account for half of its sales."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "published": "2026-12-18",
+    "title": "Sienna Spiro earns her first UK No. 1 album",
+    "zh": "席安娜・史派羅首度登上英國專輯榜冠軍",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/sienna-spiro-visitor-number-1-album/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Sienna Spiro earned her first UK album chart crown with Visitor.",
+        "席安娜・史派羅憑《Visitor》獲得首座英國專輯榜冠軍。",
+        "earn + 獎項或名次 表示贏得；with + 作品表示憑藉該作品。"
+      ],
+      [
+        "The album had entered the chart in second place when it came out in July.",
+        "這張專輯七月發行時，以第二名進入排行榜。",
+        "in second place 表示排名第二；come out 在作品語境中表示發行。"
+      ],
+      [
+        "A deluxe acoustic edition containing extra songs helped the record climb to the top.",
+        "收錄額外歌曲的豪華不插電版本，幫助這張唱片登上榜首。",
+        "containing extra songs 為現在分詞片語，修飾 edition。"
+      ],
+      [
+        "Visitor also reached No. 1 on both the vinyl albums and record store charts.",
+        "《Visitor》同時奪得黑膠專輯榜和唱片行排行榜冠軍。",
+        "both A and B 用來強調兩者皆是。"
+      ],
+      [
+        "Her single Great Expectation had already spent three straight weeks at No. 1 in September.",
+        "她的單曲〈Great Expectation〉在九月就已連續三週位居第一。",
+        "had already spent 是過去完成式；three straight weeks 表示連續三週。"
+      ]
+    ],
+    "words": [
+      [
+        "crown",
+        "/kraʊn/",
+        "n.",
+        "冠軍頭銜；王冠",
+        "Her album claimed the chart crown."
+      ],
+      [
+        "come out",
+        "/kʌm aʊt/",
+        "phr. v.",
+        "發行；出版",
+        "The single came out last Friday."
+      ],
+      [
+        "deluxe",
+        "/dɪˈlʌks/",
+        "adj.",
+        "豪華的；精裝的",
+        "The deluxe edition has bonus tracks."
+      ],
+      [
+        "acoustic",
+        "/əˈkustɪk/",
+        "adj.",
+        "原音的；不插電的",
+        "They released an acoustic version."
+      ],
+      [
+        "vinyl",
+        "/ˈvaɪnəl/",
+        "n.",
+        "黑膠唱片",
+        "I bought the album on vinyl."
+      ],
+      [
+        "straight",
+        "/streɪt/",
+        "adj.",
+        "連續的",
+        "The song led the chart for five straight weeks."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "published": "2026-12-22",
+    "title": "Klay Thompson reaches 3,000 career three-pointers",
+    "zh": "克雷・湯普森生涯三分球命中數突破 3,000 大關",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/klay-thompson-3000-career-3-pointers",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Klay Thompson became the third NBA player to make 3,000 career three-pointers.",
+        "克雷・湯普森成為 NBA 史上第三位生涯投進 3,000 顆三分球的球員。",
+        "the third player to + 原形動詞，用不定詞說明第三位達成某項成就的人。"
+      ],
+      [
+        "His milestone shot came late in Miami’s game against Chicago on Monday.",
+        "他在週一邁阿密對芝加哥的比賽接近尾聲時投進了這顆具有里程碑意義的球。",
+        "late in + 事件表示「在某事件的後段」。"
+      ],
+      [
+        "Stephen Curry and James Harden were the only players who had previously reached that mark.",
+        "在他之前，只有史蒂芬・柯瑞和詹姆斯・哈登曾達到這項紀錄。",
+        "who had previously reached 是關係子句，過去完成式表示早於湯普森達標。"
+      ],
+      [
+        "Thompson spent 11 seasons with Golden State and won four championships there.",
+        "湯普森曾在金州勇士效力 11 個球季，並在那裡拿下 4 座總冠軍。",
+        "spend + 時間 + with + 團體表示「在某團體度過多少時間」。"
+      ],
+      [
+        "It took him only 28 games to hit 100 three-pointers this season.",
+        "本季他僅花 28 場比賽就投進 100 顆三分球。",
+        "It takes someone + 時間或次數 + to V 表示達成目標所需的時間或次數。"
+      ]
+    ],
+    "words": [
+      [
+        "milestone",
+        "/ˈmaɪlˌstoʊn/",
+        "n.",
+        "里程碑",
+        "Reaching 1,000 points was a major milestone."
+      ],
+      [
+        "career",
+        "/kəˈrɪr/",
+        "n.",
+        "職業生涯",
+        "She began her career in California."
+      ],
+      [
+        "three-pointer",
+        "/ˈθriˌpɔɪntɚ/",
+        "n.",
+        "三分球",
+        "He hit a three-pointer at the buzzer."
+      ],
+      [
+        "previously",
+        "/ˈpriviəsli/",
+        "adv.",
+        "先前；以前",
+        "The stadium was previously closed."
+      ],
+      [
+        "mark",
+        "/mɑrk/",
+        "n.",
+        "標準；紀錄",
+        "She reached the 500-point mark."
+      ],
+      [
+        "championship",
+        "/ˈtʃæmpiənˌʃɪp/",
+        "n.",
+        "冠軍頭銜；錦標賽",
+        "The team won its first championship."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "published": "2026-12-21",
+    "title": "Seven MLB farm systems made gains in 2026",
+    "zh": "2026 年大聯盟七支球隊農場體系顯著進步",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/mlb-most-improved-farm-systems-2026",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB Pipeline identified seven organizations whose minor league systems improved significantly in 2026.",
+        "MLB Pipeline 選出 2026 年小聯盟培育體系明顯進步的七支球團。",
+        "whose 是所有格關係代名詞，連接 organizations 與其所屬的 systems。"
+      ],
+      [
+        "San Francisco advanced from 19th in the preseason farm rankings to fifth in August.",
+        "舊金山巨人農場體系從季前排名第 19 升至 8 月時的第 5。",
+        "from A to B 可描述數字、位置或狀態的變化。"
+      ],
+      [
+        "The Angels traded some experienced players to obtain promising younger talent.",
+        "天使隊透過交易部分資深球員來換取具有潛力的年輕人才。",
+        "to obtain 是表目的的不定詞，說明交易的目的。"
+      ],
+      [
+        "St. Louis outfielder Joshua Báez hit 34 home runs at the Triple-A level.",
+        "聖路易紅雀的外野手約書亞・巴耶茲在 3A 層級擊出 34 支全壘打。",
+        "at the Triple-A level 指「在 3A 這個層級」；at 用來標示級別。"
+      ],
+      [
+        "Tampa Bay climbed from tenth to second in the midseason assessment.",
+        "坦帕灣光芒在季中的農場體系評估中由第十升至第二。",
+        "climb from … to … 在排名語境中指「由……攀升至……」。"
+      ]
+    ],
+    "words": [
+      [
+        "farm system",
+        "/ˈfɑrm ˌsɪstəm/",
+        "n.",
+        "（職業棒球）農場培育體系",
+        "The club invested in its farm system."
+      ],
+      [
+        "significantly",
+        "/sɪɡˈnɪfɪkəntli/",
+        "adv.",
+        "顯著地",
+        "Her performance improved significantly."
+      ],
+      [
+        "preseason",
+        "/ˌpriˈsizən/",
+        "adj.",
+        "季前的",
+        "The team announced its preseason schedule."
+      ],
+      [
+        "promising",
+        "/ˈprɑmɪsɪŋ/",
+        "adj.",
+        "有潛力的",
+        "The scout discovered a promising pitcher."
+      ],
+      [
+        "outfielder",
+        "/ˈaʊtˌfildɚ/",
+        "n.",
+        "外野手",
+        "The outfielder caught the fly ball."
+      ],
+      [
+        "assessment",
+        "/əˈsɛsmənt/",
+        "n.",
+        "評估",
+        "The coach completed a midseason assessment."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "published": "2026-12-22",
+    "title": "Kansas City struggles to finish a close game",
+    "zh": "堪薩斯城酋長隊再度未能守住接近的比賽",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/chiefs-coach-andy-reid-says-mistakes-killing-us-in-close-games-after-23-20-loss-to-patriots",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "New England defeated Kansas City 23–20 on Monday night.",
+        "新英格蘭愛國者隊在週一晚間以 23 比 20 擊敗堪薩斯城酋長隊。",
+        "defeat + 對手 + 比分可直接說明比賽結果。"
+      ],
+      [
+        "The Chiefs were ahead 20–16 but could not protect their lead.",
+        "酋長隊一度以 20 比 16 領先，卻未能守住領先優勢。",
+        "be ahead 表示「處於領先」；protect the lead 表示守住領先。"
+      ],
+      [
+        "A failed fourth-down attempt handed the ball back to the Patriots.",
+        "一次失敗的第四檔進攻讓球權回到愛國者隊手中。",
+        "hand something back to someone 指把某物或球權交還給某人。"
+      ],
+      [
+        "Coach Andy Reid acknowledged that his team’s errors had contributed to the defeat.",
+        "總教練安迪・里德坦承，球隊的失誤是落敗的原因之一。",
+        "acknowledge that + 子句表示坦承某事；contribute to 表示促成某結果。"
+      ],
+      [
+        "Kansas City had lost three of its previous four games, including Monday’s defeat.",
+        "包含週一這場敗仗在內，堪薩斯城最近四場輸了三場。",
+        "three of its previous four games 表示最近四場中的三場；including 用來說明已計入的部分。"
+      ]
+    ],
+    "words": [
+      [
+        "ahead",
+        "/əˈhɛd/",
+        "adv.",
+        "領先；在前面",
+        "Our team was ahead by six points."
+      ],
+      [
+        "protect",
+        "/prəˈtɛkt/",
+        "v.",
+        "保護；守住",
+        "The defenders tried to protect the lead."
+      ],
+      [
+        "attempt",
+        "/əˈtɛmpt/",
+        "n.",
+        "嘗試",
+        "His first attempt was unsuccessful."
+      ],
+      [
+        "acknowledge",
+        "/əkˈnɑlɪdʒ/",
+        "v.",
+        "承認；確認",
+        "She acknowledged the mistake."
+      ],
+      [
+        "contribute",
+        "/kənˈtrɪbjut/",
+        "v.",
+        "促成；貢獻",
+        "Several factors contributed to the loss."
+      ],
+      [
+        "defeat",
+        "/dɪˈfit/",
+        "n.",
+        "敗仗",
+        "The coach discussed the defeat with his team."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "published": "2026-12-18",
+    "title": "Brad Pitt returns as Cliff Booth in a new film",
+    "zh": "布萊德・彼特以克里夫・布斯一角再度回歸電影",
+    "source": "Netflix Tudum",
+    "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-18-2026",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Netflix scheduled The Further Mis-Adventures of Cliff Booth for December 23.",
+        "Netflix 將《The Further Mis-Adventures of Cliff Booth》安排在 12 月 23 日推出。",
+        "schedule something for + 日期表示將某件事安排在指定日期。"
+      ],
+      [
+        "Brad Pitt plays Cliff Booth, a Hollywood stuntman who takes on various unusual jobs.",
+        "布萊德・彼特飾演克里夫・布斯，這位好萊塢特技演員會接下各式不尋常的工作。",
+        "play + 角色名稱表示飾演；逗號後的 a Hollywood stuntman 補充角色身分。"
+      ],
+      [
+        "The story takes place in Los Angeles in 1977.",
+        "故事背景設定在 1977 年的洛杉磯。",
+        "take place in + 地點或時間表示事情發生於何處或何時。"
+      ],
+      [
+        "David Fincher directed the movie using a screenplay by Quentin Tarantino.",
+        "這部電影由大衛・芬奇執導，劇本出自昆汀・塔倫提諾。",
+        "using + 名詞是分詞構句，說明導演所採用的劇本。"
+      ],
+      [
+        "The film appears in Netflix’s list of new entertainment for the week of December 18 to 24.",
+        "這部片列入 Netflix 12 月 18 至 24 日當週的新片與節目名單。",
+        "appear in a list 表示「出現在名單上」；the week of + 日期說明是哪一週。"
+      ]
+    ],
+    "words": [
+      [
+        "schedule",
+        "/ˈskɛdʒul/",
+        "v.",
+        "安排；排定",
+        "The studio scheduled the release for Friday."
+      ],
+      [
+        "stuntman",
+        "/ˈstʌntˌmæn/",
+        "n.",
+        "特技演員",
+        "A stuntman performed the difficult scene."
+      ],
+      [
+        "unusual",
+        "/ʌnˈjuʒuəl/",
+        "adj.",
+        "不尋常的",
+        "He received an unusual request."
+      ],
+      [
+        "take place",
+        "/teɪk pleɪs/",
+        "phr. v.",
+        "發生；舉行",
+        "The scene takes place in London."
+      ],
+      [
+        "screenplay",
+        "/ˈskrinˌpleɪ/",
+        "n.",
+        "電影劇本",
+        "She spent two years writing the screenplay."
+      ],
+      [
+        "entertainment",
+        "/ˌɛntɚˈteɪnmənt/",
+        "n.",
+        "娛樂；娛樂節目",
+        "The service offers family entertainment."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "published": "2026-12-22",
+    "title": "Olivia Rodrigo lands two tracks in the UK Trending Top 10",
+    "zh": "奧莉維亞・羅德里戈兩首歌進入英國熱門趨勢前十",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/trending-songs-uk-22-december-2026/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Two Olivia Rodrigo songs appeared in the top ten of the December 22 UK Trending Chart.",
+        "奧莉維亞・羅德里戈有兩首歌登上 12 月 22 日英國熱門趨勢排行榜前十。",
+        "appear in the top ten 表示「出現在前十名」；top ten 指排行前十。"
+      ],
+      [
+        "Her seasonal song Miss This Christmas placed fourth, while Cigarette Smoke was sixth.",
+        "她的節慶歌曲〈Miss This Christmas〉位居第四，〈Cigarette Smoke〉則是第六。",
+        "while 用於對比並列兩個名次；place fourth 表示排名第四。"
+      ],
+      [
+        "Sienna Spiro reached fifth place with her version of The End of the World.",
+        "席安娜・史派羅以她重新詮釋的〈The End of the World〉登上第五名。",
+        "with + 作品名稱可以說明藝人憑哪首歌達成排名。"
+      ],
+      [
+        "The trending list measures growth compared with the previous week, rather than simply ranking the most popular songs overall.",
+        "趨勢榜單衡量歌曲相較前一週的成長，而不是單純依整體熱門程度排名。",
+        "rather than + V-ing 用來對比兩種不同的做法。"
+      ],
+      [
+        "The chart uses four days of figures and permits no more than two songs by any one artist.",
+        "該榜單採用四天的數據，每位藝人最多只能有兩首歌入榜。",
+        "no more than 表示「不超過」；by any one artist 表示出自任一位藝人。"
+      ]
+    ],
+    "words": [
+      [
+        "track",
+        "/træk/",
+        "n.",
+        "歌曲；音軌",
+        "The final track is my favorite."
+      ],
+      [
+        "seasonal",
+        "/ˈsizənəl/",
+        "adj.",
+        "季節性的；節慶相關的",
+        "The band released a seasonal song."
+      ],
+      [
+        "version",
+        "/ˈvɝʒən/",
+        "n.",
+        "版本",
+        "I prefer the acoustic version."
+      ],
+      [
+        "growth",
+        "/ɡroʊθ/",
+        "n.",
+        "成長；增長",
+        "The song showed strong growth this week."
+      ],
+      [
+        "rather than",
+        "/ˈræðɚ ðæn/",
+        "phr.",
+        "而不是",
+        "They chose vinyl rather than CDs."
+      ],
+      [
+        "figure",
+        "/ˈfɪɡjɚ/",
+        "n.",
+        "數字；統計數據",
+        "The latest sales figures arrived today."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-22",
     "published": "2026-12-21",
     "title": "Boston climbs to the top of the NBA power rankings",
