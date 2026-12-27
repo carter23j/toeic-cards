@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-27",
+    "published": "2026-12-26",
+    "title": "LeBron and Bronny make history as opponents",
+    "zh": "詹姆斯父子首度同場對決，締造 NBA 歷史",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "The Philadelphia 76ers won 126-104 against the Los Angeles Lakers on Christmas Day.",
+        "費城七六人隊在聖誕節以 126 比 104 擊敗洛杉磯湖人隊。",
+        "win + 比分 + against + 對手，表示以該比分獲勝。"
+      ],
+      [
+        "LeBron James had 24 points and 12 rebounds in the victory.",
+        "雷霸龍・詹姆斯在這場勝利中拿下 24 分、12 籃板。",
+        "have + 數字 + points/rebounds 表示取得該項數據。"
+      ],
+      [
+        "His son Bronny entered the game late in the fourth quarter.",
+        "他的兒子布朗尼在第四節末段上場。",
+        "late in + 時間區段，表示該時段的末段。"
+      ],
+      [
+        "They became the first father and son to compete against each other in an NBA game.",
+        "兩人成為 NBA 首對在同一場比賽互為對手的父子。",
+        "the first + 名詞 + to + 動詞表示第一個做某事的人。"
+      ],
+      [
+        "Bronny finished with a personal season high of seven points.",
+        "布朗尼最終得到個人本季新高的七分。",
+        "finish with + 數字表示最終成績；season high 指本季最高值。"
+      ]
+    ],
+    "words": [
+      [
+        "opponent",
+        "/əˈpoʊnənt/",
+        "n.",
+        "對手",
+        "She congratulated her opponent."
+      ],
+      [
+        "rebound",
+        "/ˈriˌbaʊnd/",
+        "n.",
+        "籃板球",
+        "He grabbed ten rebounds."
+      ],
+      [
+        "quarter",
+        "/ˈkwɔrtɚ/",
+        "n.",
+        "一節（比賽）",
+        "The team led after the third quarter."
+      ],
+      [
+        "compete",
+        "/kəmˈpit/",
+        "v.",
+        "競爭；比賽",
+        "They compete against each other."
+      ],
+      [
+        "victory",
+        "/ˈvɪktəri/",
+        "n.",
+        "勝利",
+        "The fans celebrated the victory."
+      ],
+      [
+        "personal",
+        "/ˈpɝsənəl/",
+        "adj.",
+        "個人的",
+        "She achieved a personal best."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "published": "2026-12-25",
+    "title": "The Marlins share holiday gifts with Florida families",
+    "zh": "邁阿密馬林魚隊為佛州家庭送上佳節禮物",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "The Miami Marlins supported five families in South Florida during the holiday season.",
+        "邁阿密馬林魚隊在佳節期間協助南佛州五個家庭。",
+        "during + 名詞表示在某段時間之內。"
+      ],
+      [
+        "The team participated in an Adopt A Family program organized by Neighbors 4 Neighbors.",
+        "球隊參與 Neighbors 4 Neighbors 籌辦的家庭援助計畫。",
+        "participate in 表示參與；organized by 是過去分詞片語。"
+      ],
+      [
+        "Manager Clayton McCullough visited a family in Pompano Beach with his wife.",
+        "總教練克雷頓・麥卡洛與妻子拜訪龐帕諾海灘的一個家庭。",
+        "with + 人 表示與某人一同做某事。"
+      ],
+      [
+        "Club employees and the team's mascot brought presents to four other households.",
+        "球隊員工和吉祥物將禮物送給另外四戶家庭。",
+        "bring + 物品 + to + 對象，表示把物品帶給對方。"
+      ],
+      [
+        "The program works with more than 40 local nonprofit organizations.",
+        "該計畫與超過 40 個當地非營利組織合作。",
+        "work with 表示與某人或組織合作；more than 表示超過。"
+      ]
+    ],
+    "words": [
+      [
+        "participate",
+        "/pɑrˈtɪsəˌpeɪt/",
+        "v.",
+        "參與",
+        "Many employees participate in the event."
+      ],
+      [
+        "charity",
+        "/ˈtʃærəti/",
+        "n.",
+        "慈善組織；慈善事業",
+        "The charity supports local families."
+      ],
+      [
+        "mascot",
+        "/ˈmæˌskɑt/",
+        "n.",
+        "吉祥物",
+        "Children took photos with the mascot."
+      ],
+      [
+        "household",
+        "/ˈhaʊsˌhoʊld/",
+        "n.",
+        "家庭；家戶",
+        "Every household received a gift."
+      ],
+      [
+        "nonprofit",
+        "/ˌnɑnˈprɑfɪt/",
+        "adj.",
+        "非營利的",
+        "She volunteers for a nonprofit organization."
+      ],
+      [
+        "deliver",
+        "/dɪˈlɪvɚ/",
+        "v.",
+        "送達；交付",
+        "They deliver food to people in need."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "published": "2026-12-25",
+    "title": "Buffalo earns a late comeback win in Denver",
+    "zh": "水牛城比爾聖誕大戰末段逆轉丹佛野馬",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The Buffalo Bills beat the Denver Broncos 24-20 in a Christmas Day game.",
+        "水牛城比爾隊在聖誕節以 24 比 20 擊敗丹佛野馬隊。",
+        "beat + 對手 + 比分是描述比賽結果的常用句型。"
+      ],
+      [
+        "Denver's Pat Bryant caught ten passes for 131 yards and a touchdown.",
+        "丹佛的帕特・布萊恩特接球十次，共推進 131 碼並取得一次達陣。",
+        "for + 距離表示累計推進的距離。"
+      ],
+      [
+        "Josh Allen and DJ Moore connected on a 46-yard touchdown pass with 70 seconds left.",
+        "比賽剩下 70 秒時，喬許・艾倫和 DJ・摩爾完成一記 46 碼達陣傳球。",
+        "with + 時間 + left 表示還剩多少時間。"
+      ],
+      [
+        "Buffalo's defense recovered a late fumble to secure the victory.",
+        "水牛城防守組在比賽末段搶回掉球，確保勝利。",
+        "to + 原形動詞可表示目的或結果；secure 表示確保。"
+      ],
+      [
+        "The result improved the Bills' regular-season record to 13 wins and two losses.",
+        "這場勝利讓比爾隊的例行賽戰績提升至 13 勝 2 敗。",
+        "improve A to B 表示將 A 改善至 B。"
+      ]
+    ],
+    "words": [
+      [
+        "comeback",
+        "/ˈkʌmˌbæk/",
+        "n.",
+        "逆轉；東山再起",
+        "The team completed a dramatic comeback."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃˌdaʊn/",
+        "n.",
+        "達陣",
+        "He scored a touchdown in the final quarter."
+      ],
+      [
+        "defense",
+        "/dɪˈfɛns/",
+        "n.",
+        "防守；防守組",
+        "The defense stopped the opposing team."
+      ],
+      [
+        "fumble",
+        "/ˈfʌmbəl/",
+        "n.",
+        "掉球",
+        "They recovered a fumble near midfield."
+      ],
+      [
+        "secure",
+        "/sɪˈkjʊr/",
+        "v.",
+        "確保；取得",
+        "They secured a playoff spot."
+      ],
+      [
+        "record",
+        "/ˈrɛkɚd/",
+        "n.",
+        "戰績；紀錄",
+        "The club improved its record."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "published": "2026-12-26",
+    "title": "Jumanji breaks the Christmas opening-day record",
+    "zh": "《野蠻遊戲》新作改寫聖誕節首映日票房紀錄",
+    "source": "The Numbers",
+    "url": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Sony's Jumanji: Open World earned 25.85 million dollars in its first day at the North American box office.",
+        "索尼的《Jumanji: Open World》在北美上映首日獲得 2,585 萬美元票房。",
+        "earn + 金額表示賺得多少；box office 在此指電影票房。"
+      ],
+      [
+        "The total includes 5.6 million dollars from advance screenings on Christmas Eve.",
+        "這個總額包括平安夜提前放映收入的 560 萬美元。",
+        "include + 名詞表示包含；from 說明收入來源。"
+      ],
+      [
+        "It surpassed the Christmas opening-day record set by Sherlock Holmes in 2009.",
+        "它超越《福爾摩斯》於 2009 年創下的聖誕首映日紀錄。",
+        "set by + 人或事物是過去分詞片語，修飾 record。"
+      ],
+      [
+        "Sony estimated that the film would earn 50 million dollars over the weekend.",
+        "索尼估計這部電影週末票房將達 5,000 萬美元。",
+        "estimated that + 子句 表示估計；would 在過去敘述中表示未來預測。"
+      ],
+      [
+        "Avengers: Doomsday still led the Friday chart with 38.6 million dollars.",
+        "《Avengers: Doomsday》仍以 3,860 萬美元領先週五票房榜。",
+        "lead + 排行榜表示名列榜首；with + 金額交代成績。"
+      ]
+    ],
+    "words": [
+      [
+        "advance",
+        "/ədˈvæns/",
+        "adj.",
+        "預先的；提前的",
+        "Tickets for advance screenings sold quickly."
+      ],
+      [
+        "screening",
+        "/ˈskrinɪŋ/",
+        "n.",
+        "電影放映",
+        "We attended a special screening."
+      ],
+      [
+        "surpass",
+        "/sɚˈpæs/",
+        "v.",
+        "超越",
+        "The film surpassed its opening target."
+      ],
+      [
+        "estimate",
+        "/ˈɛstəˌmeɪt/",
+        "v.",
+        "估計",
+        "Analysts estimate the final cost."
+      ],
+      [
+        "box office",
+        "/ˈbɑks ˌɑfɪs/",
+        "n.",
+        "票房",
+        "The movie performed well at the box office."
+      ],
+      [
+        "release",
+        "/rɪˈlis/",
+        "n.",
+        "上映；發行",
+        "The release is scheduled for Friday."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "published": "2026-12-25",
+    "title": "Olivia Rodrigo earns her first UK Christmas album crown",
+    "zh": "奧莉維亞・羅德里戈首獲英國聖誕專輯榜冠軍",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/christmas-number-1-album-2026-olivia-rodrigo/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Olivia Rodrigo's third studio album reached the top of the UK Christmas albums chart in 2026.",
+        "奧莉維亞・羅德里戈的第三張錄音室專輯登上 2026 年英國聖誕專輯榜冠軍。",
+        "reach the top of + 排行榜表示登上榜首。"
+      ],
+      [
+        "The album, released in June, had the year's second-biggest debut week.",
+        "這張六月發行的專輯，創下當年第二大的首週成績。",
+        "released in June 是過去分詞片語，補充描述專輯。"
+      ],
+      [
+        "It has now spent four separate weeks at number one.",
+        "這張專輯至今累計四個非連續週數排名第一。",
+        "spend + 一段時間 + at + 位置，表示在該位置停留多久。"
+      ],
+      [
+        "Her debut album SOUR held the top position for five weeks, which remains her personal record.",
+        "她的首張專輯《SOUR》曾有五週排名第一，仍是她的個人紀錄。",
+        "which 引導非限定關係子句，補充說明前面的情況。"
+      ],
+      [
+        "Michael Bublé's Christmas album finished second on the holiday chart.",
+        "麥可・布雷的聖誕專輯在佳節榜單排名第二。",
+        "finish second 指最終排名第二；on the chart 表示在排行榜上。"
+      ]
+    ],
+    "words": [
+      [
+        "studio album",
+        "/ˈstudiˌoʊ ˈælbəm/",
+        "n.",
+        "錄音室專輯",
+        "The band recorded a new studio album."
+      ],
+      [
+        "debut",
+        "/deɪˈbju/",
+        "n.",
+        "首次發行；初登場",
+        "The singer made her debut in 2021."
+      ],
+      [
+        "separate",
+        "/ˈsɛpərət/",
+        "adj.",
+        "分開的；各別的",
+        "The song topped the chart on separate occasions."
+      ],
+      [
+        "position",
+        "/pəˈzɪʃən/",
+        "n.",
+        "排名；位置",
+        "The album climbed to the top position."
+      ],
+      [
+        "chart",
+        "/tʃɑrt/",
+        "n.",
+        "排行榜",
+        "The band entered the music chart."
+      ],
+      [
+        "holiday",
+        "/ˈhɑləˌdeɪ/",
+        "n.",
+        "假日；佳節",
+        "They released the album before the holiday."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-26",
     "published": "2026-12-22",
     "title": "Longtime friends meet as holiday rivals",
