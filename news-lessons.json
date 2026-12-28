@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-28",
+    "published": "2026-12-25",
+    "title": "The Knicks extend Karl-Anthony Towns' contract",
+    "zh": "尼克與卡爾・安東尼・唐斯續約四年",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "The New York Knicks announced a four-year contract extension for Karl-Anthony Towns on Saturday.",
+        "紐約尼克隊週六宣布與卡爾・安東尼・唐斯續約四年。",
+        "announce + 名詞 表示宣布某事；a four-year + 名詞中的 year 使用單數。"
+      ],
+      [
+        "The agreement is reportedly worth as much as 220 million dollars.",
+        "據報這份合約最高價值達 2.2 億美元。",
+        "reportedly 表示據報導；as much as 用於強調金額上限。"
+      ],
+      [
+        "Towns helped the club win its first championship in 53 years in the 2026 Finals.",
+        "唐斯協助球隊在 2026 年總冠軍賽贏得 53 年來首座冠軍。",
+        "help + 受詞 + 原形動詞，表示協助某人做某事。"
+      ],
+      [
+        "He has recorded a double-double in each of his first 29 appearances this season.",
+        "本季前 29 場出賽，他每場都繳出雙十成績。",
+        "each of + 複數名詞，表示其中每一個；現在完成式表示截至目前的成就。"
+      ],
+      [
+        "The new deal is set to keep him in New York through the 2030-31 season.",
+        "新合約預計讓他留在紐約直到 2030–31 球季結束。",
+        "be set to 表示預計；through + 時間包含該期間的終點。"
+      ]
+    ],
+    "words": [
+      [
+        "extension",
+        "/ɪkˈstɛnʃən/",
+        "n.",
+        "延長；續約",
+        "The player signed an extension."
+      ],
+      [
+        "agreement",
+        "/əˈɡrimənt/",
+        "n.",
+        "協議",
+        "Both sides reached an agreement."
+      ],
+      [
+        "reportedly",
+        "/rɪˈpɔrtɪdli/",
+        "adv.",
+        "據報導",
+        "The deal is reportedly complete."
+      ],
+      [
+        "championship",
+        "/ˈtʃæmpiənˌʃɪp/",
+        "n.",
+        "冠軍；錦標賽",
+        "The team celebrated its championship."
+      ],
+      [
+        "appearance",
+        "/əˈpɪrəns/",
+        "n.",
+        "出場；出賽",
+        "He made 29 appearances this season."
+      ],
+      [
+        "double-double",
+        "/ˈdʌbəl ˈdʌbəl/",
+        "n.",
+        "雙十（兩項數據達兩位數）",
+        "The center recorded a double-double."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "published": "2026-12-27",
+    "title": "Dustin Pedroia's Hall of Fame case gains momentum",
+    "zh": "達斯汀・佩卓亞的棒球名人堂資格受到關注",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "Former Boston second baseman Dustin Pedroia is on the Hall of Fame ballot for a third year.",
+        "前波士頓紅襪二壘手達斯汀・佩卓亞第三年列入名人堂候選名單。",
+        "for + 期間或次數說明持續的時間或年數。"
+      ],
+      [
+        "His share of votes rose from 11.9 percent in his first year to 20.7 percent in his second.",
+        "他的得票率從第一年的 11.9% 提升至第二年的 20.7%。",
+        "rise from A to B 表示從 A 上升至 B。"
+      ],
+      [
+        "Pedroia won the American League Rookie of the Year award in 2007 and the MVP award the following season.",
+        "佩卓亞在 2007 年獲得美聯新人王，隔年再獲最有價值球員獎。",
+        "the following + 時間名詞，表示接下來的時間。"
+      ],
+      [
+        "During his career, he helped the Red Sox capture World Series titles in 2007 and 2013.",
+        "生涯期間，他協助紅襪隊在 2007 年及 2013 年奪得世界大賽冠軍。",
+        "capture a title 意思是贏得冠軍；during + 名詞表示期間。"
+      ],
+      [
+        "He also earned four Gold Glove awards for his defensive skills.",
+        "他也憑優異的守備能力贏得四座金手套獎。",
+        "earn + 獎項表示獲得榮譽；for + 原因表明獲獎理由。"
+      ]
+    ],
+    "words": [
+      [
+        "ballot",
+        "/ˈbælət/",
+        "n.",
+        "選票；候選名單",
+        "Her name appeared on the ballot."
+      ],
+      [
+        "candidate",
+        "/ˈkændɪdət/",
+        "n.",
+        "候選人",
+        "He is a strong candidate for the award."
+      ],
+      [
+        "vote",
+        "/voʊt/",
+        "n.",
+        "選票；投票",
+        "The candidate received more votes this year."
+      ],
+      [
+        "rookie",
+        "/ˈrʊki/",
+        "n.",
+        "新秀",
+        "The rookie had an impressive season."
+      ],
+      [
+        "capture",
+        "/ˈkæptʃɚ/",
+        "v.",
+        "奪得；取得",
+        "The club captured the championship."
+      ],
+      [
+        "defensive",
+        "/dɪˈfɛnsɪv/",
+        "adj.",
+        "防守的；守備的",
+        "His defensive skills impressed the coach."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "published": "2026-12-27",
+    "title": "Denver clinches a third consecutive playoff berth",
+    "zh": "丹佛野馬連續第三年取得季後賽資格",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The Denver Broncos secured a playoff spot on Sunday after New England lost to the New York Jets.",
+        "紐英倫愛國者隊週日敗給紐約噴射機隊後，丹佛野馬隊確定晉級季後賽。",
+        "secure a spot 表示取得席位；after 引導時間副詞子句。"
+      ],
+      [
+        "It marks Denver's third consecutive season reaching the postseason.",
+        "這代表丹佛連續第三個球季晉級季後賽。",
+        "mark + 名詞 表示標誌某個里程碑；consecutive 表示連續。"
+      ],
+      [
+        "The Broncos had an 11-4 record at the time of the announcement.",
+        "消息公布當時，野馬隊的戰績為 11 勝 4 敗。",
+        "at the time of + 名詞，表示某件事發生的當下。"
+      ],
+      [
+        "Although they had lost to Buffalo on Christmas Day, they were still in first place in the AFC West.",
+        "儘管聖誕節輸給水牛城比爾隊，他們仍居美聯西區榜首。",
+        "although 引導讓步子句；had lost 表示更早發生的過去事件。"
+      ],
+      [
+        "Their final two regular-season games are against the Patriots and the Los Angeles Chargers.",
+        "他們例行賽最後兩場將分別對戰愛國者隊與洛杉磯電光隊。",
+        "be against + 球隊表示對戰某支球隊；regular-season 為複合形容詞。"
+      ]
+    ],
+    "words": [
+      [
+        "clinch",
+        "/klɪntʃ/",
+        "v.",
+        "確保；取得（資格）",
+        "The club clinched a playoff berth."
+      ],
+      [
+        "berth",
+        "/bɝθ/",
+        "n.",
+        "席位；資格",
+        "A victory would secure a postseason berth."
+      ],
+      [
+        "consecutive",
+        "/kənˈsɛkjətɪv/",
+        "adj.",
+        "連續的",
+        "They won three consecutive games."
+      ],
+      [
+        "announcement",
+        "/əˈnaʊnsmənt/",
+        "n.",
+        "公告",
+        "The team made an announcement."
+      ],
+      [
+        "although",
+        "/ɔlˈðoʊ/",
+        "conj.",
+        "雖然；儘管",
+        "Although it rained, the game continued."
+      ],
+      [
+        "division",
+        "/dɪˈvɪʒən/",
+        "n.",
+        "分區",
+        "The team still leads its division."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "published": "2026-12-24",
+    "title": "Curry Barker reveals his next feature film",
+    "zh": "導演柯瑞・巴克公開下一部電影預告",
+    "source": "Variety",
+    "url": "https://au.variety.com/2026/film/global/anything-but-ghosts-trailer-curry-barker-obsession-director-44001/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Filmmaker Curry Barker has released a trailer for his upcoming comedy-horror movie Anything but Ghosts.",
+        "電影工作者柯瑞・巴克公開了即將上映的恐怖喜劇《Anything but Ghosts》預告片。",
+        "release a trailer 表示公開預告片；upcoming 修飾即將推出的事物。"
+      ],
+      [
+        "It is his second feature-length film as a director.",
+        "這是他擔任導演的第二部長片。",
+        "as + 職業或角色，表示以某種身分。"
+      ],
+      [
+        "Barker wrote the film with Cooper Tomlinson, and both appear in its cast.",
+        "巴克與庫柏・湯姆林森共同編寫電影劇本，兩人也都參與演出。",
+        "write A with B 表示與某人共同撰寫；both 指兩人皆是。"
+      ],
+      [
+        "David Harbour, Bryce Dallas Howard and Aaron Paul are among the other actors.",
+        "大衛・哈伯、布萊絲・達拉斯・霍華與亞倫・保爾也在其他演員之列。",
+        "among + 複數群體，表示在該群體之中。"
+      ],
+      [
+        "Focus Features plans to bring the film to theaters on May 7, 2027.",
+        "焦點影業計畫於 2027 年 5 月 7 日將該電影推上院線。",
+        "plan to + 原形動詞表示計畫做某事；on + 完整日期。"
+      ]
+    ],
+    "words": [
+      [
+        "filmmaker",
+        "/ˈfɪlmˌmeɪkɚ/",
+        "n.",
+        "電影工作者；電影製作者",
+        "The filmmaker discussed her new project."
+      ],
+      [
+        "trailer",
+        "/ˈtreɪlɚ/",
+        "n.",
+        "預告片",
+        "The studio released the trailer."
+      ],
+      [
+        "upcoming",
+        "/ˈʌpˌkʌmɪŋ/",
+        "adj.",
+        "即將到來的",
+        "Fans are excited about the upcoming movie."
+      ],
+      [
+        "feature-length",
+        "/ˈfitʃɚ ˌlɛŋθ/",
+        "adj.",
+        "長片長度的",
+        "It is his first feature-length film."
+      ],
+      [
+        "cast",
+        "/kæst/",
+        "n.",
+        "演員陣容",
+        "The cast includes several famous actors."
+      ],
+      [
+        "director",
+        "/dəˈrɛktɚ/",
+        "n.",
+        "導演",
+        "The director worked closely with the actors."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "published": "2026-12-27",
+    "title": "A year of musical records and comebacks in Britain",
+    "zh": "英國音樂界 2026 年回顧：紀錄與回歸",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/2026-music-moments/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Official Charts reviewed several major achievements in the British music industry in 2026.",
+        "Official Charts 回顧 2026 年英國音樂界的多項重要成就。",
+        "review + 名詞表示回顧或檢視；achievement 表示成就。"
+      ],
+      [
+        "Robbie Williams earned his sixteenth UK number-one solo album in January.",
+        "羅比・威廉斯在一月獲得他的第十六張英國冠軍個人專輯。",
+        "序數詞 sixteenth 表示第十六；solo album 指個人專輯。"
+      ],
+      [
+        "Harry Styles performed twelve shows at Wembley Stadium in a single year, setting a venue record.",
+        "哈利・史泰爾斯一年內在溫布利球場演出十二場，創下該場地紀錄。",
+        "setting ... 是現在分詞片語，補充說明前句的結果。"
+      ],
+      [
+        "BTS reunited after completing their military service and achieved another British number-one album.",
+        "BTS 完成兵役後重聚，再次獲得英國專輯榜冠軍。",
+        "after + 動名詞表示在做完某事之後；reunite 表示重聚。"
+      ],
+      [
+        "RAYE's album reached number one in March and won the Mercury Prize in October.",
+        "RAYE 的專輯在三月登上榜首，十月獲得水星音樂獎。",
+        "reach number one 表示登上第一名；win a prize 表示獲獎。"
+      ]
+    ],
+    "words": [
+      [
+        "achievement",
+        "/əˈtʃivmənt/",
+        "n.",
+        "成就",
+        "The award recognizes a major achievement."
+      ],
+      [
+        "solo",
+        "/ˈsoʊloʊ/",
+        "adj.",
+        "個人的；獨奏的",
+        "She released her first solo album."
+      ],
+      [
+        "venue",
+        "/ˈvɛnju/",
+        "n.",
+        "場地",
+        "The stadium is a popular concert venue."
+      ],
+      [
+        "reunite",
+        "/ˌriˌjuˈnaɪt/",
+        "v.",
+        "重聚",
+        "The band plans to reunite next year."
+      ],
+      [
+        "military service",
+        "/ˈmɪləˌtɛri ˈsɝvɪs/",
+        "n.",
+        "兵役",
+        "He completed his military service."
+      ],
+      [
+        "prize",
+        "/praɪz/",
+        "n.",
+        "獎項",
+        "The artist won a prestigious prize."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-27",
     "published": "2026-12-26",
     "title": "LeBron and Bronny make history as opponents",
