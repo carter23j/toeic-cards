@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-29",
+    "published": "2026-12-27",
+    "title": "Flagg sets another NBA age record against Phoenix",
+    "zh": "弗拉格對太陽再創 NBA 最年輕紀錄",
+    "category": "NBA",
+    "source": "NBA.com",
+    "publisher": "nba",
+    "url": "https://www.nba.com/news/cooper-flagg-40-points-15-assists",
+    "sentences": [
+      [
+        "Dallas defeated Phoenix by eight points on Saturday, winning 117–109.",
+        "達拉斯獨行俠隊週六以117比109、八分之差擊敗鳳凰城太陽隊。",
+        "defeat + 對手 + by + 分差 表示以多少分擊敗對手。"
+      ],
+      [
+        "At just 20 years and five days old, Cooper Flagg contributed 41 points and 15 assists.",
+        "年僅20歲又5天的庫珀・弗拉格貢獻41分及15次助攻。",
+        "at + 年齡 表示在某個年齡；contribute 表示貢獻。"
+      ],
+      [
+        "No younger NBA player had previously reached both the 40-point and 15-assist marks in one contest.",
+        "此前從未有更年輕的NBA球員在單場比賽同時達到40分和15次助攻。",
+        "過去完成式 had reached 表示在這次紀錄之前的情況；both ... and ... 表示兩者皆是。"
+      ],
+      [
+        "He missed only one of his 16 free throws.",
+        "他16次罰球僅投失一次。",
+        "only one of + 複數名詞，表示其中僅一個。"
+      ],
+      [
+        "The result extended the Mavericks' winning streak to four games.",
+        "這場勝利使獨行俠的連勝場次延長至四場。",
+        "extend A to B 表示將A延長至B。"
+      ]
+    ],
+    "words": [
+      [
+        "defeat",
+        "/dɪˈfit/",
+        "v.",
+        "擊敗",
+        "The team defeated its rival."
+      ],
+      [
+        "contribute",
+        "/kənˈtrɪbjut/",
+        "v.",
+        "貢獻",
+        "Every player contributed to the victory."
+      ],
+      [
+        "assist",
+        "/əˈsɪst/",
+        "n.",
+        "助攻",
+        "He had ten assists."
+      ],
+      [
+        "previously",
+        "/ˈpriviəsli/",
+        "adv.",
+        "先前",
+        "She had previously held the record."
+      ],
+      [
+        "free throw",
+        "/ˈfri ˌθroʊ/",
+        "n.",
+        "罰球",
+        "He made both free throws."
+      ],
+      [
+        "winning streak",
+        "/ˈwɪnɪŋ strik/",
+        "n.",
+        "連勝",
+        "The winning streak reached four games."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "published": "2026-12-27",
+    "title": "Young baseball prospects make major strides",
+    "zh": "大聯盟農場潛力新秀取得顯著進步",
+    "category": "MLB",
+    "source": "MLB.com",
+    "publisher": "mlb",
+    "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
+    "sentences": [
+      [
+        "MLB Pipeline chose one rising prospect from each of the league's 30 organizations.",
+        "MLB Pipeline從聯盟30支球團各選出一位竄升的新秀。",
+        "each of + 複數名詞 表示每一個。"
+      ],
+      [
+        "Eight of the selected players already rank among the league's top 100 prospects.",
+        "入選球員中有八位已位列聯盟前100大新秀。",
+        "rank among + 群體 表示名列其中。"
+      ],
+      [
+        "Toronto pitcher Nolan Perry returned from surgery and struck out 117 batters in 2026.",
+        "多倫多投手諾蘭・佩里手術復出後，於2026年投出117次三振。",
+        "return from + 名詞 表示從某處或某種經歷中回歸；strike out 為三振。"
+      ],
+      [
+        "Baltimore left-hander Caden Hunter moved up twice during the season.",
+        "巴爾的摩左投卡登・杭特本季兩度升級至更高層級。",
+        "move up 表示晉升；twice 表示兩次。"
+      ],
+      [
+        "Detroit outfielder Brett Callahan played in the major leagues for the first time on August 16.",
+        "底特律外野手布雷特・卡拉漢於8月16日首度在大聯盟出賽。",
+        "for the first time 表示第一次；on + 日期。"
+      ]
+    ],
+    "words": [
+      [
+        "prospect",
+        "/ˈprɑspɛkt/",
+        "n.",
+        "潛力新秀",
+        "The club signed a young prospect."
+      ],
+      [
+        "organization",
+        "/ˌɔrɡənəˈzeɪʃən/",
+        "n.",
+        "組織；球團",
+        "He joined a new baseball organization."
+      ],
+      [
+        "rank",
+        "/ræŋk/",
+        "v.",
+        "排名",
+        "She ranks among the best."
+      ],
+      [
+        "surgery",
+        "/ˈsɝdʒəri/",
+        "n.",
+        "手術",
+        "The athlete recovered from surgery."
+      ],
+      [
+        "strikeout",
+        "/ˈstraɪkˌaʊt/",
+        "n.",
+        "三振",
+        "The pitcher recorded eight strikeouts."
+      ],
+      [
+        "outfielder",
+        "/ˈaʊtˌfildɚ/",
+        "n.",
+        "外野手",
+        "The outfielder caught the ball."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "published": "2026-12-27",
+    "title": "Pittsburgh plans to give Drew Allar his first starting opportunity",
+    "zh": "匹茲堡鋼人計畫讓德魯・艾拉首度先發",
+    "category": "NFL",
+    "source": "NFL.com",
+    "publisher": "nfl",
+    "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
+    "sentences": [
+      [
+        "Pittsburgh lost to Carolina by a score of 16–6 on Sunday.",
+        "匹茲堡鋼人隊週日以6比16敗給卡羅萊納黑豹隊。",
+        "lose to + 對手 表示輸給某隊；by a score of 表示比數。"
+      ],
+      [
+        "Quarterback Will Howard threw four interceptions before he was replaced.",
+        "四分衛威爾・霍華德在被換下場之前，傳球遭攔截四次。",
+        "before 引導時間子句；was replaced 為被動語態。"
+      ],
+      [
+        "Drew Allar completed six of seven passes for 62 yards after entering the game.",
+        "德魯・艾拉上場後七次傳球成功六次，共推進62碼。",
+        "after + 動名詞 表示做某事之後。"
+      ],
+      [
+        "Coach Mike McCarthy plans to start the rookie against Tennessee in Week 17.",
+        "教練麥克・麥卡錫計畫在第17週對田納西泰坦隊時讓這名新秀先發。",
+        "plan to + 原形動詞 表示計畫；start 在此意為安排球員先發。"
+      ],
+      [
+        "Allar would be the fourth different starting quarterback for the Steelers this season.",
+        "若如期先發，艾拉將成為鋼人隊本季第四位不同的先發四分衛。",
+        "would be 用於尚待實現的預期情況。"
+      ]
+    ],
+    "words": [
+      [
+        "quarterback",
+        "/ˈkwɔrtɚˌbæk/",
+        "n.",
+        "四分衛",
+        "The quarterback passed the ball."
+      ],
+      [
+        "interception",
+        "/ˌɪntɚˈsɛpʃən/",
+        "n.",
+        "攔截",
+        "The defense forced an interception."
+      ],
+      [
+        "replace",
+        "/rɪˈpleɪs/",
+        "v.",
+        "替換",
+        "The coach replaced the injured player."
+      ],
+      [
+        "complete",
+        "/kəmˈplit/",
+        "v.",
+        "完成",
+        "He completed six passes."
+      ],
+      [
+        "rookie",
+        "/ˈrʊki/",
+        "n.",
+        "新秀",
+        "The rookie earned a starting role."
+      ],
+      [
+        "starting lineup",
+        "/ˈstɑrtɪŋ ˈlaɪnˌʌp/",
+        "n.",
+        "先發陣容",
+        "He joined the starting lineup."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "published": "2026-12-27",
+    "title": "Holiday moviegoers give theaters a busy weekend",
+    "zh": "聖誕假期電影觀眾帶動戲院票房",
+    "category": "好萊塢",
+    "source": "The Numbers",
+    "publisher": "other",
+    "url": "https://www.the-numbers.com/news/262010830-Weekend-projections-Avengers-Doomsday-adds-118-million-Jumanji-Open-World-opens-to-56-million",
+    "sentences": [
+      [
+        "The Numbers estimated that the ten leading films would bring in about 267 million dollars over the holiday weekend.",
+        "The Numbers預估票房前十名電影在假期週末共帶來約2.67億美元收入。",
+        "estimate that + 子句 表示估計；bring in 表示帶來收入。"
+      ],
+      [
+        "That figure would be 56 percent higher than during the equivalent weekend in 2025.",
+        "這項數字將比2025年同期週末增加56%。",
+        "百分比 + higher than 表示比某基準高多少。"
+      ],
+      [
+        "The studio expected Dune: Part Three to earn 39.3 million dollars domestically.",
+        "片商預計《Dune: Part Three》在北美市場收入為3930萬美元。",
+        "expect + 受詞 + to + 動詞 表示預期某事發生。"
+      ],
+      [
+        "Werwulf was forecast to collect 20 million dollars in its opening weekend.",
+        "《Werwulf》首映週末票房預估達2000萬美元。",
+        "be forecast to 表示預估將會。"
+      ],
+      [
+        "After moving into wider release, The Debut was projected to make just over eight million dollars.",
+        "擴大上映規模後，《The Debut》預估收入略高於800萬美元。",
+        "after + 動名詞 表示時間先後；just over 表示略高於。"
+      ]
+    ],
+    "words": [
+      [
+        "moviegoer",
+        "/ˈmuviˌɡoʊɚ/",
+        "n.",
+        "電影觀眾",
+        "Moviegoers filled the theater."
+      ],
+      [
+        "estimate",
+        "/ˈɛstəˌmeɪt/",
+        "v.",
+        "估計",
+        "Analysts estimated the total revenue."
+      ],
+      [
+        "equivalent",
+        "/ɪˈkwɪvələnt/",
+        "adj.",
+        "相當的；對等的",
+        "Compare sales from the equivalent period."
+      ],
+      [
+        "domestically",
+        "/dəˈmɛstɪkli/",
+        "adv.",
+        "在國內；本土市場",
+        "The film earned more domestically."
+      ],
+      [
+        "forecast",
+        "/ˈfɔrˌkæst/",
+        "v.",
+        "預測",
+        "The studio forecast a strong opening."
+      ],
+      [
+        "wide release",
+        "/ˈwaɪd rɪˈlis/",
+        "n.",
+        "大規模院線上映",
+        "The movie entered wide release."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "published": "2026-12-25",
+    "title": "New singles shake up Britain's download rankings",
+    "zh": "英國單曲下載榜新歌帶來排名變動",
+    "category": "音樂",
+    "source": "Official Charts",
+    "publisher": "other",
+    "url": "https://www.officialcharts.com/charts/singles-downloads-chart/20261225/7000/",
+    "sentences": [
+      [
+        "The UK download chart for the week starting December 25 ranks songs according to digital purchases.",
+        "12月25日起該週的英國下載榜依照數位購買量對歌曲排名。",
+        "according to + 名詞 表示依據；starting 修飾 week。"
+      ],
+      [
+        "Staying Relevant and Florrie Bark entered the list at number one with Christmassy.",
+        "Staying Relevant與Florrie Bark憑藉《Christmassy》首次入榜即登上冠軍。",
+        "enter the list at + 名次 表示以某名次入榜；with 表示憑藉。"
+      ],
+      [
+        "Crewkerne Gazette's previous chart leader slipped to second place.",
+        "Crewkerne Gazette先前的冠軍歌曲下滑至第二名。",
+        "slip to + 排名 表示滑落至某名次。"
+      ],
+      [
+        "Sven T made a new entry at number three with A Little Cat A Lot of Love.",
+        "Sven T以《A Little Cat A Lot of Love》新進榜並排名第三。",
+        "make a new entry 表示新進榜。"
+      ],
+      [
+        "Babydoll by Jamie Miller remained in the top five after 20 weeks on the download chart.",
+        "Jamie Miller的《Babydoll》在下載榜停留20週後仍維持前五名。",
+        "remain in + 範圍 表示仍維持在該範圍內。"
+      ]
+    ],
+    "words": [
+      [
+        "download",
+        "/ˈdaʊnˌloʊd/",
+        "n.",
+        "下載",
+        "The song had thousands of downloads."
+      ],
+      [
+        "ranking",
+        "/ˈræŋkɪŋ/",
+        "n.",
+        "排名",
+        "The chart shows the weekly rankings."
+      ],
+      [
+        "digital",
+        "/ˈdɪdʒətəl/",
+        "adj.",
+        "數位的",
+        "Digital purchases increased."
+      ],
+      [
+        "purchase",
+        "/ˈpɝtʃəs/",
+        "n.",
+        "購買",
+        "Each purchase counts toward the total."
+      ],
+      [
+        "slip",
+        "/slɪp/",
+        "v.",
+        "下滑",
+        "The album slipped to second place."
+      ],
+      [
+        "remain",
+        "/rɪˈmeɪn/",
+        "v.",
+        "維持；仍然",
+        "The song remains popular."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-28",
     "published": "2026-12-25",
     "title": "The Knicks extend Karl-Anthony Towns' contract",
