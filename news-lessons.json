@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-30",
+    "published": "2026-12-28",
+    "title": "Austin Reaves carries the Lakers to victory",
+    "zh": "奧斯汀・里夫斯領湖人重返勝軌",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/starting-5-december-28-2026",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Los Angeles beat Memphis 110–98 on Sunday, ending a two-game losing streak.",
+        "洛杉磯湖人隊週日以110比98擊敗曼菲斯灰熊隊，終止兩連敗。",
+        "現在分詞 ending 補充說明前句結果。"
+      ],
+      [
+        "With Luka Dončić sidelined, Austin Reaves took on a bigger offensive role.",
+        "盧卡・唐西奇缺陣之下，奧斯汀・里夫斯承擔更大的進攻責任。",
+        "with + 受詞 + 過去分詞 表示伴隨狀況；take on 表示承擔。"
+      ],
+      [
+        "Reaves scored 40 points and provided nine assists.",
+        "里夫斯攻下40分並送出9次助攻。",
+        "and 連接兩個並列動詞 scored 與 provided。"
+      ],
+      [
+        "He accounted for 17 of the Lakers' 36 points in the third quarter.",
+        "他在第三節貢獻湖人36分中的17分。",
+        "account for 表示占某個數量或比例。"
+      ],
+      [
+        "Following the victory, Los Angeles stood second in the Western Conference with a 24–8 record.",
+        "獲勝後，湖人以24勝8敗居西區第二。",
+        "following + 名詞 等於 after；stand second 表示名列第二。"
+      ]
+    ],
+    "words": [
+      [
+        "sidelined",
+        "/ˈsaɪdˌlaɪnd/",
+        "adj.",
+        "缺陣的",
+        "The guard is sidelined with an injury."
+      ],
+      [
+        "offensive",
+        "/əˈfɛnsɪv/",
+        "adj.",
+        "進攻的",
+        "The team changed its offensive strategy."
+      ],
+      [
+        "role",
+        "/roʊl/",
+        "n.",
+        "角色；責任",
+        "She took on a larger role."
+      ],
+      [
+        "account for",
+        "/əˈkaʊnt fɔr/",
+        "phr. v.",
+        "占；構成",
+        "Sales account for half of the revenue."
+      ],
+      [
+        "quarter",
+        "/ˈkwɔrtɚ/",
+        "n.",
+        "一節；四分之一",
+        "They scored 30 points in the last quarter."
+      ],
+      [
+        "record",
+        "/ˈrɛkɚd/",
+        "n.",
+        "戰績；紀錄",
+        "The team has an impressive record."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "published": "2026-12-28",
+    "title": "A 43-run game stands out in the Minor League season",
+    "zh": "單場43分大戰成為2026小聯盟亮點",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/12-top-moments-from-2026-milb-season",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB.com highlighted an unusual 43-run contest in its year-end review of Minor League Baseball.",
+        "MLB.com在小聯盟棒球年終回顧中特別提到這場罕見的43分大戰。",
+        "highlight + 名詞 表示特別指出；year-end 為複合形容詞。"
+      ],
+      [
+        "On July 8, the Ontario Tower Buzzers built a sixteen-run lead without allowing a run.",
+        "7月8日，安大略塔蜂隊取得16分領先且未讓對手得分。",
+        "without + 動名詞 表示沒有做某事。"
+      ],
+      [
+        "Chieng-Hsien Ko drove in two runs with a home run during the first inning.",
+        "柯敬賢在第一局擊出兩分全壘打。",
+        "drive in 表示打進分數；during + 期間。"
+      ],
+      [
+        "Ko also hit a triple with the bases loaded in that same inning.",
+        "柯敬賢同一局還在滿壘時擊出三壘安打。",
+        "with the bases loaded 為滿壘時；same 強調同一個。"
+      ],
+      [
+        "Despite a strong comeback by the Inland Empire 66ers, Ontario held on for a 22–21 victory.",
+        "儘管內陸帝國66人隊強勢反攻，安大略仍守住22比21勝利。",
+        "despite + 名詞 表示儘管；hold on 表示堅持、守住優勢。"
+      ]
+    ],
+    "words": [
+      [
+        "contest",
+        "/ˈkɑntɛst/",
+        "n.",
+        "比賽；競賽",
+        "The contest ended in a narrow win."
+      ],
+      [
+        "run",
+        "/rʌn/",
+        "n.",
+        "得分（棒球）",
+        "They scored three runs."
+      ],
+      [
+        "inning",
+        "/ˈɪnɪŋ/",
+        "n.",
+        "局（棒球）",
+        "The first inning lasted 30 minutes."
+      ],
+      [
+        "triple",
+        "/ˈtrɪpəl/",
+        "n.",
+        "三壘安打",
+        "He hit a triple to right field."
+      ],
+      [
+        "bases loaded",
+        "/ˈbeɪsɪz ˈloʊdɪd/",
+        "phr.",
+        "滿壘",
+        "The batter came up with the bases loaded."
+      ],
+      [
+        "comeback",
+        "/ˈkʌmˌbæk/",
+        "n.",
+        "反攻；逆轉",
+        "The team launched a late comeback."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "published": "2026-12-28",
+    "title": "Detroit moves closer to another division title",
+    "zh": "底特律雄獅朝分區冠軍再邁一步",
+    "source": "NFL.com",
+    "url": "https://fantasy-www.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The Lions improved their record to 12–3 by beating the Giants 17–10 on Monday.",
+        "雄獅隊週一以17比10擊敗巨人隊，戰績提升至12勝3敗。",
+        "by + 動名詞 說明達成結果的方式。"
+      ],
+      [
+        "Running back Jahmyr Gibbs gained 104 yards from scrimmage and scored both Detroit touchdowns.",
+        "跑衛賈米爾・吉布斯合計推進104碼，包辦底特律兩次達陣。",
+        "both + 複數名詞 表示兩者皆是。"
+      ],
+      [
+        "New York narrowed the deficit to four points before Detroit added a late field goal.",
+        "紐約一度將落後縮小至4分，之後底特律踢進一記末段射門得分。",
+        "narrow the deficit to + 數字 表示將差距縮小至某數字。"
+      ],
+      [
+        "The Lions' next game will determine which team wins the NFC North.",
+        "雄獅下一場比賽將決定哪支球隊拿下國聯北區冠軍。",
+        "determine + 疑問詞子句 表示決定某件事。"
+      ],
+      [
+        "Chicago also has 12 wins, so beating the Bears would secure the division for Detroit.",
+        "芝加哥熊隊也有12勝，因此若雄獅擊敗熊隊便可確定分區冠軍。",
+        "動名詞 beating 作主詞；would 表示條件情況的結果。"
+      ]
+    ],
+    "words": [
+      [
+        "running back",
+        "/ˈrʌnɪŋ ˌbæk/",
+        "n.",
+        "跑衛",
+        "The running back broke away for a long gain."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃˌdaʊn/",
+        "n.",
+        "達陣",
+        "The team scored a touchdown."
+      ],
+      [
+        "deficit",
+        "/ˈdɛfəsɪt/",
+        "n.",
+        "落後差距；赤字",
+        "They overcame a ten-point deficit."
+      ],
+      [
+        "field goal",
+        "/ˈfild ˌɡoʊl/",
+        "n.",
+        "射門得分",
+        "The kicker made a field goal."
+      ],
+      [
+        "determine",
+        "/dɪˈtɝmɪn/",
+        "v.",
+        "決定",
+        "The final game will determine the winner."
+      ],
+      [
+        "secure",
+        "/sɪˈkjʊr/",
+        "v.",
+        "確保；取得",
+        "A win can secure the title."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "published": "2026-12-28",
+    "title": "Disney films pass six billion dollars in annual ticket sales",
+    "zh": "迪士尼年度全球電影票房突破60億美元",
+    "source": "The Walt Disney Company",
+    "url": "https://thewaltdisneycompany.com/news/studios-6-billion-worldwide-box-office/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Disney announced that its films had generated more than six billion dollars in worldwide ticket sales during 2026.",
+        "迪士尼宣布旗下電影於2026年全球票房收入已超過60億美元。",
+        "announce that + 子句；過去完成式 had generated 表示宣布前已達成。"
+      ],
+      [
+        "No other studio had reached that threshold earlier in the year.",
+        "當年稍早沒有其他電影公司達到這個門檻。",
+        "threshold 指門檻；過去完成式說明先前情況。"
+      ],
+      [
+        "Pixar's Toy Story 5 contributed over one billion dollars to the worldwide box office.",
+        "皮克斯《玩具總動員5》全球票房貢獻超過10億美元。",
+        "contribute A to B 表示為B貢獻A。"
+      ],
+      [
+        "The sequel to The Devil Wears Prada brought in more than twice the original film's total global earnings.",
+        "《穿著Prada的惡魔》續集全球總票房超過原作的兩倍。",
+        "more than twice + 名詞 表示超過兩倍。"
+      ],
+      [
+        "Disney said it had led the global studio rankings in ten of the previous eleven years.",
+        "迪士尼表示過去11年中有10年居全球電影公司排名首位。",
+        "ten of the previous eleven years 表示過去11年中的10年。"
+      ]
+    ],
+    "words": [
+      [
+        "generate",
+        "/ˈdʒɛnəˌreɪt/",
+        "v.",
+        "產生；創造收入",
+        "The project generated substantial revenue."
+      ],
+      [
+        "threshold",
+        "/ˈθrɛʃˌhoʊld/",
+        "n.",
+        "門檻",
+        "Sales passed the threshold."
+      ],
+      [
+        "worldwide",
+        "/ˈwɝldˌwaɪd/",
+        "adj.",
+        "全球的",
+        "The movie was a worldwide success."
+      ],
+      [
+        "box office",
+        "/ˈbɑks ˌɔfɪs/",
+        "n.",
+        "電影票房",
+        "The film performed well at the box office."
+      ],
+      [
+        "sequel",
+        "/ˈsikwəl/",
+        "n.",
+        "續集",
+        "The studio announced a sequel."
+      ],
+      [
+        "earnings",
+        "/ˈɝnɪŋz/",
+        "n.",
+        "收入；收益",
+        "Total earnings rose last year."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "published": "2026-12-24",
+    "title": "Seven songs compete for a 2027 rock songwriting Grammy",
+    "zh": "七首作品角逐2027葛萊美最佳搖滾歌曲",
+    "source": "Recording Academy",
+    "url": "https://www.grammy.com/news/2027-grammys-nominations-best-rock-song-nominees/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Seven songs are nominated for the 2027 Grammy Award for Best Rock Song.",
+        "七首歌曲入圍2027年葛萊美最佳搖滾歌曲獎。",
+        "be nominated for 表示獲得某獎項提名。"
+      ],
+      [
+        "The prize recognizes the writers of the music rather than just the performers.",
+        "這個獎項表彰音樂創作者，而不僅是演出者。",
+        "rather than 表示而非；recognize 指肯定成就。"
+      ],
+      [
+        "Mick Jagger and Keith Richards have each received their fourth nomination in this particular category.",
+        "米克・傑格及基斯・理查茲分別第四次獲得此獎項提名。",
+        "each 放在助動詞之後表示各自；particular 強調特定。"
+      ],
+      [
+        "Phoebe Bridgers released the nominated song Lost Boys in June as the first single from a new solo album.",
+        "菲比・布里杰斯於六月推出入圍歌曲《Lost Boys》，作為新個人專輯的首支單曲。",
+        "as + 名詞 表示以某種身分或用途。"
+      ],
+      [
+        "Four nominated tracks are also competing for the Best Rock Performance award.",
+        "其中四首入圍歌曲也同時角逐最佳搖滾表演獎。",
+        "compete for + 獎項 表示競逐某獎項。"
+      ]
+    ],
+    "words": [
+      [
+        "nominate",
+        "/ˈnɑməˌneɪt/",
+        "v.",
+        "提名",
+        "The committee nominated five artists."
+      ],
+      [
+        "songwriter",
+        "/ˈsɔŋˌraɪtɚ/",
+        "n.",
+        "歌曲創作者",
+        "The songwriter won an award."
+      ],
+      [
+        "performer",
+        "/pɚˈfɔrmɚ/",
+        "n.",
+        "表演者",
+        "The performers rehearsed together."
+      ],
+      [
+        "particular",
+        "/pɚˈtɪkjəlɚ/",
+        "adj.",
+        "特定的",
+        "This particular category is new."
+      ],
+      [
+        "single",
+        "/ˈsɪŋɡəl/",
+        "n.",
+        "單曲",
+        "She released a new single."
+      ],
+      [
+        "compete",
+        "/kəmˈpit/",
+        "v.",
+        "競爭；角逐",
+        "The artists compete for a prize."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-29",
     "published": "2026-12-27",
     "title": "Flagg sets another NBA age record against Phoenix",
