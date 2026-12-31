@@ -1,5 +1,410 @@
 [
   {
+    "date": "2026-12-31",
+    "published": "2026-12-29",
+    "title": "Wembanyama tops the first round of All-Star fan voting",
+    "zh": "溫班亞馬領先NBA明星賽首輪球迷投票",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Victor Wembanyama received more than 1.25 million votes in the first All-Star fan count.",
+        "維克多・溫班亞馬在明星賽首輪球迷投票統計中獲得超過125萬票。",
+        "more than + 數字 表示超過；receive votes 表示獲得選票。"
+      ],
+      [
+        "Giannis Antetokounmpo finished the initial count at the top of the Eastern Conference.",
+        "揚尼斯・安戴托昆波在東區首輪統計中居首位。",
+        "at the top of + 範圍 表示位居榜首。"
+      ],
+      [
+        "Fan ballots carry half the weight in selecting the starting players.",
+        "選擇先發球員時，球迷投票占一半權重。",
+        "carry weight 表示具有影響力；in + 動名詞 說明範圍。"
+      ],
+      [
+        "The votes of current players and media representatives contribute equally to the remaining half.",
+        "現役球員與媒體代表的投票各占剩餘一半中的相同比重。",
+        "equally 為副詞，表示同等地；remaining 表示剩餘的。"
+      ],
+      [
+        "The 2027 All-Star Game is scheduled for February 21 in Phoenix.",
+        "2027年明星賽預定2月21日在鳳凰城舉行。",
+        "be scheduled for + 日期 表示預定時間。"
+      ]
+    ],
+    "words": [
+      [
+        "ballot",
+        "/ˈbælət/",
+        "n.",
+        "選票",
+        "Fans can cast a ballot each day."
+      ],
+      [
+        "initial",
+        "/ɪˈnɪʃəl/",
+        "adj.",
+        "最初的",
+        "The initial results were announced."
+      ],
+      [
+        "weight",
+        "/weɪt/",
+        "n.",
+        "權重；重量",
+        "Each vote carries equal weight."
+      ],
+      [
+        "representative",
+        "/ˌrɛprɪˈzɛntətɪv/",
+        "n.",
+        "代表",
+        "Media representatives attended the event."
+      ],
+      [
+        "equally",
+        "/ˈikwəli/",
+        "adv.",
+        "同等地",
+        "The prize was divided equally."
+      ],
+      [
+        "schedule",
+        "/ˈskɛdʒul/",
+        "v.",
+        "排定；安排",
+        "The organizers scheduled the game for Sunday."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "published": "2026-12-29",
+    "title": "Experienced baseball coaches share career lessons",
+    "zh": "資深棒球教練分享職涯經驗",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "The Major League Baseball Players Alumni Association held a career development event in November.",
+        "大聯盟球員校友協會於11月舉辦職涯發展活動。",
+        "hold an event 表示舉辦活動；held 為 hold 的過去式。"
+      ],
+      [
+        "Current and recently retired players had an opportunity to learn about careers beyond playing baseball.",
+        "現役及近期退休球員有機會了解球員生涯以外的職業選擇。",
+        "have an opportunity to + 動詞 表示有機會做某事；beyond 表示超出。"
+      ],
+      [
+        "Former manager Manny Acta encouraged participants to embrace the use of data in baseball.",
+        "前總教練曼尼・阿克塔鼓勵參與者接受棒球數據的運用。",
+        "encourage + 受詞 + to + 動詞，表示鼓勵某人做某事。"
+      ],
+      [
+        "Joe Espada managed Houston from 2024 through 2026 and won two division titles.",
+        "喬・艾斯帕達在2024至2026年間執教休士頓，並贏得兩座分區冠軍。",
+        "from A through B 表示從A到B（包含終點）。"
+      ],
+      [
+        "Jeff Banister emphasized the importance of listening and adapting when pursuing a coaching career.",
+        "傑夫・班尼斯特強調追求教練職涯時，傾聽與適應的重要性。",
+        "emphasize the importance of + 名詞或動名詞 表示強調重要性。"
+      ]
+    ],
+    "words": [
+      [
+        "alumni",
+        "/əˈlʌmnaɪ/",
+        "n. pl.",
+        "校友；前成員",
+        "The alumni organized a meeting."
+      ],
+      [
+        "retired",
+        "/rɪˈtaɪɚd/",
+        "adj.",
+        "退休的",
+        "The retired player became a coach."
+      ],
+      [
+        "embrace",
+        "/ɪmˈbreɪs/",
+        "v.",
+        "接受；擁抱",
+        "The team embraced new technology."
+      ],
+      [
+        "participant",
+        "/pɑrˈtɪsəpənt/",
+        "n.",
+        "參與者",
+        "Each participant shared an idea."
+      ],
+      [
+        "emphasize",
+        "/ˈɛmfəˌsaɪz/",
+        "v.",
+        "強調",
+        "The coach emphasized teamwork."
+      ],
+      [
+        "adapt",
+        "/əˈdæpt/",
+        "v.",
+        "適應；調整",
+        "Good leaders adapt to change."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "published": "2026-12-30",
+    "title": "Two NFL receivers earn weekly offensive awards",
+    "zh": "兩名NFL外接手獲單週最佳進攻球員",
+    "source": "NFL.com",
+    "url": "https://fantasy-www.nfl.com/news/players-of-the-week-2026-week-16-garrett-wilson-jaxon-smith-njigba",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The NFL named Garrett Wilson and Jaxon Smith-Njigba its top offensive players for Week 16.",
+        "NFL將加勒特・威爾森與傑克森・史密斯恩吉格巴選為第16週最佳進攻球員。",
+        "name + 受詞 + 補語 表示任命或選為。"
+      ],
+      [
+        "Wilson caught seven passes for 126 yards in the Jets' 34–0 win over New England.",
+        "威爾森在噴射機34比0擊敗紐英倫的比賽中，接球7次共126碼。",
+        "catch passes for + 碼數 表示接球累計推進距離。"
+      ],
+      [
+        "The performance brought him his second career AFC weekly award.",
+        "這場表現讓他獲得生涯第二次美聯單週獎項。",
+        "bring + 人 + 事物 表示為某人帶來某物。"
+      ],
+      [
+        "Smith-Njigba recorded nine catches, 121 receiving yards and a touchdown against the Rams.",
+        "史密斯恩吉格巴對戰公羊隊時繳出9次接球、121碼和一次達陣。",
+        "record + 名詞 表示繳出或取得數據。"
+      ],
+      [
+        "He became the first NFL player to reach ten games with at least 100 receiving yards and a receiving touchdown in one season.",
+        "他成為NFL首位單季有10場比賽同時達到至少100碼接球及一次接球達陣的球員。",
+        "the first + 人 + to + 動詞 表示第一個完成某事的人；at least 表示至少。"
+      ]
+    ],
+    "words": [
+      [
+        "receiver",
+        "/rɪˈsivɚ/",
+        "n.",
+        "接球員；接收器",
+        "The receiver caught the long pass."
+      ],
+      [
+        "weekly",
+        "/ˈwikli/",
+        "adj.",
+        "每週的",
+        "She received a weekly award."
+      ],
+      [
+        "performance",
+        "/pɚˈfɔrməns/",
+        "n.",
+        "表現",
+        "The coach praised his performance."
+      ],
+      [
+        "receiving yards",
+        "/rɪˈsivɪŋ jɑrdz/",
+        "n.",
+        "接球推進碼數",
+        "He gained 100 receiving yards."
+      ],
+      [
+        "career",
+        "/kəˈrɪr/",
+        "n.",
+        "職業生涯",
+        "It was the best game of his career."
+      ],
+      [
+        "at least",
+        "/æt ˈlist/",
+        "phr.",
+        "至少",
+        "We need at least five players."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "published": "2026-12-30",
+    "title": "Hollywood's 2027 release calendar takes shape",
+    "zh": "好萊塢2027年電影上映時程逐漸成形",
+    "source": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/what-to-watch/2027-movie-release-dates-schedule/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "TheWrap has compiled a list of films expected to arrive in theaters throughout 2027.",
+        "TheWrap整理出預計於2027年陸續在院線推出的電影清單。",
+        "expected to + 動詞 是過去分詞片語，修飾 films；throughout 表示整個期間。"
+      ],
+      [
+        "Star Wars: Starfighter is currently slated for a May 28 release.",
+        "《Star Wars: Starfighter》目前預定5月28日上映。",
+        "be slated for + 日期或計畫 表示預定。"
+      ],
+      [
+        "The calendar places Spider-Man: Beyond the Spider-Verse on June 18.",
+        "時程表將《Spider-Man: Beyond the Spider-Verse》的上映日列於6月18日。",
+        "place A on + 日期 表示將A安排於某日。"
+      ],
+      [
+        "James Gunn's Man of Tomorrow is expected to open on July 9.",
+        "詹姆斯・岡恩執導的《Man of Tomorrow》預定於7月9日上映。",
+        "be expected to + 動詞 表示預期；open 在電影語境中表示上映。"
+      ],
+      [
+        "Frozen III is planned for November 24, ahead of the December release of Avengers: Secret Wars.",
+        "《冰雪奇緣3》預定11月24日上映，早於12月推出的《Avengers: Secret Wars》。",
+        "ahead of + 名詞 表示早於某時間或事件。"
+      ]
+    ],
+    "words": [
+      [
+        "compile",
+        "/kəmˈpaɪl/",
+        "v.",
+        "彙整；編纂",
+        "The editor compiled a list."
+      ],
+      [
+        "throughout",
+        "/θruˈaʊt/",
+        "prep.",
+        "貫穿；在整個期間",
+        "The exhibition runs throughout summer."
+      ],
+      [
+        "slate",
+        "/sleɪt/",
+        "v.",
+        "排定；安排",
+        "The film is slated for July."
+      ],
+      [
+        "release",
+        "/rɪˈlis/",
+        "n.",
+        "發布；上映",
+        "Fans are waiting for the release."
+      ],
+      [
+        "calendar",
+        "/ˈkæləndɚ/",
+        "n.",
+        "日曆；時程表",
+        "Check the release calendar."
+      ],
+      [
+        "ahead of",
+        "/əˈhɛd əv/",
+        "phr.",
+        "在……之前",
+        "The trailer arrived ahead of the movie."
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "published": "2026-12-24",
+    "title": "Five pop albums are up for a 2027 Grammy",
+    "zh": "五張流行專輯角逐2027葛萊美獎",
+    "source": "Recording Academy",
+    "url": "https://www.grammy.com/news/2027-grammys-nominations-best-pop-vocal-album-nominees/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "The Recording Academy profiled five contenders for the Best Pop Vocal Album award.",
+        "美國錄音學院介紹五張角逐最佳流行演唱專輯獎的作品。",
+        "profile 作動詞時表示介紹或撰寫人物／作品簡介；contender 為競爭者。"
+      ],
+      [
+        "Olivia Dean and RAYE are both first-time nominees in this category.",
+        "奧莉維亞・迪恩與蕾伊皆首次獲得此類別提名。",
+        "both 表示兩者皆是；first-time 是複合形容詞。"
+      ],
+      [
+        "Ariana Grande earned a nomination for petal, her eighth studio album.",
+        "亞莉安娜・格蘭德憑藉第八張錄音室專輯《petal》獲得提名。",
+        "earn a nomination for 表示憑藉某作品獲提名；逗號後的同位語補充說明。"
+      ],
+      [
+        "Bruno Mars is nominated for The Romantic, while Olivia Rodrigo is also among the five artists.",
+        "火星人布魯諾以《The Romantic》入圍，而奧莉維亞・羅德里戈也名列五位歌手之中。",
+        "while 在此連接兩項並列事實；among 表示在一群人之中。"
+      ],
+      [
+        "Four of the nominated albums are also competing for Album of the Year.",
+        "五張入圍專輯中有四張也同時角逐年度最佳專輯。",
+        "four of + 複數名詞 表示其中四個；compete for 表示爭取某獎。"
+      ]
+    ],
+    "words": [
+      [
+        "profile",
+        "/ˈproʊfaɪl/",
+        "v.",
+        "介紹；描述",
+        "The magazine profiled several artists."
+      ],
+      [
+        "contender",
+        "/kənˈtɛndɚ/",
+        "n.",
+        "競爭者；角逐者",
+        "She is a strong contender for the award."
+      ],
+      [
+        "nominee",
+        "/ˌnɑməˈni/",
+        "n.",
+        "入圍者；被提名者",
+        "The nominees attended the ceremony."
+      ],
+      [
+        "category",
+        "/ˈkætəˌɡɔri/",
+        "n.",
+        "類別",
+        "The award has several categories."
+      ],
+      [
+        "studio album",
+        "/ˈstudioʊ ˈælbəm/",
+        "n.",
+        "錄音室專輯",
+        "The band released a studio album."
+      ],
+      [
+        "compete",
+        "/kəmˈpit/",
+        "v.",
+        "角逐；競爭",
+        "Five artists will compete for the prize."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-30",
     "published": "2026-12-28",
     "title": "Austin Reaves carries the Lakers to victory",
