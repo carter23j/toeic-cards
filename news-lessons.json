@@ -1,5 +1,410 @@
 [
   {
+    "date": "2027-01-01",
+    "published": "2026-12-29",
+    "title": "The Warriors bring Anthony Davis to Golden State",
+    "zh": "勇士透過交易迎來安東尼・戴維斯",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "Golden State and Washington announced the Anthony Davis trade on December 31.",
+        "金州勇士與華盛頓巫師於12月31日宣布安東尼・戴維斯的交易案。",
+        "announce + 名詞 表示宣布某事；on + 日期。"
+      ],
+      [
+        "Washington will receive Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round draft pick.",
+        "華盛頓將得到卓雷蒙德・格林、克里斯塔普斯・波爾辛吉斯、摩西・穆迪以及2032年首輪選秀權。",
+        "receive 表示收到或獲得；列舉多項時最後一項前用 and。"
+      ],
+      [
+        "Davis was averaging 24.2 points and 11.3 rebounds with the Wizards this season.",
+        "戴維斯本季效力巫師期間場均24.2分及11.3個籃板。",
+        "was averaging 用過去進行式描述交易前持續的場均表現。"
+      ],
+      [
+        "Green helped the Warriors win four championships during his fourteen-year career there.",
+        "格林在勇士效力十四年間，幫助球隊贏得四座總冠軍。",
+        "help + 人或團體 + 原形動詞；during + 一段期間。"
+      ],
+      [
+        "The deal gives Stephen Curry a chance to play alongside another ten-time All-Star.",
+        "這筆交易讓史蒂芬・柯瑞有機會與另一名十度入選明星賽的球員並肩作戰。",
+        "give + 人 + a chance to + 原形動詞，表示給某人機會做某事。"
+      ]
+    ],
+    "words": [
+      [
+        "acquire",
+        "/əˈkwaɪr/",
+        "v.",
+        "取得；延攬",
+        "The club hopes to acquire an experienced center."
+      ],
+      [
+        "draft pick",
+        "/ˈdræft pɪk/",
+        "n.",
+        "選秀權；選秀球員",
+        "The team received a future draft pick."
+      ],
+      [
+        "rebound",
+        "/ˈriˌbaʊnd/",
+        "n.",
+        "籃板球",
+        "The center grabbed ten rebounds."
+      ],
+      [
+        "championship",
+        "/ˈtʃæmpiənˌʃɪp/",
+        "n.",
+        "冠軍；錦標賽",
+        "They celebrated their first championship."
+      ],
+      [
+        "alongside",
+        "/əˈlɔŋˌsaɪd/",
+        "prep.",
+        "與……並肩",
+        "He works alongside an experienced coach."
+      ],
+      [
+        "trade",
+        "/treɪd/",
+        "n.",
+        "交易",
+        "Both clubs agreed to the trade."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "published": "2026-12-30",
+    "title": "Young baseball prospects prepare for their first pro seasons",
+    "zh": "棒球新秀準備迎接首個職業賽季",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "Eighteen of the first twenty-five players drafted in 2026 had already appeared in official games.",
+        "2026年選秀前25順位的球員中，已有18人參加正式比賽。",
+        "數字 + of + 複數名詞 表示其中多少；had appeared 是過去完成式。"
+      ],
+      [
+        "MLB Pipeline highlighted twenty players whose professional debuts could draw attention in 2027.",
+        "MLB Pipeline 特別介紹20名可能在2027年迎來受矚目職業初登場的球員。",
+        "whose + 名詞 引導關係子句，表示所屬關係；could 表示可能。"
+      ],
+      [
+        "Colorado selected shortstop Tyler Bell with the tenth pick of the draft.",
+        "科羅拉多落磯隊用第10順位選進游擊手泰勒・貝爾。",
+        "select + 人 + with + 順位，表示以某順位選擇球員。"
+      ],
+      [
+        "Pittsburgh chose Derek Curiel fifth after his two college seasons at LSU.",
+        "匹茲堡海盜隊在德瑞克・柯里爾於路易斯安那州立大學打了兩季後，以第5順位選中他。",
+        "序數 fifth 在此表示選秀順位；after + 名詞片語 表示時間先後。"
+      ],
+      [
+        "Texas prospect Gio Rojas will need to develop his changeup as he moves into professional baseball.",
+        "德州遊騎兵新秀吉歐・羅哈斯踏入職業棒球後，將需要磨練變速球。",
+        "need to + 原形動詞 表示需要做某事；as 引導時間子句。"
+      ]
+    ],
+    "words": [
+      [
+        "prospect",
+        "/ˈprɑˌspɛkt/",
+        "n.",
+        "有潛力的新秀；前景",
+        "The scout watched a promising prospect."
+      ],
+      [
+        "debut",
+        "/deɪˈbju/",
+        "n.",
+        "首次登場",
+        "She made her professional debut in May."
+      ],
+      [
+        "shortstop",
+        "/ˈʃɔrtˌstɑp/",
+        "n.",
+        "游擊手",
+        "The shortstop caught the line drive."
+      ],
+      [
+        "selection",
+        "/səˈlɛkʃən/",
+        "n.",
+        "選擇；選秀",
+        "The selection surprised many fans."
+      ],
+      [
+        "changeup",
+        "/ˈtʃeɪndʒˌʌp/",
+        "n.",
+        "變速球",
+        "The pitcher practiced his changeup."
+      ],
+      [
+        "develop",
+        "/dɪˈvɛləp/",
+        "v.",
+        "發展；培養",
+        "Young players need time to develop."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "published": "2026-12-29",
+    "title": "Week 17 puts NFL playoff positions on the line",
+    "zh": "NFL第17週攸關季後賽席次與種子排名",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/playoff-clinching-scenarios-for-week-17-of-2026-nfl-season",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "The NFL outlined several paths to the playoffs before its Week 17 games.",
+        "NFL在第17週賽事開打前，整理出多種晉級季後賽的可能情況。",
+        "outline + 名詞 表示概述；before + 名詞 表示在……之前。"
+      ],
+      [
+        "Buffalo could lock up the AFC's top seed by beating Miami or settling for a tie.",
+        "水牛城比爾若擊敗邁阿密海豚或打成平手，就能鎖定美聯頭號種子。",
+        "could 表示可能；by + 動名詞 表示達成目標的方法。"
+      ],
+      [
+        "Chicago and Detroit had identical records of twelve wins and three losses entering the week.",
+        "進入第17週時，芝加哥熊與底特律獅的戰績同為12勝3敗。",
+        "identical 表示完全相同；entering the week 為分詞片語。"
+      ],
+      [
+        "A victory in their matchup would give either team the NFC North title.",
+        "兩隊正面交鋒時，獲勝的一方就能拿下國聯北區冠軍。",
+        "would + 原形動詞 表示在特定假設下的結果；either 表示兩者任一。"
+      ],
+      [
+        "Seattle could book a postseason spot with a win or draw against Carolina.",
+        "西雅圖海鷹若對卡羅萊納黑豹獲勝或打平，就能取得季後賽資格。",
+        "book a spot 表示取得名額；against + 對手。"
+      ]
+    ],
+    "words": [
+      [
+        "playoff",
+        "/ˈpleɪˌɔf/",
+        "n.",
+        "季後賽",
+        "The playoff schedule is almost set."
+      ],
+      [
+        "seed",
+        "/sid/",
+        "n.",
+        "種子順位",
+        "The top seed will host the game."
+      ],
+      [
+        "tie",
+        "/taɪ/",
+        "n.",
+        "平手",
+        "The match ended in a tie."
+      ],
+      [
+        "identical",
+        "/aɪˈdɛntɪkəl/",
+        "adj.",
+        "完全相同的",
+        "The teams have identical records."
+      ],
+      [
+        "matchup",
+        "/ˈmætʃˌʌp/",
+        "n.",
+        "對戰組合",
+        "Fans are excited about Sunday's matchup."
+      ],
+      [
+        "postseason",
+        "/ˌpoʊstˈsizən/",
+        "n.",
+        "季後賽階段",
+        "They reached the postseason last year."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "published": "2026-12-30",
+    "title": "Dune's third film reaches a new box-office milestone",
+    "zh": "《沙丘》第三部電影達成全球4億美元票房里程碑",
+    "source": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/movies/dune-part-three-worldwide-box-office-beat-dune-part-two/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Denis Villeneuve's third Dune film passed $400 million worldwide thirteen days after opening.",
+        "丹尼・維勒納夫執導的第三部《沙丘》電影上映13天後，全球票房突破4億美元。",
+        "pass + 數字 表示突破某個門檻；after + 動名詞 表示在……之後。"
+      ],
+      [
+        "The movie reached that figure two days sooner than Dune: Part Two had.",
+        "這部電影比《沙丘：第二部》早兩天達到該票房數字。",
+        "時間長度 + sooner than 表示比……提早多久；had 代替前述動詞片語。"
+      ],
+      [
+        "The estimated global total on Wednesday morning was $405 million.",
+        "週三早晨估計的全球總票房為4.05億美元。",
+        "estimated 為過去分詞作形容詞，表示估算的。"
+      ],
+      [
+        "Audiences outside the domestic market accounted for $225 million of the revenue.",
+        "北美本土市場以外的觀眾貢獻了其中2.25億美元票房。",
+        "account for + 數字或比例 表示占……；outside 表示在……之外。"
+      ],
+      [
+        "The report placed worldwide IMAX ticket sales for the film at $130.5 million so far.",
+        "報導指出，截至當時該片的全球 IMAX 票房為1.305億美元。",
+        "place + 數值項目 + at + 數字 表示估計為某數字；so far 表示目前為止。"
+      ]
+    ],
+    "words": [
+      [
+        "milestone",
+        "/ˈmaɪlˌstoʊn/",
+        "n.",
+        "里程碑",
+        "The company reached a major milestone."
+      ],
+      [
+        "worldwide",
+        "/ˈwɝldˌwaɪd/",
+        "adv.",
+        "在全世界",
+        "The movie opened worldwide."
+      ],
+      [
+        "estimated",
+        "/ˈɛstəˌmeɪtɪd/",
+        "adj.",
+        "估算的",
+        "The estimated cost is two million dollars."
+      ],
+      [
+        "domestic",
+        "/dəˈmɛstɪk/",
+        "adj.",
+        "國內的；本土的",
+        "Domestic ticket sales increased."
+      ],
+      [
+        "revenue",
+        "/ˈrɛvəˌnu/",
+        "n.",
+        "收入；營收",
+        "Ticket revenue supports the theater."
+      ],
+      [
+        "account for",
+        "/əˈkaʊnt fɔr/",
+        "phr. v.",
+        "占（比例或金額）",
+        "Online sales account for half of our revenue."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "published": "2026-12-30",
+    "title": "Patti Smith's landmark album returns to the stage and screen",
+    "zh": "帕蒂・史密斯經典專輯的現場演出將登上大銀幕",
+    "source": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/movies/patti-smith-concert-documentary-release-date-magnolia-acquisition/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "A new concert film follows Patti Smith as she performs her 1975 album Horses at the Wiltern in Los Angeles.",
+        "一部新演唱會電影記錄了帕蒂・史密斯在洛杉磯 Wiltern 劇院演出1975年專輯《Horses》的過程。",
+        "follow + 人 + as + 子句，表示跟隨或記錄某人在做某事。"
+      ],
+      [
+        "Smith performs the entire album, and the film also takes viewers behind the scenes.",
+        "史密斯完整演唱該張專輯，電影也帶領觀眾走進幕後。",
+        "entire 表示全部的；behind the scenes 表示在幕後。"
+      ],
+      [
+        "Musicians including Lenny Kaye and Flea appear in director Steven Sebring's film.",
+        "藍尼・凱及弗利等音樂人也出現在導演史蒂文・塞布林的電影中。",
+        "including + 名詞 表示包括；appear in 表示出現在……中。"
+      ],
+      [
+        "Magnolia Pictures revealed its U.S. distribution deal on Smith's eightieth birthday.",
+        "Magnolia Pictures 在史密斯80歲生日當天公布美國發行權交易。",
+        "reveal + 名詞 表示揭露或公布；序數 + birthday 表示第幾個生日。"
+      ],
+      [
+        "American cinemas are due to begin showing the documentary on February 12, 2027.",
+        "美國電影院預定於2027年2月12日開始放映這部紀錄片。",
+        "be due to + 原形動詞 表示預計或預定做某事。"
+      ]
+    ],
+    "words": [
+      [
+        "landmark",
+        "/ˈlændˌmɑrk/",
+        "adj.",
+        "具里程碑意義的",
+        "It was a landmark record in rock history."
+      ],
+      [
+        "concert",
+        "/ˈkɑnsɚt/",
+        "n.",
+        "音樂會；演唱會",
+        "They attended an outdoor concert."
+      ],
+      [
+        "perform",
+        "/pɚˈfɔrm/",
+        "v.",
+        "表演；演奏",
+        "The band will perform on Saturday."
+      ],
+      [
+        "documentary",
+        "/ˌdɑkjəˈmɛntəri/",
+        "n.",
+        "紀錄片",
+        "The documentary follows a jazz musician."
+      ],
+      [
+        "backstage",
+        "/ˌbækˈsteɪdʒ/",
+        "adv.",
+        "在後台",
+        "The musicians waited backstage."
+      ],
+      [
+        "distribution",
+        "/ˌdɪstrəˈbjuʃən/",
+        "n.",
+        "發行；分配",
+        "The producer signed a distribution agreement."
+      ]
+    ]
+  },
+  {
     "date": "2026-12-31",
     "published": "2026-12-29",
     "title": "Wembanyama tops the first round of All-Star fan voting",
