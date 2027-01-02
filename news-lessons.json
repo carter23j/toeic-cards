@@ -1,5 +1,410 @@
 [
   {
+    "date": "2027-01-02",
+    "published": "2026-12-29",
+    "title": "The NBA's statistical standouts of 2026",
+    "zh": "2026年NBA各項數據領先球員回顧",
+    "source": "NBA.com",
+    "url": "https://www.nba.com/news/visualizing-the-game-statistical-leaders-2026",
+    "category": "NBA",
+    "publisher": "nba",
+    "sentences": [
+      [
+        "NBA.com updated its rankings on January 1 to include every regular-season and playoff game played in 2026.",
+        "NBA官網於1月1日更新排名，納入2026年所有例行賽與季後賽。",
+        "update + 名詞 表示更新；to include 為目的不定詞，played in 2026 為過去分詞片語。"
+      ],
+      [
+        "Victor Wembanyama finished the year with 334 blocks, more than twice Donovan Clingan's total.",
+        "維克多・溫班亞馬全年送出334次阻攻，是多諾萬・克林根總數的兩倍以上。",
+        "more than twice + 名詞 表示超過某數量的兩倍。"
+      ],
+      [
+        "Karl-Anthony Towns collected thirty more rebounds than Wembanyama across the year.",
+        "卡爾-安東尼・唐斯全年比溫班亞馬多抓了30個籃板球。",
+        "數字 + more + 複數名詞 + than 表示比較的差額。"
+      ],
+      [
+        "Dyson Daniels took first place in steals despite playing nine fewer games than Ausar Thompson.",
+        "戴森・丹尼爾斯儘管比奧薩・湯普森少打9場比賽，仍位居抄截榜首。",
+        "despite + 動名詞 表示儘管；fewer 用於可數名詞。"
+      ],
+      [
+        "San Antonio accumulated the most team victories in 2026, but New York won the NBA championship.",
+        "聖安東尼奧馬刺累計2026年最多球隊勝場，但紐約尼克贏得NBA總冠軍。",
+        "the most + 複數名詞 表示數量最多；but 連接對比。"
+      ]
+    ],
+    "words": [
+      [
+        "statistic",
+        "/stəˈtɪstɪk/",
+        "n.",
+        "統計數據",
+        "The coach reviewed the team's statistics."
+      ],
+      [
+        "standout",
+        "/ˈstændaʊt/",
+        "n.",
+        "表現突出的人",
+        "She was the standout of the tournament."
+      ],
+      [
+        "block",
+        "/blɑk/",
+        "n.",
+        "阻攻",
+        "The center recorded three blocks."
+      ],
+      [
+        "steal",
+        "/stil/",
+        "n.",
+        "抄截",
+        "His steal led to a fast break."
+      ],
+      [
+        "accumulate",
+        "/əˈkjumjəˌleɪt/",
+        "v.",
+        "累積",
+        "The club accumulated twenty wins."
+      ],
+      [
+        "despite",
+        "/dɪˈspaɪt/",
+        "prep.",
+        "儘管",
+        "Despite the rain, we kept playing."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "published": "2026-12-31",
+    "title": "Baseball's next generation of elite shortstops",
+    "zh": "棒球新世代頂尖游擊手備受期待",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/pipeline-podcast-10-prospect-storylines-in-2027",
+    "category": "MLB",
+    "publisher": "mlb",
+    "sentences": [
+      [
+        "MLB Pipeline analysts Jim Callis and Jonathan Mayo discussed what they will watch in 2027.",
+        "MLB Pipeline分析師吉姆・卡利斯與強納森・梅奧討論了2027年將關注的重點。",
+        "discuss + what 引導名詞子句，表示討論的內容。"
+      ],
+      [
+        "All three players at the top of MLB's prospect rankings are shortstops.",
+        "MLB新秀排行榜的前三名球員全部是游擊手。",
+        "all three + 複數名詞 表示三者皆是；at the top of 表示位於榜首。"
+      ],
+      [
+        "Jesús Made, Franklin Arias and Leo De Vries could make their major-league debuts in the coming season.",
+        "赫蘇斯・馬德、富蘭克林・阿里亞斯和里奧・德弗里斯可能在新賽季首度登上大聯盟。",
+        "could + 原形動詞 表示可能發生；in the coming season 表示即將到來的賽季。"
+      ],
+      [
+        "Thirteen of the twenty-five highest-ranked prospects play shortstop.",
+        "排名前25的新秀當中，有13人守游擊位置。",
+        "數字 + of + 群體 表示其中一部分；highest-ranked 形容排名最高的。"
+      ],
+      [
+        "One question for the analysts is which young player will claim the top ranking by year's end.",
+        "分析師關注的問題之一是，哪位年輕球員將在年底前登上排行榜第一名。",
+        "which + 名詞 + 動詞 引導間接問句；by 表示不晚於某時間。"
+      ]
+    ],
+    "words": [
+      [
+        "analyst",
+        "/ˈænəlɪst/",
+        "n.",
+        "分析師",
+        "The analyst followed every game."
+      ],
+      [
+        "elite",
+        "/ɪˈlit/",
+        "adj.",
+        "頂尖的",
+        "She joined an elite group of athletes."
+      ],
+      [
+        "ranking",
+        "/ˈræŋkɪŋ/",
+        "n.",
+        "排名",
+        "His ranking improved this season."
+      ],
+      [
+        "shortstop",
+        "/ˈʃɔrtˌstɑp/",
+        "n.",
+        "游擊手",
+        "The shortstop made a quick throw."
+      ],
+      [
+        "major league",
+        "/ˈmeɪdʒɚ liɡ/",
+        "n.",
+        "大聯盟",
+        "He hopes to reach the major leagues."
+      ],
+      [
+        "claim",
+        "/kleɪm/",
+        "v.",
+        "取得；宣稱",
+        "The team claimed first place."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "published": "2026-12-31",
+    "title": "Cincinnati seals the AFC North title in overtime",
+    "zh": "辛辛那提孟加拉虎延長賽獲勝，鎖定美聯北區冠軍",
+    "source": "NFL.com",
+    "url": "https://amp.nfl.com/news/bengals-clinch-afc-north-title-win-ravens",
+    "category": "NFL",
+    "publisher": "nfl",
+    "sentences": [
+      [
+        "Cincinnati rallied to defeat Baltimore 37–30 on New Year's Eve.",
+        "辛辛那提孟加拉虎在跨年夜反攻，以37比30擊敗巴爾的摩烏鴉。",
+        "rally to + 原形動詞 表示反攻並達到某結果。"
+      ],
+      [
+        "Joe Burrow found Andrei Iosivas for a touchdown in overtime.",
+        "喬・巴羅在延長賽傳球給安德烈・約西瓦斯，完成達陣。",
+        "find + 球員 + for a touchdown 在球賽語境表示成功傳球給該球員達陣。"
+      ],
+      [
+        "Cincinnati's defenders then stopped the Ravens from scoring on their turn.",
+        "接著辛辛那提的防守球員阻止烏鴉隊在其進攻回合得分。",
+        "stop + 人 + from + 動名詞 表示阻止某人做某事。"
+      ],
+      [
+        "It is the Bengals' first AFC North championship since the 2022 season.",
+        "這是孟加拉虎自2022賽季以來首度拿下美聯北區冠軍。",
+        "first + 名詞 + since + 時間 表示自該時間以來第一次。"
+      ],
+      [
+        "The victory also means Cincinnati will host a playoff game after missing the postseason for three years.",
+        "這場勝利也代表辛辛那提在連續三年無緣季後賽之後，將在主場舉行一場季後賽。",
+        "mean + 子句 表示意味著；after + 動名詞 表示在……之後。"
+      ]
+    ],
+    "words": [
+      [
+        "rally",
+        "/ˈræli/",
+        "v.",
+        "反攻；振作",
+        "The team rallied in the fourth quarter."
+      ],
+      [
+        "overtime",
+        "/ˈoʊvɚˌtaɪm/",
+        "n.",
+        "延長賽",
+        "The match went into overtime."
+      ],
+      [
+        "touchdown",
+        "/ˈtʌtʃˌdaʊn/",
+        "n.",
+        "達陣",
+        "He caught a touchdown pass."
+      ],
+      [
+        "defender",
+        "/dɪˈfɛndɚ/",
+        "n.",
+        "防守球員",
+        "The defender blocked the pass."
+      ],
+      [
+        "division",
+        "/dɪˈvɪʒən/",
+        "n.",
+        "分區",
+        "They finished first in their division."
+      ],
+      [
+        "host",
+        "/hoʊst/",
+        "v.",
+        "主辦；在主場迎戰",
+        "The club will host the final."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "published": "2026-12-31",
+    "title": "A24 invests in a historic Los Angeles cinema",
+    "zh": "A24收購洛杉磯歷史悠久的電影院",
+    "source": "TheWrap",
+    "url": "https://www.thewrap.com/industry-news/business/a24-buys-los-feliz-theatre/",
+    "category": "好萊塢",
+    "publisher": "other",
+    "sentences": [
+      [
+        "The film company A24 purchased the Los Feliz Theatre in Los Angeles from Vintage Cinemas.",
+        "電影公司A24向Vintage Cinemas收購洛杉磯的Los Feliz電影院。",
+        "purchase A from B 表示向B購買A。"
+      ],
+      [
+        "The cinema has been part of the neighborhood since the 1930s.",
+        "自1930年代起，這家電影院便是當地社區的一部分。",
+        "has been + 名詞 + since + 時間 表示持續至今的狀態。"
+      ],
+      [
+        "The venue is expected to close temporarily for renovation in the autumn of 2027.",
+        "這處場館預計於2027年秋季暫時歇業進行整修。",
+        "be expected to + 原形動詞 表示預計；for 說明用途。"
+      ],
+      [
+        "A24 intends to preserve film screenings while adding live entertainment such as comedy and music.",
+        "A24打算保留電影放映功能，同時加入喜劇與音樂等現場娛樂活動。",
+        "intend to + 原形動詞 表示打算；while + 動名詞 表示同時。"
+      ],
+      [
+        "The purchase follows A24's acquisition of New York's Cherry Lane Theater in 2023.",
+        "此次收購繼A24於2023年買下紐約Cherry Lane劇院之後再度投資場館。",
+        "follow + 名詞 在此表示接續某事件；acquisition 是 acquire 的名詞。"
+      ]
+    ],
+    "words": [
+      [
+        "purchase",
+        "/ˈpɝtʃəs/",
+        "v.",
+        "購買；收購",
+        "The company purchased a new building."
+      ],
+      [
+        "historic",
+        "/hɪˈstɔrɪk/",
+        "adj.",
+        "具有歷史意義的",
+        "They visited a historic theater."
+      ],
+      [
+        "venue",
+        "/ˈvɛnju/",
+        "n.",
+        "場館；活動地點",
+        "The venue seats two hundred people."
+      ],
+      [
+        "renovation",
+        "/ˌrɛnəˈveɪʃən/",
+        "n.",
+        "整修；翻新",
+        "The library closed for renovation."
+      ],
+      [
+        "preserve",
+        "/prɪˈzɝv/",
+        "v.",
+        "保留；保存",
+        "The project aims to preserve the original design."
+      ],
+      [
+        "screening",
+        "/ˈskrinɪŋ/",
+        "n.",
+        "電影放映",
+        "We attended a special screening."
+      ]
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "published": "2027-01-01",
+    "title": "Jamie Miller returns to the top of the British singles chart",
+    "zh": "傑米・米勒重返英國單曲榜冠軍",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/jamie-miller-babydoll-first-number-1-single-2027/",
+    "category": "音樂",
+    "publisher": "other",
+    "sentences": [
+      [
+        "Jamie Miller opened 2027 with the UK's highest-ranked single, Babydoll.",
+        "傑米・米勒以英國單曲榜冠軍歌曲《Babydoll》開啟2027年。",
+        "open + 時間 + with + 名詞 表示以某事物開啟一段時間。"
+      ],
+      [
+        "The song climbed from twenty-second place to first after Christmas.",
+        "聖誕節過後，這首歌從第22名升到第1名。",
+        "climb from A to B 表示從A上升到B。"
+      ],
+      [
+        "Miller had previously led the chart for six weeks in a row during the autumn.",
+        "米勒先前在秋季曾連續六週位居榜首。",
+        "had previously + 過去分詞 表示更早之前已發生的事；in a row 表示連續。"
+      ],
+      [
+        "Festive music still made up thirty of the forty highest-ranked singles.",
+        "節慶音樂仍占排行榜前40名中的30首。",
+        "make up 表示構成或占有一定比例；數字 + of + 群體。"
+      ],
+      [
+        "Finn Askew reached a personal record when his single rose to number twenty-six.",
+        "芬恩・阿斯丘的單曲升至第26名，寫下個人生涯新高。",
+        "when 引導時間子句；rise to + 名次。"
+      ]
+    ],
+    "words": [
+      [
+        "single",
+        "/ˈsɪŋɡəl/",
+        "n.",
+        "單曲",
+        "The singer released a new single."
+      ],
+      [
+        "climb",
+        "/klaɪm/",
+        "v.",
+        "攀升",
+        "The album climbed to number two."
+      ],
+      [
+        "chart",
+        "/tʃɑrt/",
+        "n.",
+        "排行榜",
+        "The song entered the chart."
+      ],
+      [
+        "festive",
+        "/ˈfɛstɪv/",
+        "adj.",
+        "節慶的；喜慶的",
+        "The concert had a festive atmosphere."
+      ],
+      [
+        "previously",
+        "/ˈpriviəsli/",
+        "adv.",
+        "先前",
+        "They had previously worked together."
+      ],
+      [
+        "in a row",
+        "/ɪn ə ˈroʊ/",
+        "phr.",
+        "連續地",
+        "The song stayed at number one for three weeks in a row."
+      ]
+    ]
+  },
+  {
     "date": "2027-01-01",
     "published": "2026-12-29",
     "title": "The Warriors bring Anthony Davis to Golden State",
